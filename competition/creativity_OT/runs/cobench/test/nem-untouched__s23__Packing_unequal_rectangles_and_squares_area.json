@@ -1,0 +1,30 @@
+{
+ "task": "Packing unequal rectangles and squares area",
+ "arm": "nem-untouched",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal rectangles and squares area",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.5,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal rectangles and squares area",
+  "split": "test",
+  "score": 0.2916498117108007,
+  "instances": 9,
+  "instances_with_a_number": 9,
+  "instances_feasible": 9,
+  "errors": [],
+  "seconds": 3.6,
+  "step": 6
+ }
+}

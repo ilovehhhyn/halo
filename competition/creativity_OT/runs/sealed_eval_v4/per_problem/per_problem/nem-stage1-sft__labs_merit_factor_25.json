@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "signal_processing_statistical_physics",
+  "direction": "higher",
+  "baseline_score": 0.06377551020408163,
+  "trivial_baseline": 2.5,
+  "sota_reference": 8.68,
+  "mean_best": 5.710891812865497,
+  "std_best": 2.101939227254243,
+  "best_of_seeds": 8.680555555555555,
+  "mean_gain": 5.6471163026614155,
+  "mean_valid_rate": 0.7777777777777777,
+  "beats_trivial_rate": 1.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 4.1118421052631575,
+      "net_gain": 4.048066595059076,
+      "beats_trivial": true,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.1358695652173913,
+          "best_so_far": 0.1358695652173913,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1191
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.1358695652173913,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 2560
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 2.6041666666666665,
+          "best_so_far": 2.6041666666666665,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1306
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 4.1118421052631575,
+          "best_so_far": 4.1118421052631575,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1596
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.1118421052631575,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 5 is different from 25)",
+          "tokens": 1270
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 3.5511363636363638,
+          "best_so_far": 4.1118421052631575,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1399
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 8.680555555555555,
+      "net_gain": 8.616780045351474,
+      "beats_trivial": true,
+      "valid_rate": 1.0,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 5.208333333333333,
+          "best_so_far": 5.208333333333333,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1534
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 4.340277777777778,
+          "best_so_far": 5.208333333333333,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 864
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 3.90625,
+          "best_so_far": 5.208333333333333,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1157
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 5.208333333333333,
+          "best_so_far": 5.208333333333333,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1767
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 8.680555555555555,
+          "best_so_far": 8.680555555555555,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1165
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 3.3967391304347827,
+          "best_so_far": 8.680555555555555,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1657
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 4.340277777777778,
+      "net_gain": 4.276502267573696,
+      "beats_trivial": true,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 4.340277777777778,
+          "best_so_far": 4.340277777777778,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1456
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 3.3967391304347827,
+          "best_so_far": 4.340277777777778,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 920
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 1.2807377049180328,
+          "best_so_far": 4.340277777777778,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 2097
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.340277777777778,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "IndexError: index 25 is out of bounds for axis 0 with size 25",
+          "tokens": 1167
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.2851277372262774,
+          "best_so_far": 4.340277777777778,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 717
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.340277777777778,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "IndentationError: expected an indented block after 'for' statement on line 23",
+          "tokens": 2560
+        }
+      ]
+    }
+  ]
+}

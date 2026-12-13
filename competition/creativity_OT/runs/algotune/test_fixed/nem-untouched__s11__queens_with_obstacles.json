@@ -1,0 +1,12 @@
+{
+ "task": "queens_with_obstacles",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "step": 5,
+ "speedup": 1.0434923348350729,
+ "baseline_time_ms": 43.11911489,
+ "optimized_time_ms": 42.29469481000003,
+ "error": null,
+ "split": "test",
+ "seconds": 680.5
+}

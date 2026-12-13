@@ -1,0 +1,28 @@
+{
+ "task": "Equitable partitioning problem",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Equitable partitioning problem",
+  "split": "test",
+  "score": 0.5027287527287527,
+  "instances": 6,
+  "instances_with_a_number": 6,
+  "instances_feasible": 6,
+  "errors": [],
+  "seconds": 0.3,
+  "step": 1
+ },
+ "best": {
+  "task": "Equitable partitioning problem",
+  "split": "test",
+  "score": 0.468032575553762,
+  "instances": 6,
+  "instances_with_a_number": 6,
+  "instances_feasible": 6,
+  "errors": [],
+  "seconds": 9.1,
+  "step": 5
+ }
+}

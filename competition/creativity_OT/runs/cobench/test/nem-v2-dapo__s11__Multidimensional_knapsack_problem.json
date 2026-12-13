@@ -1,0 +1,30 @@
+{
+ "task": "Multidimensional knapsack problem",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Multidimensional knapsack problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 19.9,
+  "step": 1
+ },
+ "best": {
+  "task": "Multidimensional knapsack problem",
+  "split": "test",
+  "score": 0.9869520659789917,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 5.1,
+  "step": 3
+ }
+}

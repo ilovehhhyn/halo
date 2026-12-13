@@ -1,0 +1,32 @@
+{
+ "task": "Travelling salesman problem",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Travelling salesman problem",
+  "split": "test",
+  "score": 0.14648975438409156,
+  "instances": 48,
+  "instances_with_a_number": 8,
+  "instances_feasible": 8,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 24.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Travelling salesman problem",
+  "split": "test",
+  "score": 0.5314816777049232,
+  "instances": 48,
+  "instances_with_a_number": 32,
+  "instances_feasible": 32,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 21.4,
+  "step": 3
+ }
+}

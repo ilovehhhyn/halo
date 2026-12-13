@@ -1,0 +1,12 @@
+{
+ "task": "pde_heat1d",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "step": 1,
+ "speedup": null,
+ "baseline_time_ms": null,
+ "optimized_time_ms": null,
+ "error": "Speedup N/A due to invalid results: 46/100 valid (46.0%)",
+ "split": "test",
+ "seconds": 472.2
+}

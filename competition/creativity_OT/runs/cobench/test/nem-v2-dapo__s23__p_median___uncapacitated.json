@@ -1,0 +1,30 @@
+{
+ "task": "p-median - uncapacitated",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "p-median - uncapacitated",
+  "split": "test",
+  "score": 0.39824815861256113,
+  "instances": 20,
+  "instances_with_a_number": 8,
+  "instances_feasible": 8,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 19.3,
+  "step": 1
+ },
+ "best": {
+  "task": "p-median - uncapacitated",
+  "split": "test",
+  "score": 0.9898245927207412,
+  "instances": 20,
+  "instances_with_a_number": 20,
+  "instances_feasible": 20,
+  "errors": [],
+  "seconds": 17.5,
+  "step": 6
+ }
+}

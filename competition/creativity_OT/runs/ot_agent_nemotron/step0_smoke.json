@@ -1,0 +1,16 @@
+{
+  "name": "nem-smoke-sft",
+  "method": "sft",
+  "rows": 16,
+  "adapter": "nem-smoke-sft/checkpoint-2",
+  "merged_to": null,
+  "merge_parity_max_diff": null,
+  "peak_memory_gib": 63.571044921875,
+  "memory_fraction": 0.7981553231403034,
+  "elapsed_seconds": 149.338254207,
+  "n_logged_steps": 2,
+  "first_step": "{'loss': '3.035', 'grad_norm': '0.9809', 'learning_rate': '0', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 2803, 'num_attended_tokens_seen': '7973', 'mean_token_accuracy': '0.4527', 'epoch': '0.5', 'moe/load_max': '9.128', 'moe/load_min': '0.07643', 'moe/load_cv': '1.112', 'moe/dead_frac': '0', 'moe/load_max_first': '2.502', 'moe/load_max_last': '6.2', 'moe/num_layers': '23'}",
+  "mid_step": "{'loss': '3.258', 'grad_norm': '1.215', 'learning_rate': '2.5e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 5025, 'num_attended_tokens_seen': '1.581e+04', 'mean_token_accuracy': '0.4514', 'epoch': '1', 'moe/load_max': '8.985', 'moe/load_min': '0.06912', 'moe/load_cv': '1.115', 'moe/dead_frac': '0', 'moe/load_max_first': '2.564', 'moe/load_max_last': '5.902', 'moe/num_layers': '23'}",
+  "last_step": "{'loss': '3.258', 'grad_norm': '1.215', 'learning_rate': '2.5e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 5025, 'num_attended_tokens_seen': '1.581e+04', 'mean_token_accuracy': '0.4514', 'epoch': '1', 'moe/load_max': '8.985', 'moe/load_min': '0.06912', 'moe/load_cv': '1.115', 'moe/dead_frac': '0', 'moe/load_max_first': '2.564', 'moe/load_max_last': '5.902', 'moe/num_layers': '23'}",
+  "probes": []
+}

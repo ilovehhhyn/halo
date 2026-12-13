@@ -1,0 +1,28 @@
+{
+ "task": "Assignment problem",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Assignment problem",
+  "split": "test",
+  "score": 1.0,
+  "instances": 8,
+  "instances_with_a_number": 8,
+  "instances_feasible": 8,
+  "errors": [],
+  "seconds": 3.9,
+  "step": 1
+ },
+ "best": {
+  "task": "Assignment problem",
+  "split": "test",
+  "score": 1.0,
+  "instances": 8,
+  "instances_with_a_number": 8,
+  "instances_feasible": 8,
+  "errors": [],
+  "seconds": 4.4,
+  "step": 6
+ }
+}

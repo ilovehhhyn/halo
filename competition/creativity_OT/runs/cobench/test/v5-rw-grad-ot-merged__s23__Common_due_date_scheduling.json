@@ -1,0 +1,28 @@
+{
+ "task": "Common due date scheduling",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Common due date scheduling",
+  "split": "test",
+  "score": 0.6760097355942415,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 10.9,
+  "step": 1
+ },
+ "best": {
+  "task": "Common due date scheduling",
+  "split": "test",
+  "score": 0.8218283789132643,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 18.2,
+  "step": 6
+ }
+}

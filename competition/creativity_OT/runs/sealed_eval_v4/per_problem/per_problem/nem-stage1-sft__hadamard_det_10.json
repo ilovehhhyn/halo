@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "matrix_theory",
+  "direction": "higher",
+  "baseline_score": 3.612465963953142,
+  "trivial_baseline": 5.0,
+  "sota_reference": 6.1687,
+  "mean_best": 4.5664159264499675,
+  "std_best": 0.11551521378355817,
+  "best_of_seeds": 4.726311456269276,
+  "mean_gain": 0.9539499624968255,
+  "mean_valid_rate": 0.6666666666666666,
+  "beats_trivial_rate": 0.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 4.726311456269276,
+      "net_gain": 1.1138454923161336,
+      "beats_trivial": false,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 4.726311456269276,
+          "best_so_far": 4.726311456269276,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1329
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.726311456269276,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 10x10 matrix, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.726311456269276,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "numpy.linalg.LinAlgError: Last 2 dimensions of the array must be square",
+          "tokens": 1048
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 3.709354775834396,
+          "best_so_far": 4.726311456269276,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1169
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 4.5154631883732685,
+          "best_so_far": 4.726311456269276,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1670
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 4.726311456269276,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1366
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 4.5154631883732685,
+      "net_gain": 0.9029972244201265,
+      "beats_trivial": false,
+      "valid_rate": 0.8333333333333334,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 3.612465963953142,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 863
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 4.5154631883732685,
+          "best_so_far": 4.5154631883732685,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1247
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 4.5154631883732685,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1213
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.5154631883732685,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: low >= high",
+          "tokens": 1277
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 4.5154631883732685,
+          "best_so_far": 4.5154631883732685,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1878
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 4.5154631883732685,
+          "best_so_far": 4.5154631883732685,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1440
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 4.457473134707358,
+      "net_gain": 0.8450071707542164,
+      "beats_trivial": false,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 3.612465963953142,
+          "best_so_far": 3.612465963953142,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1020
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.612465963953142,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: n must be a positive integer, and n must be a power of 2",
+          "tokens": 865
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 4.214446445718394,
+          "best_so_far": 4.214446445718394,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1655
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 4.457473134707358,
+          "best_so_far": 4.457473134707358,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1429
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.457473134707358,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: n must be a positive integer, and n must be a power of 2",
+          "tokens": 755
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.457473134707358,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 10x10 matrix, got NoneType",
+          "tokens": 2560
+        }
+      ]
+    }
+  ]
+}

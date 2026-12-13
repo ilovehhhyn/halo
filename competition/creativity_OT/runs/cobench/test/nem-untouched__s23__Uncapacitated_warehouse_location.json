@@ -1,0 +1,30 @@
+{
+ "task": "Uncapacitated warehouse location",
+ "arm": "nem-untouched",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Uncapacitated warehouse location",
+  "split": "test",
+  "score": 0.0,
+  "instances": 8,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: invalid decimal literal (<string>, line 375)"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Uncapacitated warehouse location",
+  "split": "test",
+  "score": 0.8273272861549391,
+  "instances": 8,
+  "instances_with_a_number": 8,
+  "instances_feasible": 8,
+  "errors": [],
+  "seconds": 1.4,
+  "step": 3
+ }
+}

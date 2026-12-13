@@ -1,0 +1,36 @@
+{
+ "task": "Constrained non-guillotine cutting",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Constrained non-guillotine cutting",
+  "split": "test",
+  "score": 0.08645851195965866,
+  "instances": 48,
+  "instances_with_a_number": 24,
+  "instances_feasible": 24,
+  "errors": [
+   "Exception: Piece type 1 count 0 does not meet constraints [min: 1, max: 1].",
+   "Exception: Placement at index 0 is out of stock boundaries.",
+   "Exception: Placement at index 1 is out of stock boundaries.",
+   "Exception: Placement at index 2 is out of stock boundaries.",
+   "Exception: Placement at index 4 is out of stock boundaries.",
+   "Exception: Placements at indices 0 and 1 overlap.",
+   "Exception: Placements at indices 1 and 3 overlap."
+  ],
+  "seconds": 2.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Constrained non-guillotine cutting",
+  "split": "test",
+  "score": 0.11837238423446939,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 17,
+  "errors": [],
+  "seconds": 13.0,
+  "step": 4
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "Travelling salesman problem",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Travelling salesman problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected an indented block after 'for' statement on line 167 (<string>, line 244)"
+  ],
+  "seconds": 3.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Travelling salesman problem",
+  "split": "test",
+  "score": 0.3052663813923861,
+  "instances": 48,
+  "instances_with_a_number": 16,
+  "instances_feasible": 16,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 23.6,
+  "step": 5
+ }
+}

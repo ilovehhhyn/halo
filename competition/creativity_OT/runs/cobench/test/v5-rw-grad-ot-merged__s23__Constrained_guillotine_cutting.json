@@ -1,0 +1,32 @@
+{
+ "task": "Constrained guillotine cutting",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Constrained guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 3,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Constrained guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 3,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: too many values to unpack (expected 5)"
+  ],
+  "seconds": 0.0,
+  "step": 6
+ }
+}

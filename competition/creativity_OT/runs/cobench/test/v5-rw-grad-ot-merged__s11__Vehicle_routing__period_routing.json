@@ -1,0 +1,32 @@
+{
+ "task": "Vehicle routing: period routing",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Vehicle routing: period routing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 5,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Tour [0, 0] on day 1 is too short."
+  ],
+  "seconds": 9.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Vehicle routing: period routing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 5,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: '{' was never closed (<string>, line 394)"
+  ],
+  "seconds": 0.0,
+  "step": 6
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "Multi-Demand Multidimensional Knapsack problem",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Multi-Demand Multidimensional Knapsack problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: name 'lpSum' is not defined"
+  ],
+  "seconds": 1.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Multi-Demand Multidimensional Knapsack problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 1.6,
+  "step": 6
+ }
+}

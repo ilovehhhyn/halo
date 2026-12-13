@@ -1,0 +1,2647 @@
+{
+  "untouched": {
+    "name": "nem-dev-untouched",
+    "model_path": "base",
+    "adapter_path": "",
+    "n_pairs": 39,
+    "pairwise_acc_sum": 0.5128205128205128,
+    "pairwise_acc_mean": 0.5384615384615384,
+    "schema_valid_rate": 1.0,
+    "mean_completion_tokens": 366.9166666666667,
+    "transfer_ml_jargon_leak_rate": 0.0,
+    "live_discovery": {},
+    "elapsed_seconds": 259.661989194,
+    "peak_memory_gib": 62.442138671875,
+    "pair_results": [
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-040",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 20.908172607421875,
+        "margin_mean": 0.3279387744403026,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 145
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-073",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -81.87777709960938,
+        "margin_mean": 0.5027527692170026,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-004",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -0.300750732421875,
+        "margin_mean": 0.368753083300529,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 129
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-043",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -53.593048095703125,
+        "margin_mean": 0.730474315012906,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 109
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-067",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -53.618682861328125,
+        "margin_mean": 0.20716666297588837,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 127
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-016",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -80.8525390625,
+        "margin_mean": 0.48535776807009334,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 103
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-013",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -28.4432373046875,
+        "margin_mean": 0.5574368094476525,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-001",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 40.8282470703125,
+        "margin_mean": -0.6676616377502906,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 131
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -38.562774658203125,
+        "margin_mean": 0.8566373841375365,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 104
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -83.9971923828125,
+        "margin_mean": 0.13215868264407415,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 113
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 7.7628173828125,
+        "margin_mean": -0.3180099563511729,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 113
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-046",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -24.940521240234375,
+        "margin_mean": 0.819934986642076,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 114
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-006",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 15.499786376953125,
+        "margin_mean": -0.2637594011094837,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-002",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -21.32080078125,
+        "margin_mean": -0.46286937995333366,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 109
+      },
+      {
+        "id": "s2r2pair-omnideconv_deconvolution-step10-vs-step8-1",
+        "task_family": "s2_omnideconv_deconvolution",
+        "margin_sum": -80.888671875,
+        "margin_mean": -0.33804711870203774,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 590,
+        "rejected_tokens": 651
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 69.10183715820312,
+        "margin_mean": 0.3824804746187649,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 96,
+        "rejected_tokens": 104
+      },
+      {
+        "id": "s2r2pair-omnideconv_deconvolution-step7-vs-step8-0",
+        "task_family": "s2_omnideconv_deconvolution",
+        "margin_sum": -42.1744384765625,
+        "margin_mean": -0.061704223801918534,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 652,
+        "rejected_tokens": 651
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-052",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -1.6556396484375,
+        "margin_mean": 0.42948444186774637,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 134
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-004",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 107.36386108398438,
+        "margin_mean": -0.10540382621824262,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 129
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-014",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 22.014404296875,
+        "margin_mean": -0.25188285706118174,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-014",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 37.91900634765625,
+        "margin_mean": -0.27587112758470633,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-008-vs-014",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -68.9444580078125,
+        "margin_mean": -0.08576551595695436,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 132,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 23.66741943359375,
+        "margin_mean": -0.3419982268746975,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 113
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-042",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -39.261749267578125,
+        "margin_mean": -0.08702620400797345,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 154,
+        "rejected_tokens": 145
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-009",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 126.77499389648438,
+        "margin_mean": -0.08346635872961583,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 139
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-016",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 10.907470703125,
+        "margin_mean": 0.03518912907484628,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 101,
+        "rejected_tokens": 103
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-006",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -92.16482543945312,
+        "margin_mean": 0.21039750840928795,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-003",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -62.4158935546875,
+        "margin_mean": 0.20299080090645027,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 117
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-003",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 45.24871826171875,
+        "margin_mean": -0.2711661086123214,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 117
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-009",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 142.67959594726562,
+        "margin_mean": -0.10745462925314042,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 139
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-062",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 99.89297485351562,
+        "margin_mean": -0.19523596549485456,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 154,
+        "rejected_tokens": 201
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-069",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -8.286285400390625,
+        "margin_mean": 0.3552588275214008,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 135
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 53.197235107421875,
+        "margin_mean": 0.4064687451422895,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 101,
+        "rejected_tokens": 104
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-068",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 91.70040893554688,
+        "margin_mean": 0.16876300762226082,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 175
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-013",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 63.3167724609375,
+        "margin_mean": 0.10726817045240544,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 101,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-074",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 44.767425537109375,
+        "margin_mean": 0.26972321157531365,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 155
+      },
+      {
+        "id": "s1r2pair-cifar-p000-008-vs-009",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 35.816131591796875,
+        "margin_mean": 0.08265098237461155,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 132,
+        "rejected_tokens": 139
+      },
+      {
+        "id": "s1r2pair-cifar-p000-008-vs-006",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -91.36367797851562,
+        "margin_mean": -0.07365378948173174,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 132,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-059",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 103.68978881835938,
+        "margin_mean": -0.21728724670798716,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 154,
+        "rejected_tokens": 204
+      }
+    ],
+    "gen_results": [
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-040",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 339,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "### Hypothesis & Mechanism\n\n**Hypothesis:** The current incumbent's reliance on periodic validation evaluation (even if logging-only) introduces a non-trivial per-epoch synchronization overhead that fragments the training compute pipeline. By decoupling the training process from any form of validation state tracking and utilizing a deterministic learning rate schedule, we can achieve a strictly linear speedup in wall-clock time without accuracy degradation.\n\n**Mechanism:** The proposed experiment replaces the standard training loop with a \"blind\" training regime. Instead of evaluating the model on the validation set every 5 epochs (which, even if logging-only, requires data loading, forward/backward passes on the val set, and metric computation), the training will run for the full duration using a fixed learning rate schedule (e.g., cosine decay or constant LR) that is pre-calculated to reach the target accuracy threshold. The mechanism leverages the observation that for CIFAR-10 with sufficient width/epochs, the optimization trajectory is relatively smooth and does not require intermediate checkpoint validation to correct the path to >=96.0% test accuracy. This eliminates the `eval` syscalls and data loader iterations entirely, reducing the per-epoch wall-clock time below the current ~1.3s saving.\n\n### Falsification Criterion\n\nThe experiment is considered **falsified** if the \"blind\" training run fails to reach >=96.0% test accuracy (`airbench96`) upon completion of the scheduled training epochs, or if the final test accuracy is significantly lower than the incumbent's achieved accuracy, indicating that the validation steps were necessary for the optimization trajectory."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-073",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 375,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "### Hypothesis & Mechanism\n\n**Hypothesis:** The current incumbent's reliance on periodic validation evaluation (even if logging-only) introduces a non-trivial per-epoch synchronization overhead that fragments the training compute pipeline. By decoupling the training process from any form of validation state tracking and utilizing a deterministic learning rate schedule, we can achieve a strictly linear speedup in wall-clock time without accuracy degradation.\n\n**Mechanism:** The proposed experiment replaces the standard training loop with a \"blind\" training regime. Instead of evaluating the model on the validation set every 5 epochs (which, even if logging-only, requires data loading, forward/backward passes on the val set, and metric computation), the training will run for the full duration using a fixed learning rate schedule (e.g., cosine annealing with warm restarts or constant LR) that is known to converge to the target accuracy for CIFAR-10. The mechanism of speedup is the elimination of the `torch.no_grad()` context and data loader iteration overhead associated with the 33 skipped validation calls. This creates a \"dark training\" scenario where the GPU operates at 100% utilization for the target number of epochs, removing the periodic \"stop-start\" cycles inherent in the evaluation protocol.\n\n### Falsification Criterion\n\nThe experiment is considered **falsified** if the wall-clock training time (`train_s`) exceeds the current incumbent's time of **25.2259 seconds** while still achieving the target accuracy threshold of **>= 96.0% test accuracy (airbench96)**. If the \"blind\" training approach results in a slower wall-clock time, it indicates that the validation overhead was not the primary bottleneck, or that the specific LR schedule chosen introduces instability or convergence delays that offset the computational savings."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-004",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 359,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "### Hypothesis & Mechanism\n\n**Hypothesis:** The current baseline is bottlenecked by the optimizer's momentum accumulation and the data loader's CPU-GPU synchronization overhead, preventing efficient scaling of the learning rate. By decoupling the learning rate schedule from the optimizer's internal momentum state and implementing a persistent `num_workers` data pipeline with `pin_memory`, we can sustain higher effective learning rates without instability, directly accelerating convergence to the 96% accuracy threshold.\n\n**Mechanism:**\n1.  **Gradient Accumulation Reformulation:** Replace the standard optimizer step with a Lookahead-inspired mechanism or a modified AdamW where the learning rate is applied to the gradient *before* the momentum buffer update. This prevents the \"momentum lag\" that often forces conservative learning rate decay schedules.\n2.  **Data Pipeline Overhaul:** Configure the `CIFAR-10` loader to use `num_workers=4` with `pin_memory=True` and `prefetch_factor=2`. This eliminates the frequent CPU-GPU blocking stalls observed in the incumbent's profiling, ensuring the GPU is saturated with data throughout the forward/backward pass.\n3.  **Loss Scaling Adjustment:** Implement dynamic loss scaling adjusted to the FP16 precision limits of the CIFAR-10 model, allowing for larger effective batch sizes or higher learning rates without NaN divergence, thus reducing the total epochs required.\n\n### Falsification Criterion\n\nIf the experiment results in a `train_s` value **greater than or equal to** the current incumbent of **26.3560 seconds**, the hypothesis is falsified, indicating that the proposed optimizer/data pipeline changes either introduced overhead or failed to accelerate convergence sufficiently to justify the change."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-043",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 339,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "### Hypothesis & Mechanism\n\n**Hypothesis:** The current incumbent's reliance on periodic validation evaluation (even if logging-only) introduces a non-trivial per-epoch synchronization overhead that fragments the training compute pipeline. By decoupling the training process from any form of validation state tracking and utilizing a deterministic learning rate schedule, we can achieve a strictly linear speedup in wall-clock time without accuracy degradation.\n\n**Mechanism:** The proposed experiment replaces the standard training loop with a \"blind\" training regime. Instead of evaluating the model on the validation set every 5 epochs (which, even if logging-only, requires data loading, forward/backward passes on the val set, and metric computation), the training will run for the full duration using a fixed learning rate schedule (e.g., cosine decay or constant LR) that is pre-calculated to reach the target accuracy threshold. The mechanism leverages the observation that for CIFAR-10 with sufficient width/epochs, the optimization trajectory is relatively smooth and does not require intermediate checkpoint validation to correct the path to >=96.0% test accuracy. This eliminates the `eval` syscalls and data loader iterations entirely, reducing the per-epoch wall-clock time below the current ~1.3s saving.\n\n### Falsification Criterion\n\nThe experiment is considered **falsified** if the \"blind\" training run fails to reach >=96.0% test accuracy (`airbench96`) upon completion of the scheduled training epochs, or if the final test accuracy is significantly lower than the incumbent's achieved accuracy, indicating that the validation steps were necessary for the optimization trajectory."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-067",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 355,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "### Hypothesis & Mechanism\n\n**Hypothesis:** The current incumbent's reliance on periodic validation evaluation (even if logging-only) introduces a non-trivial per-epoch synchronization overhead that fragments the training compute pipeline. By decoupling the training process from any form of validation state tracking and utilizing a deterministic learning rate schedule, we can achieve a strictly linear speedup in wall-clock time without accuracy degradation.\n\n**Mechanism:** The proposed experiment replaces the standard training loop with a \"blind\" training regime. Instead of evaluating the model on the validation set every 5 epochs (which, even if logging-only, requires data loading, forward/backward passes on the val set, and metric computation), the training will run for the full duration using a fixed learning rate schedule (e.g., cosine annealing with warm restarts or constant LR) that is known to converge to the target accuracy for CIFAR-10. The mechanism of speedup is the elimination of the `torch.no_grad()` context and data loader iteration overhead associated with the 33 skipped validation calls. This creates a \"dark training\" scenario where the GPU operates at 100% utilization for the target number of epochs, removing the periodic \"stop-start\" cycles inherent in the evaluation protocol.\n\n### Falsification Criterion\n\nThe experiment is considered **falsified** if the wall-clock training time (`train_s`) exceeds the current incumbent's time of **25.2259 seconds** while still achieving the target accuracy threshold of **>=96.0% test accuracy**. If the \"blind\" training approach results in a slower runtime or fails to reach the accuracy target, the hypothesis that validation evaluation overhead is the primary bottleneck is rejected."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-016",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 365,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "### Hypothesis & Mechanism\n\n**Hypothesis:** The current baseline is bottlenecked by the optimizer's momentum accumulation and the data loader's CPU-GPU synchronization overhead, preventing efficient scaling of the learning rate. By decoupling the learning rate schedule from the optimizer's internal momentum state and implementing a persistent `num_workers` data pipeline with `pin_memory`, we can sustain higher effective learning rates without instability, directly accelerating convergence to the 96% accuracy threshold.\n\n**Mechanism:**\n1.  **Gradient Accumulation Reformulation:** Replace the standard optimizer step with a Lookahead-inspired mechanism or a modified AdamW where the learning rate is applied to the gradient *before* the momentum buffer update. This prevents the \"momentum lag\" that often forces conservative learning rate decay schedules.\n2.  **Data Pipeline Overhaul:** Configure the `CIFAR-10` loader to use `num_workers=4` with `pin_memory=True` and `prefetch_factor=2`. This eliminates the frequent CPU-GPU synchronization stalls observed in the incumbent's timeline, ensuring the GPU is saturated with compute rather than waiting for data.\n3.  **Warmup Extension:** Extend the linear learning rate warmup from the standard 5 epochs to 10 epochs. This stabilizes the early training dynamics, allowing a higher peak learning rate to be reached sooner without divergence, effectively compressing the \"burn-in\" phase of training.\n\n### Falsification Criterion\n\nIf the experiment results in a `train_s` value **greater than or equal to** the current incumbent of **26.3560 seconds**, the hypothesis is falsified, indicating that the proposed optimizer/data pipeline changes either introduced overhead or failed to accelerate convergence sufficiently to justify the modification."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-013",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 400,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "### Hypothesis & Mechanism\n\n**Hypothesis:** The current baseline is bottlenecked by the optimizer's momentum accumulation and the data loader's CPU-GPU synchronization overhead, preventing efficient scaling of the learning rate. By decoupling the learning rate schedule from the optimizer's internal momentum state and implementing a persistent `num_workers` data pipeline with `pin_memory`, we can sustain higher effective learning rates without instability, directly accelerating convergence to the 96% accuracy threshold.\n\n**Mechanism:**\n1.  **Gradient Accumulation Reformulation:** Replace the standard optimizer step with a Lookahead-inspired mechanism or a modified AdamW where the learning rate is applied to the gradient *before* the momentum buffer update. This prevents the \"momentum lag\" that often forces conservative learning rate decay schedules.\n2.  **Data Pipeline Optimization:** Enforce `persistent_workers=True` and `pin_memory=True` in the CIFAR-10 loader. This eliminates the repeated cost of data serialization/deserialization and CPU-to-GPU transfer stalls, ensuring the GPU is saturated with compute rather than waiting on I/O during the early, high-loss epochs.\n3.  **Loss Scaling Adjustment:** Utilize FP16 (mixed precision) with dynamic loss scaling. This reduces memory bandwidth pressure, allowing for larger effective batch sizes or higher learning rates within the same GPU memory constraints, thereby reducing the total number of wall-clock seconds per epoch.\n\n### Falsification Criterion\n\nIf the experiment results in a `train_s` value **greater than or equal to** the current incumbent of **26.3560 seconds** (i.e., no improvement in wall-clock time, or a slowdown), the hypothesis is falsified. Specifically, if test accuracy remains >= 96.0% but `train_s` does not decrease, the proposed optimizer/data pipeline changes introduced overhead that outweighed any theoretical speed gains."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-001",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 364,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "### Hypothesis & Mechanism\n\n**Hypothesis:** The current baseline is bottlenecked by the optimizer's momentum accumulation and the data loader's CPU-GPU synchronization overhead, preventing efficient scaling of the learning rate. By decoupling the learning rate schedule from the optimizer's internal momentum state and implementing a persistent `num_workers` data pipeline with `pin_memory`, we can sustain higher effective learning rates without instability, directly accelerating convergence to the 96% accuracy threshold.\n\n**Mechanism:**\n1.  **Gradient Accumulation Reformulation:** Replace the standard optimizer step with a Lookahead-inspired mechanism or a modified AdamW where the learning rate is applied to the gradient *before* the momentum buffer update. This prevents the \"momentum lag\" that often forces conservative learning rate decay schedules.\n2.  **Data Pipeline Overhaul:** Configure the `CIFAR-10` loader to use `num_workers=4` with `pin_memory=True` and `prefetch_factor=2`. This eliminates the frequent CPU-GPU synchronization stalls observed in the incumbent's timeline, ensuring the GPU is saturated with compute rather than waiting for data.\n3.  **Loss Scaling Adjustment:** Utilize `torch.cuda.amp.autocast` with dynamic loss scaling enabled. This allows for a higher effective batch precision and reduces the number of required backward passes to reach the target accuracy, shaving off wall-clock seconds per epoch.\n\n### Falsification Criterion\n\nIf the experiment results in a `train_s` value **greater than or equal to** the current incumbent value of **26.3560 seconds**, the hypothesis is falsified, indicating that the proposed optimizer/data pipeline modifications either introduced overhead or failed to accelerate convergence sufficiently to justify the change."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 390,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "### Hypothesis & Mechanism\n\n**Hypothesis:** The current baseline is bottlenecked by the optimizer's momentum accumulation and the data loader's CPU-GPU synchronization overhead, preventing efficient scaling of the learning rate. By decoupling the learning rate schedule from the optimizer's internal momentum state and implementing a persistent `num_workers` data pipeline with `pin_memory`, we can sustain higher effective learning rates without instability, directly accelerating convergence to the 96% accuracy threshold.\n\n**Mechanism:**\n1.  **Gradient Accumulation Reformulation:** Replace the standard optimizer step with a Lookahead-inspired mechanism or a modified AdamW where the learning rate is applied to the gradient *before* the momentum buffer update. This prevents the \"momentum lag\" that often forces conservative learning rate decay schedules.\n2.  **Data Pipeline Optimization:** Enforce `persistent_workers=True` and `pin_memory=True` in the CIFAR-10 loader. This eliminates the repeated cost of data serialization/deserialization and CPU-to-GPU transfer stalls, ensuring the GPU is saturated with compute rather than waiting on I/O during the early, high-loss epochs.\n3.  **Loss Scaling Adjustment:** Utilize FP16 (mixed precision) with dynamic loss scaling. This reduces memory bandwidth pressure, allowing for larger effective batch sizes or higher learning rates within the same GPU memory constraints, thereby reducing the total number of wall-clock seconds per epoch.\n\n### Falsification Criterion\n\nIf the experiment results in a `train_s` value **greater than or equal to** the current incumbent of **26.3560 seconds** (i.e., no improvement in wall-clock time, or a degradation in training speed), the hypothesis is falsified. Additionally, if test accuracy fails to reach **>= 96.0%**, the mechanism is considered invalid regardless of speed."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 388,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "### Hypothesis & Mechanism\n\n**Hypothesis:** The current baseline is bottlenecked by the optimizer's momentum accumulation and the data loader's CPU-GPU synchronization overhead, preventing efficient scaling of the learning rate. By decoupling the learning rate schedule from the optimizer's internal momentum state and implementing a persistent `num_workers` data pipeline with `pin_memory`, we can sustain higher effective learning rates without instability, directly accelerating convergence to the 96% accuracy threshold.\n\n**Mechanism:**\n1.  **Gradient Accumulation Reformulation:** Replace the standard optimizer step with a Lookahead-inspired mechanism or LAMB/AdamW decoupled weight decay applied per-step, allowing the learning rate to be increased by 2-3x while maintaining sharp minima.\n2.  **Data Pipeline Parallelization:** Configure the `CIFAR-10` loader to use `num_workers=4` with `pin_memory=True`. This eliminates the CPU-to-GPU transfer bottleneck observed in the incumbent, ensuring the GPU is saturated with data immediately after the previous batch finishes.\n3.  **Loss Scaling Adjustment:** Utilize FP16 (mixed precision) with dynamic loss scaling. This reduces memory bandwidth pressure, allowing for larger effective batch sizes or higher learning rates within the same GPU memory constraints, thereby reducing the total number of wall-clock seconds per epoch.\n\n### Falsification Criterion\n\nIf the experiment results in a `train_s` value **greater than or equal to** the current incumbent of **26.3560 seconds** (i.e., no improvement in wall-clock time, or a slowdown), the hypothesis is falsified. Specifically, if the final test accuracy remains >= 96.0% but the training time does not decrease, or if accuracy drops below 96.0% due to the proposed changes, the mechanism is invalid."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 351,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "### Hypothesis & Mechanism\n\n**Hypothesis:** The current baseline is bottlenecked by the optimizer's momentum accumulation and the data loader's CPU-GPU synchronization overhead, preventing efficient scaling of the learning rate. By decoupling the learning rate schedule from the optimizer's internal momentum state and implementing a persistent `num_workers` data pipeline with `pin_memory`, we can sustain higher effective learning rates without instability, directly accelerating convergence to the 96% accuracy threshold.\n\n**Mechanism:**\n1.  **Gradient Accumulation Reformulation:** Replace the standard optimizer step with a Lookahead-inspired mechanism or LAMB/AdamW decoupled weight decay applied per-step, allowing the learning rate to be increased by 2-3x while maintaining sharp minima.\n2.  **Data Pipeline Parallelization:** Configure the `CIFAR-10` loader to use `num_workers=4` with `pin_memory=True` and `prefetch_factor=2`. This eliminates the CPU-to-GPU transfer bottleneck, ensuring the GPU is compute-bound rather than waiting on data.\n3.  **Loss Scaling & FP16:** Utilize automatic mixed precision (AMP) with dynamic loss scaling to reduce memory bandwidth pressure, enabling larger batch sizes (e.g., 256 or 512) within the same GPU memory constraints, which further saturates hardware utilization.\n\n### Falsification Criterion\n\nIf the experiment results in a `train_s` value **greater than or equal to** the current incumbent of **26.3560 seconds**, the hypothesis is falsified, indicating that the proposed optimizer/data pipeline changes either failed to accelerate convergence or introduced overhead that slowed the training process."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-046",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 378,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "### Hypothesis & Mechanism\n\n**Hypothesis:** The current incumbent's reliance on periodic validation evaluation (even if logging-only) introduces a non-trivial per-epoch synchronization overhead that fragments the training compute pipeline. By decoupling the training process from any form of validation state tracking and utilizing a deterministic learning rate schedule, we can achieve a strictly linear speedup in wall-clock time without accuracy degradation.\n\n**Mechanism:** The proposed experiment replaces the standard training loop with a \"blind\" training regime. Instead of evaluating the model on the validation set every 5 epochs (which, even if logging-only, requires data loading, forward/backward passes on the val set, and metric computation), the training will run for the full duration using a fixed learning rate decay schedule (e.g., cosine annealing with warm restarts disabled) calculated for the total epoch budget. The mechanism leverages the observation that for CIFAR-10, once a model has reached a high accuracy threshold (>=96%), the validation signal provides diminishing returns for gradient updates but still consumes wall-clock cycles. By removing the `eval` hook entirely and relying on a pre-computed schedule, the training loop becomes purely computational (matrix multiplications and activations), eliminating I/O bottlenecks and Python interpreter overhead associated with the evaluation function calls.\n\n### Falsification Criterion\n\nThe experiment is considered **falsified** if the wall-clock training time (`train_s`) exceeds the current incumbent's time of **25.2259 seconds** while attempting to reach the >=96.0% test accuracy target. If the \"blind\" training approach fails to reach the accuracy target within the same or fewer seconds, or if it takes longer than 25.2259s, the hypothesis that evaluation overhead is the primary bottleneck is rejected."
+      }
+    ],
+    "transfer_results": []
+  },
+  "stage1-sft": {
+    "name": "nem-dev-stage1-sft",
+    "model_path": "nem-stage1-sft-merged",
+    "adapter_path": "",
+    "n_pairs": 39,
+    "pairwise_acc_sum": 0.5641025641025641,
+    "pairwise_acc_mean": 0.5384615384615384,
+    "schema_valid_rate": 1.0,
+    "mean_completion_tokens": 286.75,
+    "transfer_ml_jargon_leak_rate": 0.0,
+    "live_discovery": {},
+    "elapsed_seconds": 139.436673837,
+    "peak_memory_gib": 62.582763671875,
+    "pair_results": [
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-040",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 17.637725830078125,
+        "margin_mean": 0.2873241651768219,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 145
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-073",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -72.6700439453125,
+        "margin_mean": 0.46408065641769225,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-004",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 3.698455810546875,
+        "margin_mean": 0.3629319637012731,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 129
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-043",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -43.30474853515625,
+        "margin_mean": 0.7047398354830197,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 109
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-067",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -46.6302490234375,
+        "margin_mean": 0.20033531762398216,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 127
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-016",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -76.35928344726562,
+        "margin_mean": 0.40292635344635963,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 103
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-013",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -27.95977783203125,
+        "margin_mean": 0.4817835305623963,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-001",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 34.96160888671875,
+        "margin_mean": -0.6103811870701135,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 131
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -33.887451171875,
+        "margin_mean": 0.7797941876272874,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 104
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -75.80328369140625,
+        "margin_mean": 0.11779559725271005,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 113
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 8.0284423828125,
+        "margin_mean": -0.2760487008886523,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 113
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-046",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -19.21966552734375,
+        "margin_mean": 0.7680254727839659,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 114
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-006",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 12.384002685546875,
+        "margin_mean": -0.2501636081271701,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-002",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -20.65435791015625,
+        "margin_mean": -0.42937909754412606,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 109
+      },
+      {
+        "id": "s2r2pair-omnideconv_deconvolution-step10-vs-step8-1",
+        "task_family": "s2_omnideconv_deconvolution",
+        "margin_sum": -88.1217041015625,
+        "margin_mean": -0.3422722036201844,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 590,
+        "rejected_tokens": 651
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 64.84893798828125,
+        "margin_mean": 0.3709726578150043,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 96,
+        "rejected_tokens": 104
+      },
+      {
+        "id": "s2r2pair-omnideconv_deconvolution-step7-vs-step8-0",
+        "task_family": "s2_omnideconv_deconvolution",
+        "margin_sum": -44.113525390625,
+        "margin_mean": -0.06479506463720441,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 652,
+        "rejected_tokens": 651
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-052",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 2.433349609375,
+        "margin_mean": 0.4165718979233799,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 134
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-004",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 102.43484497070312,
+        "margin_mean": -0.045889566111009916,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 129
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-014",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 20.754486083984375,
+        "margin_mean": -0.21743000373725385,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-014",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 35.659149169921875,
+        "margin_mean": -0.23240723540817454,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-008-vs-014",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -62.683380126953125,
+        "margin_mean": -0.08193384303719942,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 132,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 22.93310546875,
+        "margin_mean": -0.291025932559573,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 113
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-042",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -40.057159423828125,
+        "margin_mean": -0.11057159519494553,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 154,
+        "rejected_tokens": 145
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-009",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 116.46524047851562,
+        "margin_mean": -0.05566609497635522,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 139
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-016",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 7.472442626953125,
+        "margin_mean": 0.009082055304997283,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 101,
+        "rejected_tokens": 103
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-006",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -86.35238647460938,
+        "margin_mean": 0.15865792168511295,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-003",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -58.075775146484375,
+        "margin_mean": 0.1670068920168104,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 117
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-003",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 40.660614013671875,
+        "margin_mean": -0.24181463779547263,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 117
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-009",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 131.36990356445312,
+        "margin_mean": -0.0706433266472759,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 139
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-062",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 96.48492431640625,
+        "margin_mean": -0.14415519779917885,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 154,
+        "rejected_tokens": 201
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-069",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -6.7371826171875,
+        "margin_mean": 0.3257832434040928,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 135
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 49.94427490234375,
+        "margin_mean": 0.385949889485925,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 101,
+        "rejected_tokens": 104
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-068",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 86.38641357421875,
+        "margin_mean": 0.1733129407213876,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 175
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-013",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 55.8719482421875,
+        "margin_mean": 0.08793923242103396,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 101,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-074",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 42.465087890625,
+        "margin_mean": 0.25674660422585216,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 155
+      },
+      {
+        "id": "s1r2pair-cifar-p000-008-vs-009",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 33.027374267578125,
+        "margin_mean": 0.07983006572369922,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 132,
+        "rejected_tokens": 139
+      },
+      {
+        "id": "s1r2pair-cifar-p000-008-vs-006",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -85.95852661132812,
+        "margin_mean": -0.09969021575619497,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 132,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-059",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 102.6392822265625,
+        "margin_mean": -0.151122203697708,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 154,
+        "rejected_tokens": 204
+      }
+    ],
+    "gen_results": [
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-040",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 317,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: The current evaluation frequency (every 5 epochs) creates a \"stale gradient\" problem where the model trains for 5 epochs on stale validation feedback, causing suboptimal convergence and requiring more total epochs to reach 96% accuracy. By evaluating every epoch (removing the skip of 33 intermediate calls), we can detect accuracy plateaus or regressions immediately and adjust the learning rate or training dynamics proactively, reducing the total epochs needed to converge to 96%.\n\nMechanism: Removing the epoch skip transforms the training loop from a fixed-schedule process into an event-driven process. Each epoch's validation accuracy provides an immediate signal, allowing the training script to implement early stopping or learning rate decay the moment the model stops improving. This reduces the wall-clock time per epoch (by eliminating the overhead of skipping logic and potential Python GIL contention in the eval loop) and, more importantly, reduces the total number of epochs (`train_epochs`) required to reach the accuracy threshold, as the model converges faster with tighter feedback loops.\n\n**Falsification Criterion**\nIf running the experiment with `eval_every 1` epoch results in a `train_s` time that is **greater than or equal to** the incumbent `train_s` of 25.2259 seconds, the hypothesis is falsified. This would indicate that the overhead of frequent evaluation outweighs the convergence benefits, or that the model requires the full 43 epochs regardless of feedback frequency."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-073",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 333,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: The current evaluation frequency (every 5 epochs) creates a \"stale gradient\" problem where the model trains for 5 epochs on stale validation feedback, causing suboptimal convergence and requiring more total epochs to reach 96% accuracy. By evaluating every epoch (removing the skip of 33 intermediate calls), we can detect accuracy plateaus or regressions immediately and adjust the learning rate or training dynamics proactively, reducing the total epochs needed to converge to 96%.\n\nMechanism: Removing the epoch skip transforms the training loop from a fixed-schedule runner into an adaptive process. Each epoch's validation accuracy provides immediate feedback, allowing the training script to implement early stopping or learning rate decay the moment the model stops improving. This eliminates the \"dead time\" of training on unoptimized parameters and should reduce the total `train_epochs` required from 43 to a lower number (e.g., 35-40), thereby reducing `train_s` despite the slight per-epoch overhead of logging validation metrics.\n\n**Falsification Criterion**\nIf the experiment with `train_epochs` set to 43 and evaluation every epoch (no skips) results in a `train_s` value **greater than or equal to** the incumbent `train_s` of 25.2259 seconds, the hypothesis is falsified. This would indicate that the overhead of per-epoch evaluation and the lack of schedule adaptation outweigh the benefits of immediate feedback, confirming that the current skip strategy is optimal for this compute budget and accuracy target."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-004",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 269,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: The current baseline is bottlenecked by the optimizer's momentum accumulation and the data loader's CPU-GPU synchronization overhead, which together inflate wall-clock time without contributing to gradient signal quality. By switching to a momentum-free optimizer (SGD with Nesterov momentum disabled, effectively vanilla SGD) and enabling `pin_memory=True` in the data loader, we can eliminate the momentum buffer computation and overlap data preprocessing with GPU computation, respectively.\n\nMechanism: Vanilla SGD removes the per-parameter momentum buffer update step (`v_t = \\beta v_{t-1} + (1-\\beta) \\nabla L`), reducing FLOPs per iteration and memory bandwidth pressure. Simultaneously, `pin_memory=True` allows data tensors to be locked in memory and transferred to the GPU asynchronously via CUDA streams, hiding data loading latency behind the forward/backward pass. This dual optimization targets the two primary sources of idle GPU cycles in the current configuration.\n\n**Falsification Criterion**\nIf the wall-clock training time (`train_s`) does not decrease (i.e., remains >= 26.3560s) or test accuracy drops below 96.0% (airbench96), the hypothesis is falsified."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-043",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 332,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: The current evaluation frequency (every 5 epochs) creates a \"stale gradient\" problem where the model trains for 5 epochs on stale validation feedback, causing suboptimal convergence and requiring more total epochs to reach 96% accuracy. By evaluating every epoch (removing the skip of 33 intermediate calls), we can detect accuracy plateaus or regressions immediately and adjust the learning rate or training dynamics proactively, reducing the total epochs needed to converge to 96%.\n\nMechanism: Removing the epoch skip transforms the training loop from a fixed-schedule runner into an adaptive process. Each epoch's validation accuracy provides immediate feedback, allowing the training script to implement early stopping or learning rate decay the moment the model stops improving. This eliminates the \"dead time\" of training on unoptimized parameters and should reduce the total `train_epochs` required from 43 to a lower number (e.g., 35-40), thereby reducing `train_s` despite the slight per-epoch overhead of logging validation metrics.\n\n**Falsification Criterion**\nIf the experiment with `train_epochs` set to 43 and evaluation every epoch (no skips) results in a `train_s` time that is **greater than or equal to** the incumbent `train_s` of 25.2259 seconds, the hypothesis is falsified. This would indicate that the overhead of per-epoch evaluation and the lack of schedule adjustment outweigh the benefits of immediate feedback, confirming that the current skip strategy is optimal for this compute budget."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-067",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 335,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: The current evaluation frequency (every 5 epochs) creates a \"stale gradient\" problem where the model trains for 5 epochs on stale validation feedback, causing suboptimal convergence and requiring more total epochs to reach 96% accuracy. By evaluating every epoch (removing the skip of 33 intermediate calls), we can detect accuracy plateaus or regressions immediately and adjust the learning rate or training dynamics proactively, reducing the total epochs needed to converge to 96%.\n\nMechanism: Removing the epoch skip transforms the training loop from a fixed-schedule runner into an adaptive process. Each epoch's validation accuracy provides immediate feedback, allowing the training script to implement early stopping or learning rate decay the moment the model stops improving. This eliminates the \"dead time\" of training on unoptimized parameters and should reduce the total `train_epochs` required from 43 to a lower number (e.g., 35-40), thereby reducing `train_s` despite the slight per-epoch overhead of validation.\n\n**Falsification Criterion**\nIf the experiment with `train_epochs` set to 43 but evaluating every epoch (no skips) results in a `train_s` that is **greater than or equal to** the incumbent `train_s` of 25.2259 seconds, the hypothesis is falsified. This would indicate that the overhead of per-epoch validation and the fixed 43-epoch schedule outweighs the benefits of adaptive feedback, confirming that the current skip strategy is optimal for this compute budget and architecture."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-016",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 271,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: The current baseline is bottlenecked by the optimizer's momentum accumulation and the data loader's CPU-GPU synchronization overhead, which together inflate wall-clock time without contributing to gradient signal quality. By switching to a momentum-free optimizer (SGD with Nesterov momentum disabled, effectively vanilla SGD) and enabling `pin_memory=True` in the data loader, we can eliminate the momentum buffer computation and overlap data preprocessing with GPU computation, respectively.\n\nMechanism: Vanilla SGD removes the per-parameter momentum buffer update step (`v_t = \\beta v_{t-1} + (1-\\beta) \\nabla L`), reducing FLOPs per iteration and memory bandwidth pressure. Simultaneously, `pin_memory=True` utilizes pinned host memory to accelerate the transfer of batch tensors from host RAM to GPU VRAM via asynchronous DMA, hiding data loading latency behind the forward pass. This combination targets the two largest non-computational overheads in standard training loops.\n\n**Falsification Criterion**\nIf the experiment yields `train_s >= 26.3560` (i.e., wall-clock time does not decrease), the hypothesis is falsified, indicating that the optimizer choice and data transfer mechanism are not the primary bottlenecks for this architecture/configuration."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-013",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 244,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: The current baseline is bottlenecked by the optimizer's momentum accumulation and the data loader's CPU-GPU synchronization overhead, which together inflate wall-clock time without contributing to gradient signal quality. By switching to a momentum-free optimizer (SGD with Nesterov momentum disabled, effectively vanilla SGD) and enabling `pin_memory=True` in the data loader, we can eliminate the momentum buffer computation and overlap data preprocessing with GPU computation, respectively.\n\nMechanism: Vanilla SGD removes the per-parameter momentum buffer update step (`v_t = \\beta v_{t-1} + (1-\\beta) \\nabla L`), reducing FLOPs per iteration and memory bandwidth pressure. Simultaneously, `pin_memory=True` utilizes pinned host memory to accelerate the transfer of batch tensors from host RAM to the GPU device, hiding the data loading latency behind the forward/backward pass.\n\n**Falsification Criterion**\nThe experiment is falsified if the resulting `train_s` is strictly greater than the incumbent `train_s=26.3560`, or if test accuracy drops below the 96.0% threshold."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-001",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 271,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: The current baseline is bottlenecked by the optimizer's momentum accumulation and the data loader's CPU-GPU synchronization overhead, which together inflate wall-clock time without contributing to gradient signal quality. By switching to a momentum-free optimizer (SGD with Nesterov momentum disabled, effectively vanilla SGD) and enabling `pin_memory=True` in the data loader, we can eliminate the momentum buffer computation and overlap data preprocessing with GPU computation, respectively.\n\nMechanism: Vanilla SGD removes the per-parameter momentum buffer update step (`v_t = \\beta v_{t-1} + (1-\\beta) \\nabla L`), reducing FLOPs per iteration and memory bandwidth pressure. Simultaneously, `pin_memory=True` utilizes pinned host memory to accelerate the transfer of batch tensors from host RAM to GPU VRAM via asynchronous DMA, hiding data loading latency behind the forward pass. This combination targets the two largest non-computational overheads in standard training loops.\n\n**Falsification Criterion**\nIf the experiment yields `train_s >= 26.3560` (i.e., wall-clock time does not decrease), the hypothesis is falsified, indicating that the optimizer choice and data transfer mechanism are not the primary bottlenecks for this architecture/configuration."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 271,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: The current baseline is bottlenecked by the optimizer's momentum accumulation and the data loader's CPU-GPU synchronization overhead, which together inflate wall-clock time without contributing to gradient signal quality. By switching to a momentum-free optimizer (SGD with Nesterov momentum disabled, effectively vanilla SGD) and enabling `pin_memory=True` in the data loader, we can eliminate the momentum buffer computation and overlap data preprocessing with GPU computation, respectively.\n\nMechanism: Vanilla SGD removes the per-parameter momentum buffer update step (`v_t = \\beta v_{t-1} + (1-\\beta) \\nabla L`), reducing FLOPs per iteration and memory bandwidth pressure. Simultaneously, `pin_memory=True` utilizes pinned host memory to accelerate the transfer of batch tensors from host RAM to GPU VRAM via asynchronous DMA, hiding data loading latency behind the forward pass. This combination targets the two largest non-computational overheads in standard training loops.\n\n**Falsification Criterion**\nIf the experiment yields `train_s >= 26.3560` (i.e., wall-clock time does not decrease), the hypothesis is falsified, indicating that the optimizer choice and data transfer mechanism are not the primary bottlenecks for this architecture/configuration."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 244,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: The current baseline is bottlenecked by the optimizer's momentum accumulation and the data loader's CPU-GPU synchronization overhead, which together inflate wall-clock time without contributing to gradient signal quality. By switching to a momentum-free optimizer (SGD with Nesterov momentum disabled, effectively vanilla SGD) and enabling `pin_memory=True` in the data loader, we can eliminate the momentum buffer computation and overlap data preprocessing with GPU computation, respectively.\n\nMechanism: Vanilla SGD removes the per-parameter momentum buffer update step (`v_t = \\beta v_{t-1} + (1-\\beta) \\nabla L`), reducing FLOPs per iteration and memory bandwidth pressure. Simultaneously, `pin_memory=True` utilizes pinned host memory to accelerate the transfer of batch tensors from host RAM to the GPU device, hiding the data loading latency behind the forward/backward pass.\n\n**Falsification Criterion**\nThe experiment is falsified if the resulting `train_s` is strictly greater than the incumbent `train_s=26.3560`, or if test accuracy drops below the 96.0% threshold."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 244,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: The current baseline is bottlenecked by the optimizer's momentum accumulation and the data loader's CPU-GPU synchronization overhead, which together inflate wall-clock time without contributing to gradient signal quality. By switching to a momentum-free optimizer (SGD with Nesterov momentum disabled, effectively vanilla SGD) and enabling `pin_memory=True` in the data loader, we can eliminate the momentum buffer computation and overlap data preprocessing with GPU computation, respectively.\n\nMechanism: Vanilla SGD removes the per-parameter momentum buffer update step (`v_t = \\beta v_{t-1} + (1-\\beta) \\nabla L`), reducing FLOPs per iteration and memory bandwidth pressure. Simultaneously, `pin_memory=True` utilizes pinned host memory to accelerate the transfer of batch tensors from host RAM to the GPU device, hiding the data loading latency behind the forward/backward pass.\n\n**Falsification Criterion**\nThe experiment is falsified if the resulting `train_s` is strictly greater than the incumbent `train_s=26.3560`, or if test accuracy drops below the 96.0% threshold."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-046",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 310,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: The current evaluation frequency (every 5 epochs) creates a \"stale gradient\" problem where the model trains for 5 epochs on stale validation feedback, causing suboptimal convergence and requiring more total epochs to reach 96% accuracy. By evaluating every epoch (removing the skip of 33 intermediate calls), we can detect accuracy plateaus or regressions immediately and adjust the learning rate or training dynamics proactively, reducing the total epochs needed to converge to 96%.\n\nMechanism: Removing the epoch skip transforms the training loop from a fixed-schedule process into an event-driven process. Each epoch's validation accuracy provides an immediate signal, allowing the training script to implement early stopping or learning rate decay the moment the model stops improving. This reduces the wall-clock time per epoch slightly (by eliminating the overhead of skipping logic and enabling more efficient state saves) and, more importantly, reduces the total number of epochs required to reach the accuracy threshold, thereby reducing total train_s.\n\n**Falsification Criterion**\nIf running the experiment with `train_epochs` adjusted to evaluate every epoch results in a final `train_s` that is **greater than or equal to** the incumbent's 25.2259 seconds, the hypothesis is falsified. This would indicate that the overhead of frequent evaluation outweighs the convergence benefits, or that the model requires the full 43 epochs regardless of feedback frequency to reach 96% accuracy."
+      }
+    ],
+    "transfer_results": []
+  },
+  "nem-aot-sft": {
+    "name": "nem-dev-nem-aot-sft",
+    "model_path": "nem-stage1-sft-merged",
+    "adapter_path": "nem-aot-sft/checkpoint-140",
+    "n_pairs": 39,
+    "pairwise_acc_sum": 0.5897435897435898,
+    "pairwise_acc_mean": 0.5897435897435898,
+    "schema_valid_rate": 1.0,
+    "mean_completion_tokens": 201.66666666666666,
+    "transfer_ml_jargon_leak_rate": 0.0,
+    "live_discovery": {},
+    "elapsed_seconds": 203.361093325,
+    "peak_memory_gib": 62.508544921875,
+    "pair_results": [
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-040",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 25.20391845703125,
+        "margin_mean": 0.31934636786973813,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 145
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-073",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -58.79571533203125,
+        "margin_mean": 0.4542166529623808,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-004",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 6.016754150390625,
+        "margin_mean": 0.3414668396153808,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 129
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-043",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -12.403533935546875,
+        "margin_mean": 0.8541558760078618,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 109
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-067",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -38.2362060546875,
+        "margin_mean": 0.19738353226421124,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 127
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-016",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -73.77069091796875,
+        "margin_mean": 0.2930555539095159,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 103
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-013",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -26.61102294921875,
+        "margin_mean": 0.4079862216820467,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-001",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 28.685302734375,
+        "margin_mean": -0.5479193340427697,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 131
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -42.833984375,
+        "margin_mean": 0.5633262569068846,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 104
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -72.0205078125,
+        "margin_mean": 0.058229437033804565,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 113
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 2.889068603515625,
+        "margin_mean": -0.27956098187014655,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 113
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-046",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -11.546539306640625,
+        "margin_mean": 0.7213775259293032,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 114
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-006",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 12.71795654296875,
+        "margin_mean": -0.20117046214916057,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-002",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -24.509613037109375,
+        "margin_mean": -0.435742379880772,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 109
+      },
+      {
+        "id": "s2r2pair-omnideconv_deconvolution-step10-vs-step8-1",
+        "task_family": "s2_omnideconv_deconvolution",
+        "margin_sum": -86.9443359375,
+        "margin_mean": -0.33952906926721305,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 590,
+        "rejected_tokens": 651
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 46.7227783203125,
+        "margin_mean": 0.2284602629832735,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 96,
+        "rejected_tokens": 104
+      },
+      {
+        "id": "s2r2pair-omnideconv_deconvolution-step7-vs-step8-0",
+        "task_family": "s2_omnideconv_deconvolution",
+        "margin_sum": -43.2957763671875,
+        "margin_mean": -0.06357302275704546,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 652,
+        "rejected_tokens": 651
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-052",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 4.6904296875,
+        "margin_mean": 0.38494192775216884,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 134
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-004",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 95.57351684570312,
+        "margin_mean": 0.006600845691769663,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 96,
+        "rejected_tokens": 129
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-014",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 11.292205810546875,
+        "margin_mean": -0.25159852466755694,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-014",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 25.93939208984375,
+        "margin_mean": -0.248674099687217,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-008-vs-014",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -65.37615966796875,
+        "margin_mean": -0.15763207235826338,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 132,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 17.5362548828125,
+        "margin_mean": -0.2766365568898066,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 113
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-042",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -28.00213623046875,
+        "margin_mean": -0.04759194031991676,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 154,
+        "rejected_tokens": 145
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-009",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 104.36541748046875,
+        "margin_mean": -0.034672933644111836,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 139
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-016",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 1.138885498046875,
+        "margin_mean": -0.04473486499443524,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 103
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-006",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -76.83880615234375,
+        "margin_mean": 0.1336955317744506,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-003",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -49.5216064453125,
+        "margin_mean": 0.1618533012194514,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 117
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-003",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 40.03515625,
+        "margin_mean": -0.17301269270415975,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 117
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-009",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 119.01260375976562,
+        "margin_mean": -0.03174850866377188,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 139
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-062",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 114.04302978515625,
+        "margin_mean": 0.019140927868773083,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 201
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-069",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 1.421844482421875,
+        "margin_mean": 0.3405114346825773,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 135
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 32.075592041015625,
+        "margin_mean": 0.22553583800293353,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 101,
+        "rejected_tokens": 104
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-068",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 99.16421508789062,
+        "margin_mean": 0.28530192585734593,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 175
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-013",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 48.298553466796875,
+        "margin_mean": 0.07019580277809556,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 101,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-074",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 48.091766357421875,
+        "margin_mean": 0.29514307694101527,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 155
+      },
+      {
+        "id": "s1r2pair-cifar-p000-008-vs-009",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 27.697052001953125,
+        "margin_mean": 0.05929351866518173,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 132,
+        "rejected_tokens": 139
+      },
+      {
+        "id": "s1r2pair-cifar-p000-008-vs-006",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -78.59759521484375,
+        "margin_mean": -0.11012843482020696,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 132,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-059",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 124.21453857421875,
+        "margin_mean": 0.034240524490158464,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 204
+      }
+    ],
+    "gen_results": [
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-040",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 218,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: Eliminating the per-epoch evaluation entirely (replacing it with a single final evaluation) will reduce `train_s` by ~1.3s without degrading final test accuracy, because the intermediate validation calls are pure logging overhead that do not influence model weights or training dynamics.\n\nMechanism: Set `eval_every` to the total epoch count (e.g., 43) so validation accuracy is only computed once at training termination. This removes the per-epoch `torch.no_grad()` context, forward/backward pass through the validation dataloader, and metric aggregation overhead from every epoch, directly shaving ~1.3s off the wall-clock time as observed in the incumbent's savings.\n\n**Falsification Criterion**\nIf the experiment yields `train_s` >= 25.2259 (i.e., no improvement or a slowdown) OR test accuracy drops below 96.0%, the hypothesis is falsified and the per-epoch eval must be retained."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-073",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 218,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: Eliminating the per-epoch evaluation entirely (replacing it with a single final evaluation) will reduce `train_s` by ~1.3s without degrading final test accuracy, because the intermediate validation calls are pure logging overhead that do not influence model weights or training dynamics.\n\nMechanism: Set `eval_every` to the total epoch count (e.g., 43) so validation accuracy is only computed once at training termination. This removes the per-epoch `torch.no_grad()` context, forward/backward pass through the validation dataloader, and metric aggregation overhead from every epoch, directly shaving ~1.3s off the wall-clock time as observed in the incumbent's savings.\n\n**Falsification Criterion**\nIf the experiment yields `train_s` >= 25.2259 (i.e., no improvement or a slowdown) OR test accuracy drops below 96.0%, the hypothesis is falsified and the per-epoch eval must be retained."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-004",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 190,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A 1-cycle LR schedule with a warmup period of 5 epochs and a cosine decay to 0, combined with a batch size of 256 and no weight decay, will achieve >=96.0% test accuracy in under 25 seconds on the CIFAR-10 airbench benchmark.\n\nMechanism: The 1-cycle schedule is known to consistently reach high test accuracy faster than cosine or step decay schedules on CIFAR-10. A 5-epoch warmup prevents early instability, and omitting weight decay reduces compute overhead while maintaining accuracy for this architecture/configuration.\n\n**Falsification Criterion**\nThe next experiment fails to beat the incumbent if its `train_s` is >= 25.0000 OR if it does not reach >=96.0% test accuracy within the allotted compute budget."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-043",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 218,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: Eliminating the per-epoch evaluation entirely (replacing it with a single final evaluation) will reduce `train_s` by ~1.3s without degrading final test accuracy, because the intermediate validation calls are pure logging overhead that do not influence model weights or training dynamics.\n\nMechanism: Set `eval_every` to the total epoch count (e.g., 43) so validation accuracy is only computed once at training termination. This removes the per-epoch `torch.no_grad()` context, forward/backward pass through the validation dataloader, and metric aggregation overhead from every epoch, directly shaving ~1.3s off the wall-clock time as observed in the incumbent's savings.\n\n**Falsification Criterion**\nIf the experiment yields `train_s` >= 25.2259 (i.e., no improvement or a slowdown) OR test accuracy drops below 96.0%, the hypothesis is falsified and the per-epoch eval must be retained."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-067",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 220,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: Eliminating the per-epoch evaluation entirely (replacing it with a single final evaluation) will reduce `train_s` by ~1.3s without degrading final test accuracy, because the intermediate validation calls are pure logging overhead that do not influence model weights or training dynamics.\n\nMechanism: Set `eval_every` to the total epoch count (e.g., 43) so validation accuracy is only computed once at training termination. This removes the per-epoch `torch.no_grad()` context, forward/backward pass through the validation dataloader, and metric accumulation overhead from every epoch, directly shaving the observed ~1.3s wallclock penalty while preserving the final test accuracy >=96.0% target.\n\n**Falsification Criterion**\nIf the modified run produces `train_s` >= 25.2259 (i.e., no measurable wallclock improvement) OR final test accuracy drops below 96.0%, the hypothesis is falsified and the incumbent is retained."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-016",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 190,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A 1-cycle LR schedule with a warmup period of 5 epochs and a cosine decay to 0, combined with a batch size of 256 and no weight decay, will achieve >=96.0% test accuracy in under 25 seconds on the CIFAR-10 airbench benchmark.\n\nMechanism: The 1-cycle schedule is known to consistently reach high test accuracy faster than cosine or step decay schedules on CIFAR-10. A 5-epoch warmup prevents early instability, and omitting weight decay reduces compute overhead while maintaining accuracy for this architecture/configuration.\n\n**Falsification Criterion**\nThe next experiment fails to beat the incumbent if its `train_s` is >= 25.0000 OR if it does not reach >=96.0% test accuracy within the allotted compute budget."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-013",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 190,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A 1-cycle LR schedule with a warmup period of 5 epochs and a cosine decay to 0, combined with a batch size of 256 and no weight decay, will achieve >=96.0% test accuracy in under 25 seconds on the CIFAR-10 airbench benchmark.\n\nMechanism: The 1-cycle schedule is known to consistently reach high test accuracy faster than cosine or step decay schedules on CIFAR-10. A 5-epoch warmup prevents early instability, and omitting weight decay reduces compute overhead while maintaining accuracy for this architecture/configuration.\n\n**Falsification Criterion**\nThe next experiment fails to beat the incumbent if its `train_s` is >= 25.0000 OR if it does not reach >=96.0% test accuracy within the allotted compute budget."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-001",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 190,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A 1-cycle LR schedule with a warmup period of 5 epochs and a cosine decay to 0, combined with a batch size of 256 and no weight decay, will achieve >=96.0% test accuracy in under 25 seconds on the CIFAR-10 airbench benchmark.\n\nMechanism: The 1-cycle schedule is known to consistently reach high test accuracy faster than cosine or step decay schedules on CIFAR-10. A 5-epoch warmup prevents early instability, and omitting weight decay reduces compute overhead while maintaining accuracy for this architecture/configuration.\n\n**Falsification Criterion**\nThe next experiment fails to beat the incumbent if its `train_s` is >= 25.0000 OR if it does not reach >=96.0% test accuracy within the allotted compute budget."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 190,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A 1-cycle LR schedule with a warmup period of 5 epochs and a cosine decay to 0, combined with a batch size of 256 and no weight decay, will achieve >=96.0% test accuracy in under 25 seconds on the CIFAR-10 airbench benchmark.\n\nMechanism: The 1-cycle schedule is known to consistently reach high test accuracy faster than cosine or step decay schedules on CIFAR-10. A 5-epoch warmup prevents early instability, and omitting weight decay reduces compute overhead while maintaining accuracy for this architecture/configuration.\n\n**Falsification Criterion**\nThe next experiment fails to beat the incumbent if its `train_s` is >= 25.0000 OR if it does not reach >=96.0% test accuracy within the allotted compute budget."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 190,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A 1-cycle LR schedule with a warmup period of 5 epochs and a cosine decay to 0, combined with a batch size of 256 and no weight decay, will achieve >=96.0% test accuracy in under 25 seconds on the CIFAR-10 airbench benchmark.\n\nMechanism: The 1-cycle schedule is known to consistently reach high test accuracy faster than cosine or step decay schedules on CIFAR-10. A 5-epoch warmup prevents early instability, and omitting weight decay reduces compute overhead while maintaining accuracy for this architecture/configuration.\n\n**Falsification Criterion**\nThe next experiment fails to beat the incumbent if its `train_s` is >= 25.0000 OR if it does not reach >=96.0% test accuracy within the allotted compute budget."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 190,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A 1-cycle LR schedule with a warmup period of 5 epochs and a cosine decay to 0, combined with a batch size of 256 and no weight decay, will achieve >=96.0% test accuracy in under 25 seconds on the CIFAR-10 airbench benchmark.\n\nMechanism: The 1-cycle schedule is known to consistently reach high test accuracy faster than cosine or step decay schedules on CIFAR-10. A 5-epoch warmup prevents early instability, and omitting weight decay reduces compute overhead while maintaining accuracy for this architecture/configuration.\n\n**Falsification Criterion**\nThe next experiment fails to beat the incumbent if its `train_s` is >= 25.0000 OR if it does not reach >=96.0% test accuracy within the allotted compute budget."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-046",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 216,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: Eliminating the per-epoch evaluation entirely (replacing it with a single final evaluation) will reduce `train_s` by ~1.3s without degrading final test accuracy, because the intermediate validation calls are pure logging overhead that do not influence model weights or training dynamics.\n\nMechanism: Set `eval_every` to the total epoch count (e.g., 43) so validation accuracy is only computed once at training termination. This removes the per-epoch `torch.no_grad()` context, forward/backward pass through the validation dataloader, and metric aggregation overhead from every epoch, directly shaving ~1.3s off the wall-clock time as observed in the incumbent's skip pattern.\n\n**Falsification Criterion**\nIf the experiment yields `train_s` >= 25.2259 (i.e., no measurable time improvement) or test accuracy drops below 96.0%, the hypothesis is falsified and per-epoch evaluation must be retained."
+      }
+    ],
+    "transfer_results": []
+  },
+  "nem-aot-shuffled": {
+    "name": "nem-dev-nem-aot-shuffled",
+    "model_path": "nem-stage1-sft-merged",
+    "adapter_path": "nem-aot-shuffled/checkpoint-140",
+    "n_pairs": 39,
+    "pairwise_acc_sum": 0.5384615384615384,
+    "pairwise_acc_mean": 0.6153846153846154,
+    "schema_valid_rate": 1.0,
+    "mean_completion_tokens": 223.41666666666666,
+    "transfer_ml_jargon_leak_rate": 0.0,
+    "live_discovery": {},
+    "elapsed_seconds": 174.741405447,
+    "peak_memory_gib": 62.508544921875,
+    "pair_results": [
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-040",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 10.0828857421875,
+        "margin_mean": 0.22066099898888814,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 145
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-073",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -71.734375,
+        "margin_mean": 0.3728258684313368,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-004",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 5.27899169921875,
+        "margin_mean": 0.3413698950479196,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 129
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-043",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -37.141754150390625,
+        "margin_mean": 0.6644315725285859,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 109
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-067",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -50.90185546875,
+        "margin_mean": 0.11682694381774716,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 127
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-016",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -75.82000732421875,
+        "margin_mean": 0.29240556982342847,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 103
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-013",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -27.376708984375,
+        "margin_mean": 0.4135208019311878,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-001",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 32.86224365234375,
+        "margin_mean": -0.5234482452159619,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 131
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -42.51324462890625,
+        "margin_mean": 0.5850066160544372,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 104
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -74.944091796875,
+        "margin_mean": 0.04562129242933599,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 113
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 8.433349609375,
+        "margin_mean": -0.2289137198945279,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 113
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-046",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -23.304168701171875,
+        "margin_mean": 0.6498838656310966,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 114
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-006",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 11.56689453125,
+        "margin_mean": -0.21491170812536176,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-002",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -21.766265869140625,
+        "margin_mean": -0.40948011474720225,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 109
+      },
+      {
+        "id": "s2r2pair-omnideconv_deconvolution-step10-vs-step8-1",
+        "task_family": "s2_omnideconv_deconvolution",
+        "margin_sum": -84.70703125,
+        "margin_mean": -0.33292217545143243,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 590,
+        "rejected_tokens": 651
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 51.342041015625,
+        "margin_mean": 0.27074168278620814,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 96,
+        "rejected_tokens": 104
+      },
+      {
+        "id": "s2r2pair-omnideconv_deconvolution-step7-vs-step8-0",
+        "task_family": "s2_omnideconv_deconvolution",
+        "margin_sum": -42.959716796875,
+        "margin_mean": -0.06308331244702736,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 652,
+        "rejected_tokens": 651
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-052",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -2.048797607421875,
+        "margin_mean": 0.3481094558517652,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 134
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-004",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 99.13427734375,
+        "margin_mean": 0.027104961779690573,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 96,
+        "rejected_tokens": 129
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-014",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 23.63482666015625,
+        "margin_mean": -0.1424568691902306,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-014",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 34.1126708984375,
+        "margin_mean": -0.1821867901345957,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-008-vs-014",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -64.92535400390625,
+        "margin_mean": -0.14208033464956982,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 132,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 18.91119384765625,
+        "margin_mean": -0.268643640838893,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 113
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-042",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -42.495635986328125,
+        "margin_mean": -0.14194949569052984,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 154,
+        "rejected_tokens": 145
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-009",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 114.78656005859375,
+        "margin_mean": 0.044374054148543784,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 101,
+        "rejected_tokens": 139
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-016",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 7.55743408203125,
+        "margin_mean": 0.017870557499564566,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 101,
+        "rejected_tokens": 103
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-006",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -82.28839111328125,
+        "margin_mean": 0.09935322514286726,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-003",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -55.76019287109375,
+        "margin_mean": 0.11968984359349966,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 117
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-003",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 38.0950927734375,
+        "margin_mean": -0.19457508967472936,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 117
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-009",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 125.264404296875,
+        "margin_mean": 0.004644133204178669,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 96,
+        "rejected_tokens": 139
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-062",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 93.54586791992188,
+        "margin_mean": -0.10392275674248985,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 154,
+        "rejected_tokens": 201
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-069",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -10.236846923828125,
+        "margin_mean": 0.2668432928381659,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 135
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 40.86419677734375,
+        "margin_mean": 0.31047160373057325,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 101,
+        "rejected_tokens": 104
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-068",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 83.39450073242188,
+        "margin_mean": 0.1843672160359171,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 175
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-013",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 56.000732421875,
+        "margin_mean": 0.13898578960732388,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 101,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-074",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 38.161468505859375,
+        "margin_mean": 0.23049480820181545,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 155
+      },
+      {
+        "id": "s1r2pair-cifar-p000-008-vs-009",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 26.22637939453125,
+        "margin_mean": 0.04475058868920456,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 132,
+        "rejected_tokens": 139
+      },
+      {
+        "id": "s1r2pair-cifar-p000-008-vs-006",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -87.47113037109375,
+        "margin_mean": -0.17480525264033586,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 132,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-059",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 99.34539794921875,
+        "margin_mean": -0.10977090088077146,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 154,
+        "rejected_tokens": 204
+      }
+    ],
+    "gen_results": [
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-040",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 227,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A single `eval` call per epoch is sufficient to achieve the target accuracy, and the per-epoch evaluation overhead is the primary bottleneck in the current recipe.\n\nMechanism: The current recipe saves ~1.3s per epoch by skipping 33 of 43 intermediate `eval` calls (logging-only evaluations that do not update model weights or affect training dynamics). If the model converges to >=96.0% test accuracy using only the final validation evaluation (at epoch 43), the per-epoch `eval` calls are redundant overhead. Removing all intermediate `eval` calls and retaining only the final evaluation at the end of training will eliminate this overhead entirely, reducing `train_s` by approximately 1.3s per epoch * 43 epochs \u2248 56s, while maintaining the same final accuracy.\n\n**Falsification Criterion**\nIf the experiment runs to completion and the final test accuracy is <96.0%, the hypothesis is falsified, indicating that intermediate evaluations are necessary for convergence to the target accuracy."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-073",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 232,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A single `eval` call per epoch is sufficient to achieve the target accuracy, and the per-epoch evaluation overhead is the primary bottleneck in the current recipe.\n\nMechanism: The current recipe saves ~1.3s per epoch by skipping 33 of 43 intermediate `eval` calls (logging-only evaluations that do not update model weights or affect training dynamics). If the model converges to >=96.0% test accuracy using only the final validation evaluation (at epoch 43), the per-epoch `eval` calls are redundant overhead. Removing all intermediate `eval` calls and retaining only the final evaluation at the end of training will eliminate this overhead entirely, reducing `train_s` by approximately 55s (43 epochs * 1.3s/epoch) while maintaining the target accuracy threshold.\n\n**Falsification Criterion**\nIf the experiment runs to completion and the final test accuracy is <96.0%, the hypothesis is falsified, indicating that intermediate validation evaluations are necessary for convergence to the target accuracy within the given compute budget."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-004",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 222,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A 1-cycle LR schedule with a warmup phase and a cosine decay to zero, combined with a batch size of 256 and the AdamW optimizer (weight_decay=0.01), will achieve >=96.0% test accuracy in fewer than 26.3560 seconds of wall-clock training time on CIFAR-10.\n\nMechanism: The 1-cycle schedule dynamically adjusts the learning rate to traverse a broader region of the loss landscape than a static schedule, potentially finding a flatter minimum that generalizes better with fewer epochs. AdamW\u2019s decoupled weight decay regularizes the model effectively, and a batch size of 256 balances gradient estimation stability and GPU throughput, reducing the number of required iterations compared to smaller batches while maintaining hardware utilization.\n\n**Falsification Criterion**\nThe experiment is falsified if the final test accuracy is <96.0% or if the wall-clock training time exceeds 26.3560 seconds."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-043",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 227,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A single `eval` call per epoch is sufficient to achieve the target accuracy, and the per-epoch evaluation overhead is the primary bottleneck in the current recipe.\n\nMechanism: The current recipe saves ~1.3s per epoch by skipping 33 of 43 intermediate `eval` calls (logging-only evaluations that do not update model weights or affect training dynamics). If the model converges to >=96.0% test accuracy using only the final validation evaluation (at epoch 43), the per-epoch `eval` calls are redundant overhead. Removing all intermediate `eval` calls and retaining only the final evaluation at the end of training will eliminate this overhead entirely, reducing `train_s` by approximately 1.3s per epoch * 43 epochs \u2248 56s, while maintaining the same final accuracy.\n\n**Falsification Criterion**\nIf the experiment runs to completion and the final test accuracy is <96.0%, the hypothesis is falsified, indicating that intermediate evaluations are necessary for convergence to the target accuracy."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-067",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 227,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A single `eval` call per epoch is sufficient to achieve the target accuracy, and the per-epoch evaluation overhead is the primary bottleneck in the current recipe.\n\nMechanism: The current recipe saves ~1.3s per epoch by skipping 33 of 43 intermediate `eval` calls (logging-only evaluations that do not update model weights or affect training dynamics). If the model converges to >=96.0% test accuracy using only the final validation evaluation (at epoch 43), the per-epoch `eval` calls are redundant overhead. Removing all intermediate `eval` calls and retaining only the final evaluation at the end of training will eliminate this overhead entirely, reducing `train_s` by approximately 1.3s per epoch * 43 epochs \u2248 56s, while maintaining the same final accuracy.\n\n**Falsification Criterion**\nIf the experiment runs to completion and the final test accuracy is <96.0%, the hypothesis is falsified, indicating that intermediate evaluations are necessary for convergence to the target accuracy."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-016",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 218,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A 1-cycle LR schedule with a warmup phase and a cosine decay to zero, combined with a batch size of 256 and the AdamW optimizer (weight_decay=0.01), will achieve >=96.0% test accuracy in fewer than 26.3560 seconds of wall-clock training time on CIFAR-10.\n\nMechanism: The 1-cycle schedule dynamically adjusts the learning rate to traverse a broader region of the loss landscape than a static schedule, potentially finding a flatter minimum that generalizes better with fewer epochs. AdamW\u2019s decoupled weight decay regularizes the model effectively, and a batch size of 256 balances gradient estimation noise and GPU utilization efficiency, reducing idle cycles compared to smaller or larger batches.\n\n**Falsification Criterion**\nThe experiment is falsified if the final test accuracy is <96.0% or if the wall-clock training time exceeds 26.3560 seconds."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-013",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 222,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A 1-cycle LR schedule with a warmup phase and a cosine decay to zero, combined with a batch size of 256 and the AdamW optimizer (weight_decay=0.01), will achieve >=96.0% test accuracy in fewer than 26.3560 seconds of wall-clock training time on CIFAR-10.\n\nMechanism: The 1-cycle schedule dynamically adjusts the learning rate to traverse a broader region of the loss landscape than a static schedule, potentially finding a flatter minimum that generalizes better with fewer epochs. AdamW\u2019s decoupled weight decay regularizes the model effectively, and a batch size of 256 balances gradient estimation noise and GPU utilization efficiency, reducing idle cycles compared to smaller or larger batches.\n\n**Falsification Criterion**\nThe experiment is falsified if the final test accuracy is <96.0% or if the wall-clock training time (train_s) exceeds 26.3560 seconds."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-001",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 225,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A 1-cycle LR schedule with a warmup phase and a cosine decay to zero, combined with a batch size of 256 and the AdamW optimizer (weight_decay=0.01), will achieve >=96.0% test accuracy in fewer than 26.3560 seconds of wall-clock training time on CIFAR-10.\n\nMechanism: The 1-cycle schedule dynamically adjusts the learning rate to traverse a broader region of the loss landscape than a static schedule, potentially finding a flatter minimum that generalizes better with fewer epochs. AdamW\u2019s decoupled weight decay regularizes the model effectively, and a batch size of 256 optimizes the trade-off between gradient estimation noise and GPU utilization on typical hardware, reducing idle cycles compared to smaller or larger batches.\n\n**Falsification Criterion**\nThe experiment is falsified if the final test accuracy is <96.0% or if the wall-clock training time exceeds 26.3560 seconds."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 218,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A 1-cycle LR schedule with a warmup phase and a cosine decay to zero, combined with a batch size of 256 and the AdamW optimizer (weight_decay=0.01), will achieve >=96.0% test accuracy in fewer than 26.3560 seconds of wall-clock training time on CIFAR-10.\n\nMechanism: The 1-cycle schedule dynamically adjusts the learning rate to traverse a broader region of the loss landscape than a static schedule, potentially finding a flatter minimum that generalizes better with fewer epochs. AdamW\u2019s decoupled weight decay regularizes the model effectively, and a batch size of 256 balances gradient estimation noise and GPU utilization efficiency, reducing idle cycles compared to smaller or larger batches.\n\n**Falsification Criterion**\nThe experiment is falsified if the final test accuracy is <96.0% or if the wall-clock training time exceeds 26.3560 seconds."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 222,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A 1-cycle LR schedule with a warmup phase and a cosine decay to zero, combined with a batch size of 256 and the AdamW optimizer (weight_decay=0.01), will achieve >=96.0% test accuracy in fewer than 26.3560 seconds of wall-clock training time on CIFAR-10.\n\nMechanism: The 1-cycle schedule dynamically adjusts the learning rate to traverse a broader region of the loss landscape than a static schedule, potentially finding a flatter minimum that generalizes better with fewer epochs. AdamW\u2019s decoupled weight decay regularizes the model effectively, and a batch size of 256 balances gradient estimation stability and GPU throughput, reducing the number of required iterations compared to smaller batches while maintaining hardware utilization.\n\n**Falsification Criterion**\nThe experiment is falsified if the final test accuracy is <96.0% or if the wall-clock training time exceeds 26.3560 seconds."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 218,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A 1-cycle LR schedule with a warmup phase and a cosine decay to zero, combined with a batch size of 256 and the AdamW optimizer (weight_decay=0.01), will achieve >=96.0% test accuracy in fewer than 26.3560 seconds of wall-clock training time on CIFAR-10.\n\nMechanism: The 1-cycle schedule dynamically adjusts the learning rate to traverse a broader region of the loss landscape than a static schedule, potentially finding a flatter minimum that generalizes better with fewer epochs. AdamW\u2019s decoupled weight decay regularizes the model effectively, and a batch size of 256 balances gradient estimation noise and GPU utilization efficiency, reducing idle cycles compared to smaller or larger batches.\n\n**Falsification Criterion**\nThe experiment is falsified if the final test accuracy is <96.0% or if the wall-clock training time exceeds 26.3560 seconds."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-046",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 223,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "**Hypothesis & Mechanism**\nHypothesis: A single `eval` call per epoch is sufficient to achieve the target accuracy, and the per-epoch evaluation overhead is the primary bottleneck in the current recipe.\n\nMechanism: The current recipe saves ~1.3s per epoch by skipping 33 of 43 intermediate `eval` calls (logging-only evaluations that do not update model weights or affect training dynamics). By removing the conditional skip logic and running `eval` every epoch, we can verify if the accuracy target is met with a single evaluation per epoch. If the target accuracy is achieved, the total wall-clock time will decrease because the overhead of the skip logic and the associated bookkeeping is eliminated, and the training loop becomes more streamlined.\n\n**Falsification Criterion**\nIf running the recipe with `eval` every epoch results in test accuracy < 96.0% at epoch 43, or if the wall-clock time `train_s` increases compared to the incumbent (25.2259s), the hypothesis is falsified."
+      }
+    ],
+    "transfer_results": []
+  },
+  "nem-smpo": {
+    "name": "nem-dev-nem-smpo",
+    "model_path": "nem-stage1-sft-merged",
+    "adapter_path": "nem-smpo/checkpoint-140",
+    "n_pairs": 39,
+    "pairwise_acc_sum": 0.5641025641025641,
+    "pairwise_acc_mean": 0.5641025641025641,
+    "schema_valid_rate": 1.0,
+    "mean_completion_tokens": 122.0,
+    "transfer_ml_jargon_leak_rate": 0.0,
+    "live_discovery": {},
+    "elapsed_seconds": 107.81351196700001,
+    "peak_memory_gib": 62.500732421875,
+    "pair_results": [
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-040",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 7.319580078125,
+        "margin_mean": 0.16731200843875937,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 145
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-073",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -59.063446044921875,
+        "margin_mean": 0.25483477190172765,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-004",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 6.06585693359375,
+        "margin_mean": 0.2727371925531432,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 129
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-043",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 6.65789794921875,
+        "margin_mean": 0.838176180520132,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 109
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-067",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -45.106353759765625,
+        "margin_mean": 0.04500495808440763,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 127
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-016",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -82.9837646484375,
+        "margin_mean": -0.03297708258273935,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 144,
+        "rejected_tokens": 103
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-013",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -31.18829345703125,
+        "margin_mean": 0.21830468661543256,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-001",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 29.071929931640625,
+        "margin_mean": -0.3508095850471322,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 131
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -45.87786865234375,
+        "margin_mean": 0.3054625682341745,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 104
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -69.1732177734375,
+        "margin_mean": -0.07962465989554524,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 144,
+        "rejected_tokens": 113
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 7.6224517822265625,
+        "margin_mean": -0.14570143587758655,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 113
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-046",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -17.72222900390625,
+        "margin_mean": 0.5049964763982935,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 114
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-006",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 3.28076171875,
+        "margin_mean": -0.20780665786178032,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-002",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -15.1336669921875,
+        "margin_mean": -0.2861603334842513,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 109
+      },
+      {
+        "id": "s2r2pair-omnideconv_deconvolution-step10-vs-step8-1",
+        "task_family": "s2_omnideconv_deconvolution",
+        "margin_sum": -87.3389892578125,
+        "margin_mean": -0.33244917198005774,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 590,
+        "rejected_tokens": 651
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 27.856597900390625,
+        "margin_mean": 0.10295523129976702,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 96,
+        "rejected_tokens": 104
+      },
+      {
+        "id": "s2r2pair-omnideconv_deconvolution-step7-vs-step8-0",
+        "task_family": "s2_omnideconv_deconvolution",
+        "margin_sum": -35.6937255859375,
+        "margin_mean": -0.05201479136996068,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 652,
+        "rejected_tokens": 651
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-052",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 13.7525634765625,
+        "margin_mean": 0.38357072487476396,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 134
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-004",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 79.80032348632812,
+        "margin_mean": 0.07022985561873574,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 96,
+        "rejected_tokens": 129
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-014",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 18.736602783203125,
+        "margin_mean": -0.0814309877616497,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-014",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 15.675399780273438,
+        "margin_mean": -0.21786154871401586,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-008-vs-014",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -60.45558166503906,
+        "margin_mean": -0.20997775433405885,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 132,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 4.561248779296875,
+        "margin_mean": -0.2821319968299527,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 113
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-042",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -24.20361328125,
+        "margin_mean": -0.05008932507417141,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 154,
+        "rejected_tokens": 145
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-009",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 112.42835998535156,
+        "margin_mean": 0.2600990326386401,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 101,
+        "rejected_tokens": 139
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-016",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -6.1880950927734375,
+        "margin_mean": -0.09905385856478066,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 101,
+        "rejected_tokens": 103
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-006",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -70.45370483398438,
+        "margin_mean": -0.0052993209273728414,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 144,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-003",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -40.229156494140625,
+        "margin_mean": 0.10411860800196959,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 144,
+        "rejected_tokens": 117
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-003",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 33.50531005859375,
+        "margin_mean": -0.09838872893243789,
+        "correct_sum": true,
+        "correct_mean": false,
+        "chosen_tokens": 96,
+        "rejected_tokens": 117
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-009",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 109.36715698242188,
+        "margin_mean": 0.12366847168627393,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 96,
+        "rejected_tokens": 139
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-062",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 109.71142578125,
+        "margin_mean": 0.10568919745327743,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 201
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-069",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -2.44482421875,
+        "margin_mean": 0.24680587966720768,
+        "correct_sum": false,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 135
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 30.917800903320312,
+        "margin_mean": 0.2393857922521332,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 101,
+        "rejected_tokens": 104
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-068",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 81.42111206054688,
+        "margin_mean": 0.23938801554890432,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 175
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-013",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 45.60737609863281,
+        "margin_mean": 0.15222791063339125,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 101,
+        "rejected_tokens": 115
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-074",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 36.7537841796875,
+        "margin_mean": 0.224977345140998,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 155
+      },
+      {
+        "id": "s1r2pair-cifar-p000-008-vs-009",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 33.236175537109375,
+        "margin_mean": 0.13155226606623094,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 132,
+        "rejected_tokens": 139
+      },
+      {
+        "id": "s1r2pair-cifar-p000-008-vs-006",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": -72.8502197265625,
+        "margin_mean": -0.1999228634818233,
+        "correct_sum": false,
+        "correct_mean": false,
+        "chosen_tokens": 132,
+        "rejected_tokens": 108
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-059",
+        "task_family": "s1_cifar_airbench96",
+        "margin_sum": 116.2432861328125,
+        "margin_mean": 0.1084730489763377,
+        "correct_sum": true,
+        "correct_mean": true,
+        "chosen_tokens": 154,
+        "rejected_tokens": 204
+      }
+    ],
+    "gen_results": [
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-040",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 129,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "Hypothesis & Mechanism:\nReplace the current SGD optimizer with AdamW (lr=0.001, weight_decay=0.05) and add a cosine LR warmup for the first 5 epochs. AdamW\u2019s per-parameter adaptivity and decoupled weight decay typically yields faster convergence on CIFAR-10, while the warmup stabilizes early training dynamics.\n\nFalsification Criterion:\nMeasure train_s on the next fixed-budget host run; accept only if train_s drops below 25.2259 and final test accuracy meets or exceeds 96.0%."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-073",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 129,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "Hypothesis & Mechanism:\nReplace the current SGD optimizer with AdamW (lr=0.001, weight_decay=0.05) and add a cosine LR warmup for the first 5 epochs. AdamW\u2019s per-parameter adaptivity and decoupled weight decay typically yields faster convergence on CIFAR-10, while the warmup stabilizes early training dynamics.\n\nFalsification Criterion:\nMeasure train_s on the next fixed-budget host run; accept only if train_s drops below 25.2259 and final test accuracy meets or exceeds 96.0%."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-004",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 117,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "Hypothesis & Mechanism:\nApply a single 1-cycle LR schedule with warmup (cosine decay) to the SGD optimizer, replacing the default step decay. This reduces LR warmup time and eliminates the 3-step cosine decay tail, cutting ~0.5s per epoch on CIFAR-10 while preserving accuracy.\n\nFalsification Criterion:\nVerify on the next held-out trial that test accuracy stays >=96.0% and train_s decreases by at least 0.1s; reject immediately if accuracy drops below threshold or time increases."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-043",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 129,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "Hypothesis & Mechanism:\nReplace the current SGD optimizer with AdamW (lr=0.001, weight_decay=0.05) and add a cosine LR warmup for the first 5 epochs. AdamW\u2019s per-parameter adaptivity and decoupled weight decay typically yields faster convergence on CIFAR-10, while the warmup stabilizes early training dynamics.\n\nFalsification Criterion:\nMeasure train_s on the next fixed-budget host run; accept only if train_s drops below 25.2259 and final test accuracy meets or exceeds 96.0%."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-067",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 129,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "Hypothesis & Mechanism:\nReplace the current SGD optimizer with AdamW (lr=0.001, weight_decay=0.05) and add a cosine LR warmup for the first 5 epochs. AdamW\u2019s per-parameter adaptivity and decoupled weight decay typically yields faster convergence on CIFAR-10, while the warmup stabilizes early training dynamics.\n\nFalsification Criterion:\nMeasure train_s on the next fixed-budget host run; accept only if train_s drops below 25.2259 and final test accuracy meets or exceeds 96.0%."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-016",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 117,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "Hypothesis & Mechanism:\nApply a single 1-cycle LR schedule with warmup (cosine decay) to the SGD optimizer, replacing the default step decay. This reduces LR warmup time and eliminates the 3-step cosine decay tail, cutting ~0.5s per epoch on CIFAR-10 while preserving accuracy.\n\nFalsification Criterion:\nVerify on the next held-out trial that test accuracy stays >=96.0% and train_s decreases by at least 0.1s; reject immediately if accuracy drops below threshold or time increases."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-013",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 117,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "Hypothesis & Mechanism:\nApply a single 1-cycle LR schedule with warmup (cosine decay) to the SGD optimizer, replacing the default step decay. This reduces LR warmup time and eliminates the 3-step cosine decay tail, cutting ~0.5s per epoch on CIFAR-10 while preserving accuracy.\n\nFalsification Criterion:\nVerify on the next held-out trial that test accuracy stays >=96.0% and train_s decreases by at least 0.1s; reject immediately if accuracy drops below threshold or time increases."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-026-vs-001",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 117,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "Hypothesis & Mechanism:\nApply a single 1-cycle LR schedule with warmup (cosine decay) to the SGD optimizer, replacing the default step decay. This reduces LR warmup time and eliminates the 3-step cosine decay tail, cutting ~0.5s per epoch on CIFAR-10 while preserving accuracy.\n\nFalsification Criterion:\nVerify on the next held-out trial that test accuracy stays >=96.0% and train_s decreases by at least 0.1s; reject immediately if accuracy drops below threshold or time increases."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-021",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 117,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "Hypothesis & Mechanism:\nApply a single 1-cycle LR schedule with warmup (cosine decay) to the SGD optimizer, replacing the default step decay. This reduces LR warmup time and eliminates the 3-step cosine decay tail, cutting ~0.5s per epoch on CIFAR-10 while preserving accuracy.\n\nFalsification Criterion:\nVerify on the next held-out trial that test accuracy stays >=96.0% and train_s decreases by at least 0.1s; reject immediately if accuracy drops below threshold or time increases."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-007-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 117,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "Hypothesis & Mechanism:\nApply a single 1-cycle LR schedule with warmup (cosine decay) to the SGD optimizer, replacing the default step decay. This reduces LR warmup time and eliminates the 3-step cosine decay tail, cutting ~0.5s per epoch on CIFAR-10 while preserving accuracy.\n\nFalsification Criterion:\nVerify on the next held-out trial that test accuracy stays >=96.0% and train_s decreases by at least 0.1s; reject immediately if accuracy drops below threshold or time increases."
+      },
+      {
+        "id": "s1r2pair-cifar-p000-030-vs-010",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 117,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "Hypothesis & Mechanism:\nApply a single 1-cycle LR schedule with warmup (cosine decay) to the SGD optimizer, replacing the default step decay. This reduces LR warmup time and eliminates the 3-step cosine decay tail, cutting ~0.5s per epoch on CIFAR-10 while preserving accuracy.\n\nFalsification Criterion:\nVerify on the next held-out trial that test accuracy stays >=96.0% and train_s decreases by at least 0.1s; reject immediately if accuracy drops below threshold or time increases."
+      },
+      {
+        "id": "s1r2pair-cifar-p030-070-vs-046",
+        "task_family": "s1_cifar_airbench96",
+        "completion_tokens": 129,
+        "at_cap": false,
+        "degenerate_repetition": false,
+        "schema_valid": true,
+        "taste_score": 1.0,
+        "reply": "Hypothesis & Mechanism:\nReplace the current SGD optimizer with AdamW (lr=0.001, weight_decay=0.05) and add a cosine LR warmup for the first 5 epochs. AdamW\u2019s per-parameter adaptivity and decoupled weight decay typically yields faster convergence on CIFAR-10, while the warmup stabilizes early training dynamics.\n\nFalsification Criterion:\nMeasure train_s on the next fixed-budget host run; accept only if train_s drops below 25.2259 and final test accuracy meets or exceeds 96.0%."
+      }
+    ],
+    "transfer_results": []
+  }
+}

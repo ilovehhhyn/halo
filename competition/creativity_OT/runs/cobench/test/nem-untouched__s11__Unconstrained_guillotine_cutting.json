@@ -1,0 +1,32 @@
+{
+ "task": "Unconstrained guillotine cutting",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Unconstrained guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 13,
+  "instances_with_a_number": 10,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'id'"
+  ],
+  "seconds": 2.8,
+  "step": 1
+ },
+ "best": {
+  "task": "Unconstrained guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 13,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.2,
+  "step": 6
+ }
+}

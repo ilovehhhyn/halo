@@ -1,0 +1,32 @@
+{
+ "task": "Resource constrained shortest path",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Resource constrained shortest path",
+  "split": "test",
+  "score": 0.0,
+  "instances": 12,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: '>' not supported between instances of 'tuple' and 'float'"
+  ],
+  "seconds": 0.5,
+  "step": 1
+ },
+ "best": {
+  "task": "Resource constrained shortest path",
+  "split": "test",
+  "score": 0.7508899529136808,
+  "instances": 12,
+  "instances_with_a_number": 11,
+  "instances_feasible": 11,
+  "errors": [
+   "Exception: Invalid solution: path must start at vertex 1 and end at vertex n."
+  ],
+  "seconds": 0.6,
+  "step": 4
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "Packing unequal rectangles and squares area",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal rectangles and squares area",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: too many values to unpack (expected 5)"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal rectangles and squares area",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: '(' was never closed (<string>, line 375)"
+  ],
+  "seconds": 0.0,
+  "step": 6
+ }
+}

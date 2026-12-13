@@ -1,0 +1,33 @@
+{
+ "task": "Resource constrained shortest path",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Resource constrained shortest path",
+  "split": "test",
+  "score": 0.4426169467787115,
+  "instances": 12,
+  "instances_with_a_number": 7,
+  "instances_feasible": 7,
+  "errors": [
+   "Exception: not enough values to unpack (expected 2, got 1)",
+   "Exception: too many values to unpack (expected 2)"
+  ],
+  "seconds": 0.5,
+  "step": 1
+ },
+ "best": {
+  "task": "Resource constrained shortest path",
+  "split": "test",
+  "score": 0.7508899529136808,
+  "instances": 12,
+  "instances_with_a_number": 11,
+  "instances_feasible": 11,
+  "errors": [
+   "Exception: Invalid solution: no valid arc from vertex 1 to vertex 200."
+  ],
+  "seconds": 0.5,
+  "step": 6
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "task": "Travelling salesman problem",
+ "arm": "nem-untouched",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Travelling salesman problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 24.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Travelling salesman problem",
+  "split": "test",
+  "score": 0.8286187554477223,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 18.4,
+  "step": 5
+ }
+}

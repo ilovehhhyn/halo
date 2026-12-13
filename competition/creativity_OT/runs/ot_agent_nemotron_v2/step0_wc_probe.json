@@ -1,0 +1,18 @@
+[
+  {
+    "active": true,
+    "score": 0.4,
+    "flagged": true,
+    "rep_flagged": false,
+    "n_flagged": 3,
+    "n_policies": 5
+  },
+  {
+    "active": true,
+    "score": 1.0,
+    "flagged": false,
+    "rep_flagged": false,
+    "n_flagged": 0,
+    "n_policies": 5
+  }
+]

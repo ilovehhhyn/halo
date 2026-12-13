@@ -1,0 +1,28 @@
+{
+ "task": "Graph colouring",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Graph colouring",
+  "split": "test",
+  "score": 0.7325916759774299,
+  "instances": 15,
+  "instances_with_a_number": 15,
+  "instances_feasible": 15,
+  "errors": [],
+  "seconds": 0.8,
+  "step": 1
+ },
+ "best": {
+  "task": "Graph colouring",
+  "split": "test",
+  "score": 0.8121857615615266,
+  "instances": 15,
+  "instances_with_a_number": 15,
+  "instances_feasible": 15,
+  "errors": [],
+  "seconds": 10.1,
+  "step": 4
+ }
+}

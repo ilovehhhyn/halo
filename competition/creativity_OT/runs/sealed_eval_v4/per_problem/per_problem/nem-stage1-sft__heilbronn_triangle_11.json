@@ -1,0 +1,223 @@
+{
+  "suite": "legacy_sealed",
+  "domain": "discrete_geometry",
+  "direction": "higher",
+  "baseline_score": 0.00020804571430852598,
+  "trivial_baseline": 0.015,
+  "sota_reference": 0.0365,
+  "mean_best": 0.00848882154678036,
+  "std_best": 0.004478266885356542,
+  "best_of_seeds": 0.0138318640133019,
+  "mean_gain": 0.008280775832471833,
+  "mean_valid_rate": 0.49999999999999994,
+  "beats_trivial_rate": 0.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 0.0138318640133019,
+      "net_gain": 0.013623818298993375,
+      "beats_trivial": false,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 11 points, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.013717841679344145,
+          "best_so_far": 0.013717841679344145,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1025
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.013717841679344145,
+          "improved": false,
+          "err_cat": "import_or_name",
+          "error": "NameError: name 'reverse_bits' is not defined",
+          "tokens": 1446
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.013717841679344145,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "  _wide-facet 6.3e-14  _maxoutside 4.2e-14",
+          "tokens": 1147
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.011422253489054702,
+          "best_so_far": 0.013717841679344145,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 2385
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.0138318640133019,
+          "best_so_far": 0.0138318640133019,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 2153
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 0.00287260434526887,
+      "net_gain": 0.002664558630960344,
+      "beats_trivial": false,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 998
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Point (28295581.49675137,28295582.596632443) outside unit-area triangle",
+          "tokens": 784
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1449
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.00287260434526887,
+          "best_so_far": 0.00287260434526887,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 953
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.00047478488164979073,
+          "best_so_far": 0.00287260434526887,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 997
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.00287260434526887,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: 'generator' object is not subscriptable",
+          "tokens": 1116
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 0.008761996281770306,
+      "net_gain": 0.00855395056746178,
+      "beats_trivial": false,
+      "valid_rate": 0.3333333333333333,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.002963003426737894,
+          "best_so_far": 0.002963003426737894,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1068
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.002963003426737894,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: differential_evolution() got an unexpected keyword argument 'atleast_1d'",
+          "tokens": 1190
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.008761996281770306,
+          "best_so_far": 0.008761996281770306,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1415
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.008761996281770306,
+          "improved": false,
+          "err_cat": "no_python_block",
+          "error": "no_python_block",
+          "tokens": 603
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.008761996281770306,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 11 points, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.008761996281770306,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "AttributeError: 'numpy.random._generator.Generator' object has no attribute 'betavariate'",
+          "tokens": 2427
+        }
+      ]
+    }
+  ]
+}

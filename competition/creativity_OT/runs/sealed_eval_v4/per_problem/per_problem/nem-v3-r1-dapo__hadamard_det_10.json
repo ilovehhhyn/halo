@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "matrix_theory",
+  "direction": "higher",
+  "baseline_score": 3.612465963953142,
+  "trivial_baseline": 5.0,
+  "sota_reference": 6.1687,
+  "mean_best": 4.665157360877092,
+  "std_best": 0.1485410615979005,
+  "best_of_seeds": 4.867638343527036,
+  "mean_gain": 1.0526913969239498,
+  "mean_valid_rate": 0.8333333333333334,
+  "beats_trivial_rate": 0.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 4.5154631883732685,
+      "net_gain": 0.9029972244201265,
+      "beats_trivial": false,
+      "valid_rate": 0.8333333333333334,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 2.7101173651118162,
+          "best_so_far": 3.612465963953142,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 703
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 4.5154631883732685,
+          "best_so_far": 4.5154631883732685,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 855
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 4.5154631883732685,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1033
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.5154631883732685,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: 'NoneType' object is not subscriptable",
+          "tokens": 874
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 4.5154631883732685,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 679
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 4.5154631883732685,
+          "best_so_far": 4.5154631883732685,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 716
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 4.867638343527036,
+      "net_gain": 1.2551723795738936,
+      "beats_trivial": false,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 4.867638343527036,
+          "best_so_far": 4.867638343527036,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1242
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 4.6537622720123295,
+          "best_so_far": 4.867638343527036,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1396
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 4.867638343527036,
+          "best_so_far": 4.867638343527036,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1026
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.867638343527036,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "AttributeError: module 'numpy.linalg' has no attribute 'lu_factor'",
+          "tokens": 1368
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.867638343527036,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Row 0 contains entry outside {-1, +1}",
+          "tokens": 1701
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 4.6537622720123295,
+          "best_so_far": 4.867638343527036,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1395
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 4.612370550730971,
+      "net_gain": 0.9999045867778293,
+      "beats_trivial": false,
+      "valid_rate": 1.0,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 3.010723865391773,
+          "best_so_far": 3.612465963953142,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 828
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 4.5154631883732685,
+          "best_so_far": 4.5154631883732685,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 623
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 3.311541958401195,
+          "best_so_far": 4.5154631883732685,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1157
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 4.5154631883732685,
+          "best_so_far": 4.5154631883732685,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 897
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 4.612370550730971,
+          "best_so_far": 4.612370550730971,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1049
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 3.6124659639531425,
+          "best_so_far": 4.612370550730971,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1945
+        }
+      ]
+    }
+  ]
+}

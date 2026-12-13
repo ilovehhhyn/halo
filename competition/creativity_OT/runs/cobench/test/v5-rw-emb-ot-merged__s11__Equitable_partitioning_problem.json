@@ -1,0 +1,28 @@
+{
+ "task": "Equitable partitioning problem",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Equitable partitioning problem",
+  "split": "test",
+  "score": 0.4602553321994907,
+  "instances": 6,
+  "instances_with_a_number": 6,
+  "instances_feasible": 6,
+  "errors": [],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Equitable partitioning problem",
+  "split": "test",
+  "score": 0.580952380952381,
+  "instances": 6,
+  "instances_with_a_number": 6,
+  "instances_feasible": 6,
+  "errors": [],
+  "seconds": 0.1,
+  "step": 3
+ }
+}

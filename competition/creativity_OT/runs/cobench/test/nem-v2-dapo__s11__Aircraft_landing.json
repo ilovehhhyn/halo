@@ -1,0 +1,39 @@
+{
+ "task": "Aircraft landing",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Aircraft landing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: invalid syntax (<string>, line 345)"
+  ],
+  "seconds": 0.3,
+  "step": 1
+ },
+ "best": {
+  "task": "Aircraft landing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Separation violation on runway 1: Plane 1 lands at 0.0 and Plane 2 at 79.0 (required gap: 96.0).",
+   "Exception: Separation violation on runway 1: Plane 1 lands at 129.0 and Plane 10 at 134.0 (required gap: 15.0).",
+   "Exception: Separation violation on runway 1: Plane 1 lands at 129.0 and Plane 13 at 142.0 (required gap: 15.0).",
+   "Exception: Separation violation on runway 1: Plane 1 lands at 129.0 and Plane 9 at 135.0 (required gap: 15.0).",
+   "Exception: Separation violation on runway 1: Plane 1 lands at 601.0 and Plane 2 at 641.0 (required gap: 68.0).",
+   "Exception: Separation violation on runway 1: Plane 1 lands at 82.0 and Plane 2 at 84.0 (required gap: 8.0).",
+   "Exception: Separation violation on runway 1: Plane 1 lands at 82.0 and Plane 6 at 95.0 (required gap: 15.0).",
+   "Exception: Separation violation on runway 1: Plane 2 lands at 1020.0 and Plane 3 at 1029.0 (required gap: 113.0)."
+  ],
+  "seconds": 0.4,
+  "step": 6
+ }
+}

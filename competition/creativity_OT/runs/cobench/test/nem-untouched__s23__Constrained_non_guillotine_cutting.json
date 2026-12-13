@@ -1,0 +1,34 @@
+{
+ "task": "Constrained non-guillotine cutting",
+ "arm": "nem-untouched",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Constrained non-guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected an indented block after 'if' statement on line 373 (<string>, line 401)"
+  ],
+  "seconds": 2.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Constrained non-guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'",
+   "Exception: Piece type 1 count 0 does not meet constraints [min: 1, max: 2].",
+   "Timeout (10s)"
+  ],
+  "seconds": 13.8,
+  "step": 6
+ }
+}

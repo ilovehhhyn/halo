@@ -1,0 +1,251 @@
+{
+ "seed": 20261209,
+ "rule": "random sample of 40 tasks whose Hugging Face data is one train and one test JSONL file (under 150 MB) and whose published reference evaluation takes at most 300 s; tasks stored as many array files were excluded because anonymous downloads are rate-limited per file",
+ "eligible": 64,
+ "tasks": [
+  "battery_scheduling",
+  "capacitated_facility_location",
+  "count_riemann_zeta_zeros",
+  "dynamic_assortment_planning",
+  "feedback_controller_design",
+  "firls",
+  "graph_coloring_assign",
+  "graph_global_efficiency",
+  "graph_isomorphism",
+  "integer_factorization",
+  "job_shop_scheduling",
+  "kalman_filter",
+  "lqr",
+  "lyapunov_stability",
+  "matrix_exponential_sparse",
+  "max_common_subgraph",
+  "max_independent_set_cpsat",
+  "max_weighted_independent_set",
+  "minimum_volume_ellipsoid",
+  "ode_hodgkinhuxley",
+  "ode_lorenz96_nonchaotic",
+  "ode_lotkavolterra",
+  "ode_nbodyproblem",
+  "ode_stiff_robertson",
+  "ode_stiff_vanderpol",
+  "optimal_advertising",
+  "pagerank",
+  "pde_burgers1d",
+  "pde_heat1d",
+  "polynomial_mixed",
+  "polynomial_real",
+  "queens_with_obstacles",
+  "robust_linear_program",
+  "set_cover",
+  "set_cover_conflicts",
+  "shortest_path_dijkstra",
+  "tensor_completion_3d",
+  "vehicle_routing",
+  "vertex_cover",
+  "water_filling"
+ ],
+ "reference_seconds": {
+  "battery_scheduling": 72.131,
+  "capacitated_facility_location": 114.255,
+  "count_riemann_zeta_zeros": 54.903,
+  "dynamic_assortment_planning": 104.426,
+  "feedback_controller_design": 100.215,
+  "firls": 68.512,
+  "graph_coloring_assign": 78.627,
+  "graph_global_efficiency": 67.025,
+  "graph_isomorphism": 67.481,
+  "integer_factorization": 46.958,
+  "job_shop_scheduling": 103.716,
+  "kalman_filter": 68.935,
+  "lqr": 73.679,
+  "lyapunov_stability": 66.05,
+  "matrix_exponential_sparse": 68.964,
+  "max_common_subgraph": 42.12,
+  "max_independent_set_cpsat": 43.738,
+  "max_weighted_independent_set": 60.318,
+  "minimum_volume_ellipsoid": 102.409,
+  "ode_hodgkinhuxley": 63.486,
+  "ode_lorenz96_nonchaotic": 72.745,
+  "ode_lotkavolterra": 63.055,
+  "ode_nbodyproblem": 65.208,
+  "ode_stiff_robertson": 61.136,
+  "ode_stiff_vanderpol": 76.033,
+  "optimal_advertising": 77.88,
+  "pagerank": 54.263,
+  "pde_burgers1d": 71.788,
+  "pde_heat1d": 60.505,
+  "polynomial_mixed": 67.691,
+  "polynomial_real": 64.904,
+  "queens_with_obstacles": 42.525,
+  "robust_linear_program": 71.572,
+  "set_cover": 60.56,
+  "set_cover_conflicts": 40.994,
+  "shortest_path_dijkstra": 66.7,
+  "tensor_completion_3d": 85.292,
+  "vehicle_routing": 72.578,
+  "vertex_cover": 63.611,
+  "water_filling": 65.42
+ },
+ "files": {
+  "battery_scheduling": [
+   "data/battery_scheduling/battery_scheduling_T100ms_n6_size100_test.jsonl",
+   "data/battery_scheduling/battery_scheduling_T100ms_n6_size100_train.jsonl"
+  ],
+  "capacitated_facility_location": [
+   "data/capacitated_facility_location/capacitated_facility_location_T100ms_n4_size100_test.jsonl",
+   "data/capacitated_facility_location/capacitated_facility_location_T100ms_n4_size100_train.jsonl"
+  ],
+  "count_riemann_zeta_zeros": [
+   "data/count_riemann_zeta_zeros/count_riemann_zeta_zeros_T100ms_n15849_size100_test.jsonl",
+   "data/count_riemann_zeta_zeros/count_riemann_zeta_zeros_T100ms_n15849_size100_train.jsonl"
+  ],
+  "dynamic_assortment_planning": [
+   "data/dynamic_assortment_planning/dynamic_assortment_planning_T100ms_n28_size100_test.jsonl",
+   "data/dynamic_assortment_planning/dynamic_assortment_planning_T100ms_n28_size100_train.jsonl"
+  ],
+  "feedback_controller_design": [
+   "data/feedback_controller_design/feedback_controller_design_T100ms_n15_size100_test.jsonl",
+   "data/feedback_controller_design/feedback_controller_design_T100ms_n15_size100_train.jsonl"
+  ],
+  "firls": [
+   "data/firls/firls_T100ms_n1113_size100_test.jsonl",
+   "data/firls/firls_T100ms_n1113_size100_train.jsonl"
+  ],
+  "graph_coloring_assign": [
+   "data/graph_coloring_assign/graph_coloring_assign_T100ms_n38_size100_test.jsonl",
+   "data/graph_coloring_assign/graph_coloring_assign_T100ms_n38_size100_train.jsonl"
+  ],
+  "graph_global_efficiency": [
+   "data/graph_global_efficiency/graph_global_efficiency_T100ms_n507_size100_test.jsonl",
+   "data/graph_global_efficiency/graph_global_efficiency_T100ms_n507_size100_train.jsonl"
+  ],
+  "graph_isomorphism": [
+   "data/graph_isomorphism/graph_isomorphism_T100ms_n131_size100_test.jsonl",
+   "data/graph_isomorphism/graph_isomorphism_T100ms_n131_size100_train.jsonl"
+  ],
+  "integer_factorization": [
+   "data/integer_factorization/integer_factorization_T100ms_n4_size100_test.jsonl",
+   "data/integer_factorization/integer_factorization_T100ms_n4_size100_train.jsonl"
+  ],
+  "job_shop_scheduling": [
+   "data/job_shop_scheduling/job_shop_scheduling_T100ms_n15_size100_test.jsonl",
+   "data/job_shop_scheduling/job_shop_scheduling_T100ms_n15_size100_train.jsonl"
+  ],
+  "kalman_filter": [
+   "data/kalman_filter/kalman_filter_T100ms_n23_size100_test.jsonl",
+   "data/kalman_filter/kalman_filter_T100ms_n23_size100_train.jsonl"
+  ],
+  "lqr": [
+   "data/lqr/lqr_T100ms_n111_size100_test.jsonl",
+   "data/lqr/lqr_T100ms_n111_size100_train.jsonl"
+  ],
+  "lyapunov_stability": [
+   "data/lyapunov_stability/lyapunov_stability_T100ms_n17_size100_test.jsonl",
+   "data/lyapunov_stability/lyapunov_stability_T100ms_n17_size100_train.jsonl"
+  ],
+  "matrix_exponential_sparse": [
+   "data/matrix_exponential_sparse/matrix_exponential_sparse_T100ms_n318_size100_test.jsonl",
+   "data/matrix_exponential_sparse/matrix_exponential_sparse_T100ms_n318_size100_train.jsonl"
+  ],
+  "max_common_subgraph": [
+   "data/max_common_subgraph/max_common_subgraph_T100ms_n4_size100_test.jsonl",
+   "data/max_common_subgraph/max_common_subgraph_T100ms_n4_size100_train.jsonl"
+  ],
+  "max_independent_set_cpsat": [
+   "data/max_independent_set_cpsat/max_independent_set_cpsat_T100ms_n12_size100_test.jsonl",
+   "data/max_independent_set_cpsat/max_independent_set_cpsat_T100ms_n12_size100_train.jsonl"
+  ],
+  "max_weighted_independent_set": [
+   "data/max_weighted_independent_set/max_weighted_independent_set_T100ms_n61_size100_test.jsonl",
+   "data/max_weighted_independent_set/max_weighted_independent_set_T100ms_n61_size100_train.jsonl"
+  ],
+  "minimum_volume_ellipsoid": [
+   "data/minimum_volume_ellipsoid/minimum_volume_ellipsoid_T100ms_n28_size100_test.jsonl",
+   "data/minimum_volume_ellipsoid/minimum_volume_ellipsoid_T100ms_n28_size100_train.jsonl"
+  ],
+  "ode_hodgkinhuxley": [
+   "data/ode_hodgkinhuxley/ode_hodgkinhuxley_T100ms_n43_size100_test.jsonl",
+   "data/ode_hodgkinhuxley/ode_hodgkinhuxley_T100ms_n43_size100_train.jsonl"
+  ],
+  "ode_lorenz96_nonchaotic": [
+   "data/ode_lorenz96_nonchaotic/ode_lorenz96_nonchaotic_T100ms_n7856_size100_test.jsonl",
+   "data/ode_lorenz96_nonchaotic/ode_lorenz96_nonchaotic_T100ms_n7856_size100_train.jsonl"
+  ],
+  "ode_lotkavolterra": [
+   "data/ode_lotkavolterra/ode_lotkavolterra_T100ms_n161_size100_test.jsonl",
+   "data/ode_lotkavolterra/ode_lotkavolterra_T100ms_n161_size100_train.jsonl"
+  ],
+  "ode_nbodyproblem": [
+   "data/ode_nbodyproblem/ode_nbodyproblem_T100ms_n8_size100_test.jsonl",
+   "data/ode_nbodyproblem/ode_nbodyproblem_T100ms_n8_size100_train.jsonl"
+  ],
+  "ode_stiff_robertson": [
+   "data/ode_stiff_robertson/ode_stiff_robertson_T100ms_n9999999_size100_test.jsonl",
+   "data/ode_stiff_robertson/ode_stiff_robertson_T100ms_n9999999_size100_train.jsonl"
+  ],
+  "ode_stiff_vanderpol": [
+   "data/ode_stiff_vanderpol/ode_stiff_vanderpol_T100ms_n2_size100_test.jsonl",
+   "data/ode_stiff_vanderpol/ode_stiff_vanderpol_T100ms_n2_size100_train.jsonl"
+  ],
+  "optimal_advertising": [
+   "data/optimal_advertising/optimal_advertising_T100ms_n43_size100_test.jsonl",
+   "data/optimal_advertising/optimal_advertising_T100ms_n43_size100_train.jsonl"
+  ],
+  "pagerank": [
+   "data/pagerank/pagerank_T100ms_n4798_size100_test.jsonl",
+   "data/pagerank/pagerank_T100ms_n4798_size100_train.jsonl"
+  ],
+  "pde_burgers1d": [
+   "data/pde_burgers1d/pde_burgers1d_T100ms_n12_size100_test.jsonl",
+   "data/pde_burgers1d/pde_burgers1d_T100ms_n12_size100_train.jsonl"
+  ],
+  "pde_heat1d": [
+   "data/pde_heat1d/pde_heat1d_T100ms_n8_size100_test.jsonl",
+   "data/pde_heat1d/pde_heat1d_T100ms_n8_size100_train.jsonl"
+  ],
+  "polynomial_mixed": [
+   "data/polynomial_mixed/polynomial_mixed_T100ms_n415_size100_test.jsonl",
+   "data/polynomial_mixed/polynomial_mixed_T100ms_n415_size100_train.jsonl"
+  ],
+  "polynomial_real": [
+   "data/polynomial_real/polynomial_real_T100ms_n396_size100_test.jsonl",
+   "data/polynomial_real/polynomial_real_T100ms_n396_size100_train.jsonl"
+  ],
+  "queens_with_obstacles": [
+   "data/queens_with_obstacles/queens_with_obstacles_T100ms_n9_size100_test.jsonl",
+   "data/queens_with_obstacles/queens_with_obstacles_T100ms_n9_size100_train.jsonl"
+  ],
+  "robust_linear_program": [
+   "data/robust_linear_program/robust_linear_program_T100ms_n12_size100_test.jsonl",
+   "data/robust_linear_program/robust_linear_program_T100ms_n12_size100_train.jsonl"
+  ],
+  "set_cover": [
+   "data/set_cover/set_cover_T100ms_n52_size100_test.jsonl",
+   "data/set_cover/set_cover_T100ms_n52_size100_train.jsonl"
+  ],
+  "set_cover_conflicts": [
+   "data/set_cover_conflicts/set_cover_conflicts_T100ms_n36_size100_test.jsonl",
+   "data/set_cover_conflicts/set_cover_conflicts_T100ms_n36_size100_train.jsonl"
+  ],
+  "shortest_path_dijkstra": [
+   "data/shortest_path_dijkstra/shortest_path_dijkstra_T100ms_n352_size100_test.jsonl",
+   "data/shortest_path_dijkstra/shortest_path_dijkstra_T100ms_n352_size100_train.jsonl"
+  ],
+  "tensor_completion_3d": [
+   "data/tensor_completion_3d/tensor_completion_3d_T100ms_n6_size100_test.jsonl",
+   "data/tensor_completion_3d/tensor_completion_3d_T100ms_n6_size100_train.jsonl"
+  ],
+  "vehicle_routing": [
+   "data/vehicle_routing/vehicle_routing_T100ms_n9_size100_test.jsonl",
+   "data/vehicle_routing/vehicle_routing_T100ms_n9_size100_train.jsonl"
+  ],
+  "vertex_cover": [
+   "data/vertex_cover/vertex_cover_T100ms_n15_size100_test.jsonl",
+   "data/vertex_cover/vertex_cover_T100ms_n15_size100_train.jsonl"
+  ],
+  "water_filling": [
+   "data/water_filling/water_filling_T100ms_n3865_size100_test.jsonl",
+   "data/water_filling/water_filling_T100ms_n3865_size100_train.jsonl"
+  ]
+ }
+}

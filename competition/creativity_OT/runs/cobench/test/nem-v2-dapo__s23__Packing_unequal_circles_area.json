@@ -1,0 +1,33 @@
+{
+ "task": "Packing unequal circles area",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal circles area",
+  "split": "test",
+  "score": 0.0,
+  "instances": 4,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: too many values to unpack (expected 3)"
+  ],
+  "seconds": 0.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal circles area",
+  "split": "test",
+  "score": 0.24927882331929574,
+  "instances": 4,
+  "instances_with_a_number": 2,
+  "instances_feasible": 2,
+  "errors": [
+   "Exception: Circles 2 and 14 overlap by 0.6535122766392969.",
+   "Exception: Circles 6 and 19 overlap by 0.6269606657935434."
+  ],
+  "seconds": 0.6,
+  "step": 6
+ }
+}

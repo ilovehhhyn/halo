@@ -1,0 +1,30 @@
+{
+ "task": "Equitable partitioning problem",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Equitable partitioning problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 6,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected an indented block after 'if' statement on line 356 (<string>, line 358)"
+  ],
+  "seconds": 0.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Equitable partitioning problem",
+  "split": "test",
+  "score": 0.5126174020910863,
+  "instances": 6,
+  "instances_with_a_number": 6,
+  "instances_feasible": 6,
+  "errors": [],
+  "seconds": 0.1,
+  "step": 3
+ }
+}

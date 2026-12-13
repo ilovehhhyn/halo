@@ -1,0 +1,12 @@
+{
+ "task": "vertex_cover",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "step": 5,
+ "speedup": null,
+ "baseline_time_ms": null,
+ "optimized_time_ms": null,
+ "error": "Speedup N/A due to invalid results: 72/100 valid (72.0%)",
+ "split": "test",
+ "seconds": 1469.5
+}

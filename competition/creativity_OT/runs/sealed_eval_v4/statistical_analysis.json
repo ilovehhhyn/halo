@@ -1,0 +1,192 @@
+{
+  "baseline_arm": "nem-untouched",
+  "arms": {
+    "nem-stage1-sft": {
+      "overall_valid_rate": 0.5617283950617283,
+      "legacy_valid_rate": 0.5555555555555555,
+      "unseen_valid_rate": 0.5648148148148148,
+      "overall_beats_trivial": 0.4074074074074074,
+      "unseen_beats_trivial": 0.4444444444444444,
+      "mean_uncond_norm_gain": 1.0069645478988811,
+      "mean_cond_valid_norm_gain": 1.0049335940894968,
+      "best_of_k_curve": [
+        0.3735,
+        0.582,
+        0.9029,
+        0.9452,
+        1.0001,
+        1.007
+      ],
+      "best_of_k_auc": 0.8018,
+      "vs_baseline": {
+        "baseline_arm": "nem-untouched",
+        "task_wins": 8,
+        "task_losses": 0,
+        "task_ties": 1,
+        "exact_sign_test_p": 0.0078,
+        "seed_wins": 16,
+        "seed_losses": 7,
+        "bootstrap_all_9": {
+          "mean": 0.20058235577194172,
+          "ci_lo": 0.08965598095647456,
+          "ci_hi": 0.34176763101307994,
+          "p_gt_0": 1.0
+        },
+        "bootstrap_unseen_6": {
+          "mean": 0.19696729926578752,
+          "ci_lo": 0.04773868202177476,
+          "ci_hi": 0.4077415685221102,
+          "p_gt_0": 1.0
+        }
+      },
+      "error_categories": {
+        "constraint_violation": 19,
+        "runtime": 27,
+        "syntax": 8,
+        "timeout": 11,
+        "import_or_name": 4,
+        "no_python_block": 2
+      }
+    },
+    "nem-untouched": {
+      "overall_valid_rate": 0.47530864197530864,
+      "legacy_valid_rate": 0.5740740740740741,
+      "unseen_valid_rate": 0.4259259259259259,
+      "overall_beats_trivial": 0.2592592592592593,
+      "unseen_beats_trivial": 0.3333333333333333,
+      "mean_uncond_norm_gain": 0.8063821921269394,
+      "mean_cond_valid_norm_gain": 0.7398059178151568,
+      "best_of_k_curve": [
+        0.2532,
+        0.6178,
+        0.7828,
+        0.7957,
+        0.797,
+        0.8064
+      ],
+      "best_of_k_auc": 0.6755,
+      "vs_baseline": {
+        "baseline_arm": "nem-untouched",
+        "task_wins": 0,
+        "task_losses": 0,
+        "task_ties": 9,
+        "exact_sign_test_p": 1.0,
+        "seed_wins": 0,
+        "seed_losses": 0,
+        "bootstrap_all_9": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0,
+          "p_gt_0": 0.0
+        },
+        "bootstrap_unseen_6": {
+          "mean": 0.0,
+          "ci_lo": 0.0,
+          "ci_hi": 0.0,
+          "p_gt_0": 0.0
+        }
+      },
+      "error_categories": {
+        "timeout": 14,
+        "constraint_violation": 29,
+        "runtime": 30,
+        "syntax": 9,
+        "import_or_name": 3
+      }
+    },
+    "nem-v2-dapo": {
+      "overall_valid_rate": 0.5061728395061729,
+      "legacy_valid_rate": 0.4259259259259259,
+      "unseen_valid_rate": 0.5462962962962964,
+      "overall_beats_trivial": 0.5185185185185185,
+      "unseen_beats_trivial": 0.5555555555555555,
+      "mean_uncond_norm_gain": 0.9661055377562623,
+      "mean_cond_valid_norm_gain": 0.961639560395295,
+      "best_of_k_curve": [
+        0.3903,
+        0.5826,
+        0.7228,
+        0.8015,
+        0.9484,
+        0.9661
+      ],
+      "best_of_k_auc": 0.7353,
+      "vs_baseline": {
+        "baseline_arm": "nem-untouched",
+        "task_wins": 6,
+        "task_losses": 3,
+        "task_ties": 0,
+        "exact_sign_test_p": 0.5078,
+        "seed_wins": 16,
+        "seed_losses": 8,
+        "bootstrap_all_9": {
+          "mean": 0.15972334562932286,
+          "ci_lo": 0.005037410553352612,
+          "ci_hi": 0.3325071275505154,
+          "p_gt_0": 0.9796
+        },
+        "bootstrap_unseen_6": {
+          "mean": 0.19074190843446237,
+          "ci_lo": 0.023369993794553002,
+          "ci_hi": 0.41254890626139246,
+          "p_gt_0": 0.9956
+        }
+      },
+      "error_categories": {
+        "syntax": 5,
+        "constraint_violation": 22,
+        "import_or_name": 4,
+        "timeout": 13,
+        "runtime": 34,
+        "no_python_block": 2
+      }
+    },
+    "nem-v3-r1-dapo": {
+      "overall_valid_rate": 0.5802469135802469,
+      "legacy_valid_rate": 0.5185185185185185,
+      "unseen_valid_rate": 0.611111111111111,
+      "overall_beats_trivial": 0.37037037037037035,
+      "unseen_beats_trivial": 0.3333333333333333,
+      "mean_uncond_norm_gain": 0.9115803212085276,
+      "mean_cond_valid_norm_gain": 0.9279627813586231,
+      "best_of_k_curve": [
+        0.1886,
+        0.6134,
+        0.8222,
+        0.8456,
+        0.8952,
+        0.9116
+      ],
+      "best_of_k_auc": 0.7128,
+      "vs_baseline": {
+        "baseline_arm": "nem-untouched",
+        "task_wins": 7,
+        "task_losses": 2,
+        "task_ties": 0,
+        "exact_sign_test_p": 0.1797,
+        "seed_wins": 12,
+        "seed_losses": 8,
+        "bootstrap_all_9": {
+          "mean": 0.10519812908158808,
+          "ci_lo": -0.045957660268880096,
+          "ci_hi": 0.24284975604665546,
+          "p_gt_0": 0.9166
+        },
+        "bootstrap_unseen_6": {
+          "mean": 0.0776146825654813,
+          "ci_lo": -0.11789096731661979,
+          "ci_hi": 0.259822533555444,
+          "p_gt_0": 0.7878
+        }
+      },
+      "error_categories": {
+        "syntax": 7,
+        "no_python_block": 2,
+        "timeout": 13,
+        "constraint_violation": 18,
+        "runtime": 22,
+        "import_or_name": 6
+      }
+    }
+  }
+}

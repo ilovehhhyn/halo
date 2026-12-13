@@ -1,0 +1,12 @@
+{
+ "task": "ode_lotkavolterra",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "step": 1,
+ "speedup": null,
+ "baseline_time_ms": null,
+ "optimized_time_ms": null,
+ "error": "Speedup N/A due to invalid results: 4/100 valid (4.0%)",
+ "split": "test",
+ "seconds": 583.6
+}

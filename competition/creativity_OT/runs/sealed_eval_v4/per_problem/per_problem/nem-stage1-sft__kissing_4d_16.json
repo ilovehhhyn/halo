@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "high_dimensional_coding_theory",
+  "direction": "higher",
+  "baseline_score": 0.07612046748871304,
+  "trivial_baseline": 0.5,
+  "sota_reference": 0.75,
+  "mean_best": 0.31453217204404865,
+  "std_best": 0.17699050366139607,
+  "best_of_seeds": 0.4997558395516717,
+  "mean_gain": 0.23841170455533564,
+  "mean_valid_rate": 0.5,
+  "beats_trivial_rate": 0.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 0.3677202090917613,
+      "net_gain": 0.29159974160304825,
+      "beats_trivial": false,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 768
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.2928932188134524,
+          "best_so_far": 0.2928932188134524,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 784
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.2928932188134524,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 16 4D unit vectors, got 7",
+          "tokens": 389
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.2928932188134524,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "AssertionError: Vector not unit length",
+          "tokens": 1266
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.2928932188134524,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 737
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.3677202090917613,
+          "best_so_far": 0.3677202090917613,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1921
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 0.4997558395516717,
+      "net_gain": 0.42363537206295865,
+      "beats_trivial": false,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "IndexError: list index out of range",
+          "tokens": 621
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.4997558395516717,
+          "best_so_far": 0.4997558395516717,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 924
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.059267205409830326,
+          "best_so_far": 0.4997558395516717,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1392
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.0310823569644596,
+          "best_so_far": 0.4997558395516717,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1453
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.4997558395516717,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: array must be at least 2-d",
+          "tokens": 1269
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.04265186345163552,
+          "best_so_far": 0.4997558395516717,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 872
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 0.07612046748871304,
+      "net_gain": 0.0,
+      "beats_trivial": false,
+      "valid_rate": 0.16666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 998
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: operands could not be broadcast together with shapes (16,4) (4,16)",
+          "tokens": 1214
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.05287671420431894,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 737
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": "import_or_name",
+          "error": "NameError: name 'product' is not defined",
+          "tokens": 660
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "IndexError: index 4 is out of bounds for axis 0 with size 4",
+          "tokens": 897
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 16 4D unit vectors, got 64",
+          "tokens": 729
+        }
+      ]
+    }
+  ]
+}

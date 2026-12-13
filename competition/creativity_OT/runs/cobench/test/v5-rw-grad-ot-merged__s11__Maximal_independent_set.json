@@ -1,0 +1,32 @@
+{
+ "task": "Maximal independent set",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Maximal independent set",
+  "split": "test",
+  "score": 0.35135135135135137,
+  "instances": 48,
+  "instances_with_a_number": 31,
+  "instances_feasible": 31,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 551.5,
+  "step": 1
+ },
+ "best": {
+  "task": "Maximal independent set",
+  "split": "test",
+  "score": 0.4195064629847239,
+  "instances": 48,
+  "instances_with_a_number": 37,
+  "instances_feasible": 37,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 571.5,
+  "step": 2
+ }
+}

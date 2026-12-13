@@ -1,0 +1,8 @@
+{
+ "task": "lqr",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "step": null,
+ "speedup": null,
+ "error": "no_valid_solver"
+}

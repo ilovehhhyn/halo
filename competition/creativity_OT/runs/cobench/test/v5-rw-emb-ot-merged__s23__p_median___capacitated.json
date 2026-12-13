@@ -1,0 +1,40 @@
+{
+ "task": "p-median - capacitated",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "p-median - capacitated",
+  "split": "test",
+  "score": 0.0,
+  "instances": 10,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object is not iterable",
+   "Exception: cannot access local variable 'best_cost' where it is not associated with a value"
+  ],
+  "seconds": 2.3,
+  "step": 1
+ },
+ "best": {
+  "task": "p-median - capacitated",
+  "split": "test",
+  "score": 0.0,
+  "instances": 10,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Capacity exceeded for median 1: used capacity 122.0000 exceeds allowed capacity 120.0000.",
+   "Exception: Capacity exceeded for median 1: used capacity 123.0000 exceeds allowed capacity 120.0000.",
+   "Exception: Capacity exceeded for median 2: used capacity 137.0000 exceeds allowed capacity 120.0000.",
+   "Exception: Capacity exceeded for median 2: used capacity 151.0000 exceeds allowed capacity 120.0000.",
+   "Exception: Capacity exceeded for median 2: used capacity 168.0000 exceeds allowed capacity 120.0000.",
+   "Exception: Capacity exceeded for median 2: used capacity 269.0000 exceeds allowed capacity 120.0000.",
+   "Exception: Capacity exceeded for median 3: used capacity 137.0000 exceeds allowed capacity 120.0000.",
+   "Exception: Capacity exceeded for median 3: used capacity 148.0000 exceeds allowed capacity 120.0000."
+  ],
+  "seconds": 0.4,
+  "step": 2
+ }
+}

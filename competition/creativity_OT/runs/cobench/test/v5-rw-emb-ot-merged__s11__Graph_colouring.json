@@ -1,0 +1,30 @@
+{
+ "task": "Graph colouring",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Graph colouring",
+  "split": "test",
+  "score": 0.0,
+  "instances": 15,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected an indented block after 'for' statement on line 397 (<string>, line 397)"
+  ],
+  "seconds": 0.7,
+  "step": 1
+ },
+ "best": {
+  "task": "Graph colouring",
+  "split": "test",
+  "score": 0.7992347794550977,
+  "instances": 15,
+  "instances_with_a_number": 15,
+  "instances_feasible": 15,
+  "errors": [],
+  "seconds": 9.1,
+  "step": 5
+ }
+}

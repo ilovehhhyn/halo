@@ -1,0 +1,30 @@
+{
+ "task": "Packing unequal circles area",
+ "arm": "nem-untouched",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal circles area",
+  "split": "test",
+  "score": 0.0,
+  "instances": 4,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: list index out of range"
+  ],
+  "seconds": 0.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal circles area",
+  "split": "test",
+  "score": 0.866310137619386,
+  "instances": 4,
+  "instances_with_a_number": 4,
+  "instances_feasible": 4,
+  "errors": [],
+  "seconds": 0.0,
+  "step": 2
+ }
+}

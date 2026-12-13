@@ -1,0 +1,32 @@
+{
+ "task": "Vehicle routing: period routing",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Vehicle routing: period routing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 5,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: list index out of range"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Vehicle routing: period routing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 5,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: closing parenthesis ']' does not match opening parenthesis '(' (<string>, line 268)"
+  ],
+  "seconds": 0.1,
+  "step": 6
+ }
+}

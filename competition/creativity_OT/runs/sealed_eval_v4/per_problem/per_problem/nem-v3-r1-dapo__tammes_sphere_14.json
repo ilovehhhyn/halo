@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "spherical_coding_theory",
+  "direction": "higher",
+  "baseline_score": 0.4450418679126279,
+  "trivial_baseline": 0.9,
+  "sota_reference": 1.007,
+  "mean_best": 0.7041037721091739,
+  "std_best": 0.1843018363709009,
+  "best_of_seeds": 0.8584530174621052,
+  "mean_gain": 0.25906190419654596,
+  "mean_valid_rate": 0.4444444444444444,
+  "beats_trivial_rate": 0.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 0.8584530174621052,
+      "net_gain": 0.41341114954947733,
+      "beats_trivial": false,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.64423596532335,
+          "best_so_far": 0.64423596532335,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1136
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.8584530174621052,
+          "best_so_far": 0.8584530174621052,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 816
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.8584530174621052,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 887
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.8584530174621052,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: cannot reshape array of size 36 into shape (14,3)",
+          "tokens": 907
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.001106731523270767,
+          "best_so_far": 0.8584530174621052,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1309
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.8584530174621052,
+          "improved": false,
+          "err_cat": "import_or_name",
+          "error": "NameError: name 'product' is not defined",
+          "tokens": 1044
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 0.4450418679126279,
+      "net_gain": 0.0,
+      "beats_trivial": false,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.23049654800085206,
+          "best_so_far": 0.4450418679126279,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1012
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.19641508166264143,
+          "best_so_far": 0.4450418679126279,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 836
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.4450418679126279,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (14,) + inhomogeneous part.",
+          "tokens": 1588
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.4450418679126279,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: minimize() got an unexpected keyword argument 'strategy'",
+          "tokens": 849
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.4450418679126279,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "SyntaxError: closing parenthesis ']' does not match opening parenthesis '(' on line 34",
+          "tokens": 1467
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.4450418679126279,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1248
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 0.8088164309527884,
+      "net_gain": 0.36377456304016054,
+      "beats_trivial": false,
+      "valid_rate": 0.3333333333333333,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.5546957768076058,
+          "best_so_far": 0.5546957768076058,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 916
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.5546957768076058,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "SyntaxError: invalid character '\u00b1' (U+00B1)",
+          "tokens": 986
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.5546957768076058,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 1341
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.5546957768076058,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed",
+          "tokens": 1274
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.8088164309527884,
+          "best_so_far": 0.8088164309527884,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1175
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.8088164309527884,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "SyntaxError: invalid character '\u00b1' (U+00B1)",
+          "tokens": 1369
+        }
+      ]
+    }
+  ]
+}

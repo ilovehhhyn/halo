@@ -1,0 +1,39 @@
+{
+ "task": "Generalised assignment problem",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Generalised assignment problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 1.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Generalised assignment problem",
+  "split": "test",
+  "score": 0.33382621340887597,
+  "instances": 48,
+  "instances_with_a_number": 17,
+  "instances_feasible": 17,
+  "errors": [
+   "Exception: Capacity constraint violated for agent 1: consumption 1425.0 exceeds capacity 57.0.",
+   "Exception: Capacity constraint violated for agent 1: consumption 225.0 exceeds capacity 36.0.",
+   "Exception: Capacity constraint violated for agent 1: consumption 228.0 exceeds capacity 36.0.",
+   "Exception: Capacity constraint violated for agent 1: consumption 257.0 exceeds capacity 42.0.",
+   "Exception: Capacity constraint violated for agent 1: consumption 2865.0 exceeds capacity 131.0.",
+   "Exception: Capacity constraint violated for agent 1: consumption 2904.0 exceeds capacity 464.0.",
+   "Exception: Capacity constraint violated for agent 1: consumption 2959.0 exceeds capacity 118.0.",
+   "Exception: Capacity constraint violated for agent 1: consumption 305.0 exceeds capacity 49.0."
+  ],
+  "seconds": 10.1,
+  "step": 6
+ }
+}

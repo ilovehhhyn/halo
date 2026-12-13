@@ -1,0 +1,12 @@
+{
+ "task": "tensor_completion_3d",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "step": 5,
+ "speedup": 1.3912938414934013,
+ "baseline_time_ms": 142.58904822000005,
+ "optimized_time_ms": 98.92381540000001,
+ "error": null,
+ "split": "test",
+ "seconds": 870.6
+}

@@ -1,0 +1,35 @@
+{
+ "task": "Resource constrained shortest path",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Resource constrained shortest path",
+  "split": "test",
+  "score": 0.0,
+  "instances": 12,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Invalid solution: no valid arc from vertex 1 to vertex 200.",
+   "Exception: name 'reconstruct_path' is not defined"
+  ],
+  "seconds": 0.5,
+  "step": 1
+ },
+ "best": {
+  "task": "Resource constrained shortest path",
+  "split": "test",
+  "score": 0.0,
+  "instances": 12,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Invalid solution: no valid arc from vertex 1 to vertex 100.",
+   "Exception: Invalid solution: no valid arc from vertex 1 to vertex 200.",
+   "Exception: Invalid solution: no valid arc from vertex 1 to vertex 500."
+  ],
+  "seconds": 0.4,
+  "step": 6
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "task": "Maximal independent set",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Maximal independent set",
+  "split": "test",
+  "score": 0.7578178876266743,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 647.4,
+  "step": 1
+ },
+ "best": {
+  "task": "Maximal independent set",
+  "split": "test",
+  "score": 0.7578178876266743,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 647.4,
+  "step": 1
+ }
+}

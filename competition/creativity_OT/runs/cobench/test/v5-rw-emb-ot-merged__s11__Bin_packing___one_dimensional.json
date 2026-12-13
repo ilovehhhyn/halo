@@ -1,0 +1,32 @@
+{
+ "task": "Bin packing - one-dimensional",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Bin packing - one-dimensional",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: '{' was never closed (<string>, line 324)"
+  ],
+  "seconds": 0.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Bin packing - one-dimensional",
+  "split": "test",
+  "score": 0.0080723124516628,
+  "instances": 48,
+  "instances_with_a_number": 42,
+  "instances_feasible": 1,
+  "errors": [
+   "Exception: list assignment index out of range"
+  ],
+  "seconds": 0.5,
+  "step": 6
+ }
+}

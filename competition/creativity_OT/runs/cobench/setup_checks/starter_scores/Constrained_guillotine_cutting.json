@@ -1,0 +1,1 @@
+{"task": "Constrained guillotine cutting", "split": "dev", "score": 0.0, "feedback": "cgcut1.txt -> Scores: ['0.000']\ncgcut2.txt -> Scores: ['0.000']\ncgcut3.txt -> Scores: ['0.000']\nAvg Score 0.0", "instances": 3, "instances_with_a_number": 3, "instances_feasible": 0, "errors": [], "seconds": 0.0}

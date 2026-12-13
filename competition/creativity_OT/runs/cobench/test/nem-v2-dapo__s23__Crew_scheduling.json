@@ -1,0 +1,32 @@
+{
+ "task": "Crew scheduling",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Crew scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Crew scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: invalid syntax (<string>, line 510)"
+  ],
+  "seconds": 0.2,
+  "step": 6
+ }
+}

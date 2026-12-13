@@ -1,0 +1,44 @@
+{
+  "part_a": {
+    "total_math": 32,
+    "valid_math": 15,
+    "validity_rate": 0.4688,
+    "improved_math": 10,
+    "active_groups": 2,
+    "rft_winners": 6,
+    "median_wall_s": 0.918,
+    "error_categories": {
+      "runtime_err": 5,
+      "syntax_api_err": 5,
+      "constraint_fail": 7
+    },
+    "wc_active": 26,
+    "ot_axis": {
+      "fitted": false,
+      "n_chunks": 207,
+      "error": "Need both positive and negative pivotal chunks to fit OT axis (got pos=0, neg=80)"
+    }
+  },
+  "part_b": {
+    "total_math": 32,
+    "valid_math": 11,
+    "validity_rate": 0.3438,
+    "improved_math": 10,
+    "active_groups": 4,
+    "rft_winners": 8,
+    "median_wall_s": 5.801,
+    "error_categories": {
+      "constraint_fail": 10,
+      "runtime_err": 7,
+      "syntax_api_err": 3,
+      "timeout": 1
+    },
+    "wc_active": 20,
+    "ot_axis": {
+      "fitted": true,
+      "n_chunks": 213,
+      "w1_distance": 0.0705
+    }
+  },
+  "active_groups": 6
+}

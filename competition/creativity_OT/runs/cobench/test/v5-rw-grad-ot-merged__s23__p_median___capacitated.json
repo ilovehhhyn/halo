@@ -1,0 +1,33 @@
+{
+ "task": "p-median - capacitated",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "p-median - capacitated",
+  "split": "test",
+  "score": 0.0,
+  "instances": 10,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "p-median - capacitated",
+  "split": "test",
+  "score": 0.0,
+  "instances": 10,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: The solution must contain exactly 10 medians; found 0.",
+   "Exception: The solution must contain exactly 5 medians; found 0."
+  ],
+  "seconds": 8.5,
+  "step": 6
+ }
+}

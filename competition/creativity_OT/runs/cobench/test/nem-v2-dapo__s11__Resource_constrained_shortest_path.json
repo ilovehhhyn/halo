@@ -1,0 +1,32 @@
+{
+ "task": "Resource constrained shortest path",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Resource constrained shortest path",
+  "split": "test",
+  "score": 0.0,
+  "instances": 12,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.4,
+  "step": 1
+ },
+ "best": {
+  "task": "Resource constrained shortest path",
+  "split": "test",
+  "score": 0.0,
+  "instances": 12,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Invalid solution: path must start at vertex 1 and end at vertex n."
+  ],
+  "seconds": 0.4,
+  "step": 6
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "task": "Job shop scheduling",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Job shop scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 40,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Job shop scheduling",
+  "split": "test",
+  "score": 0.1380127578937566,
+  "instances": 40,
+  "instances_with_a_number": 40,
+  "instances_feasible": 40,
+  "errors": [],
+  "seconds": 3.3,
+  "step": 6
+ }
+}

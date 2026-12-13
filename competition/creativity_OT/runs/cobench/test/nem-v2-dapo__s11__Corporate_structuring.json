@@ -1,0 +1,30 @@
+{
+ "task": "Corporate structuring",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Corporate structuring",
+  "split": "test",
+  "score": 0.19004441245443357,
+  "instances": 5,
+  "instances_with_a_number": 1,
+  "instances_feasible": 1,
+  "errors": [
+   "Exception: name 'S_k' is not defined"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Corporate structuring",
+  "split": "test",
+  "score": 0.9450572839481785,
+  "instances": 5,
+  "instances_with_a_number": 5,
+  "instances_feasible": 5,
+  "errors": [],
+  "seconds": 0.6,
+  "step": 6
+ }
+}

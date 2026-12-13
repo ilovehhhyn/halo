@@ -1,0 +1,32 @@
+{
+ "task": "Euclidean Steiner problem",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Euclidean Steiner problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected 'except' or 'finally' block (<string>, line 306)"
+  ],
+  "seconds": 0.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Euclidean Steiner problem",
+  "split": "test",
+  "score": 0.09640179425571409,
+  "instances": 48,
+  "instances_with_a_number": 8,
+  "instances_feasible": 6,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 22.4,
+  "step": 3
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "task": "Packing unequal circles",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal circles",
+  "split": "test",
+  "score": 0.0,
+  "instances": 4,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: cannot unpack non-iterable NoneType object"
+  ],
+  "seconds": 0.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal circles",
+  "split": "test",
+  "score": 0.9522727272727273,
+  "instances": 4,
+  "instances_with_a_number": 4,
+  "instances_feasible": 4,
+  "errors": [],
+  "seconds": 0.4,
+  "step": 3
+ }
+}

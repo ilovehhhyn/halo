@@ -1,0 +1,32 @@
+{
+ "task": "Uncapacitated warehouse location",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Uncapacitated warehouse location",
+  "split": "test",
+  "score": 0.0,
+  "instances": 8,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected ':' (<string>, line 462)"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Uncapacitated warehouse location",
+  "split": "test",
+  "score": 0.0,
+  "instances": 8,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: '(' was never closed (<string>, line 467)"
+  ],
+  "seconds": 0.1,
+  "step": 6
+ }
+}

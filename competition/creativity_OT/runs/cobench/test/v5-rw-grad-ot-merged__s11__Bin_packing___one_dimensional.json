@@ -1,0 +1,30 @@
+{
+ "task": "Bin packing - one-dimensional",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Bin packing - one-dimensional",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: invalid syntax (<string>, line 98)"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Bin packing - one-dimensional",
+  "split": "test",
+  "score": 0.8385696247868366,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 43,
+  "errors": [],
+  "seconds": 0.6,
+  "step": 5
+ }
+}

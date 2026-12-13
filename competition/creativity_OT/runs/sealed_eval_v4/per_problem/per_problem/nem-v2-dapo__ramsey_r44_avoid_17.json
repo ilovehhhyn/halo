@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "extremal_graph_theory",
+  "direction": "lower",
+  "baseline_score": 196.0,
+  "trivial_baseline": 40.0,
+  "sota_reference": 0.0,
+  "mean_best": 3.6666666666666665,
+  "std_best": 5.185449728701348,
+  "best_of_seeds": 0.0,
+  "mean_gain": 192.33333333333334,
+  "mean_valid_rate": 0.6111111111111112,
+  "beats_trivial_rate": 1.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 11.0,
+      "net_gain": 185.0,
+      "beats_trivial": true,
+      "valid_rate": 0.3333333333333333,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 196.0,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ModuleNotFoundError: No module named 'pysat'",
+          "tokens": 1480
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 33.0,
+          "best_so_far": 33.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 816
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 33.0,
+          "improved": false,
+          "err_cat": "import_or_name",
+          "error": "NameError: name 'I' is not defined. Did you mean: 'i'?",
+          "tokens": 1015
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 33.0,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 1139
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 33.0,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 1690
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 11.0,
+          "best_so_far": 11.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1032
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 0.0,
+      "net_gain": 196.0,
+      "beats_trivial": true,
+      "valid_rate": 0.8333333333333334,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 699
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 75.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1498
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 2560
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 163.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 605
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 939
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 86.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 892
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 0.0,
+      "net_gain": 196.0,
+      "beats_trivial": true,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 94.0,
+          "best_so_far": 94.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 696
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 94.0,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "IndexError: list index out of range",
+          "tokens": 1028
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 20.0,
+          "best_so_far": 20.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1840
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 20.0,
+          "best_so_far": 20.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1365
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 802
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "IndexError: list index out of range",
+          "tokens": 2070
+        }
+      ]
+    }
+  ]
+}

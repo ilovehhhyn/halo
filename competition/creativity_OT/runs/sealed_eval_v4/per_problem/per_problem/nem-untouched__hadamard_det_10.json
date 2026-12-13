@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "matrix_theory",
+  "direction": "higher",
+  "baseline_score": 3.612465963953142,
+  "trivial_baseline": 5.0,
+  "sota_reference": 6.1687,
+  "mean_best": 4.483132273097372,
+  "std_best": 0.3716209267663958,
+  "best_of_seeds": 4.816486557381031,
+  "mean_gain": 0.8706663091442298,
+  "mean_valid_rate": 0.27777777777777773,
+  "beats_trivial_rate": 0.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 3.9645895874899035,
+      "net_gain": 0.3521236235367615,
+      "beats_trivial": false,
+      "valid_rate": 0.16666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.612465963953142,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "numpy.linalg.LinAlgError: Last 2 dimensions of the array must be square",
+          "tokens": 782
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.612465963953142,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 10x10 matrix, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 3.9645895874899035,
+          "best_so_far": 3.9645895874899035,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 958
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.9645895874899035,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 10x10 matrix, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.9645895874899035,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Row 0 contains entry outside {-1, +1}",
+          "tokens": 929
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.9645895874899035,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 10x10 matrix, got NoneType",
+          "tokens": 2560
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 4.668320674421181,
+      "net_gain": 1.0558547104680387,
+      "beats_trivial": false,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 4.668320674421181,
+          "best_so_far": 4.668320674421181,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 861
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 4.265596023087592,
+          "best_so_far": 4.668320674421181,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1076
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.668320674421181,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "UnboundLocalError: cannot access local variable 'flip_type' where it is not associated with a value",
+          "tokens": 1816
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.668320674421181,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 10x10 matrix, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 4.5154631883732685,
+          "best_so_far": 4.668320674421181,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1385
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.668320674421181,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 10x10 matrix, got 11",
+          "tokens": 971
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 4.816486557381031,
+      "net_gain": 1.2040205934278894,
+      "beats_trivial": false,
+      "valid_rate": 0.16666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.612465963953142,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 10x10 matrix, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 4.816486557381031,
+          "best_so_far": 4.816486557381031,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1845
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.816486557381031,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: n must be a positive integer, and n must be a power of 2",
+          "tokens": 1087
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.816486557381031,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: n must be a positive integer, and n must be a power of 2",
+          "tokens": 1149
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.816486557381031,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: n must be a positive integer, and n must be a power of 2",
+          "tokens": 821
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.816486557381031,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Row 0 contains entry outside {-1, +1}",
+          "tokens": 2244
+        }
+      ]
+    }
+  ]
+}

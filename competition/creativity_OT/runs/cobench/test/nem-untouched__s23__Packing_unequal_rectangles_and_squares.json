@@ -1,0 +1,39 @@
+{
+ "task": "Packing unequal rectangles and squares",
+ "arm": "nem-untouched",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal rectangles and squares",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Item 1: Corner (-1.4219680981752423, 5.292174935473407) lies outside the container.",
+   "Exception: Item 1: Corner (0.5494549693863331, 0.15784656922656248) lies outside the container.",
+   "Exception: Item 1: Corner (10.800146517856907, 1.8544548065462978) lies outside the container.",
+   "Exception: Item 1: Corner (2.4177998571557984, 11.54947362706109) lies outside the container.",
+   "Exception: Item 1: Corner (8.405921127025714, 1.8570536598156981) lies outside the container.",
+   "Exception: Item 2: Corner (7.628798013244339, 4.204683627851118) lies outside the container.",
+   "Exception: Item 3: Corner (-2.194431621472751, 5.308372522776648) lies outside the container.",
+   "Exception: Item 5: Corner (5.643994755202961, 13.20305575552092) lies outside the container."
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal rectangles and squares",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.1,
+  "step": 6
+ }
+}

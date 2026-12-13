@@ -1,0 +1,30 @@
+{
+ "task": "Generalised assignment problem",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Generalised assignment problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: <built-in function Objective_SetCoefficient> returned NULL without setting an exception"
+  ],
+  "seconds": 0.5,
+  "step": 1
+ },
+ "best": {
+  "task": "Generalised assignment problem",
+  "split": "test",
+  "score": 1.000192491481748,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 10.0,
+  "step": 2
+ }
+}

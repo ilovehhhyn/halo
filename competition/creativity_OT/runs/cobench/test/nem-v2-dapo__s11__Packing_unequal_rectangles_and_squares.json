@@ -1,0 +1,37 @@
+{
+ "task": "Packing unequal rectangles and squares",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal rectangles and squares",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'",
+   "Exception: too many values to unpack (expected 5)"
+  ],
+  "seconds": 0.9,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal rectangles and squares",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Item 0: Corner (-2.4051595442312967, 2.4750059596876746) lies outside the container.",
+   "Exception: Item 1: Corner (-2.1465112158727013, 2.0474949599804897) lies outside the container.",
+   "Exception: Item 1: Corner (-5.191684814584949, 2.2821739247382125) lies outside the container.",
+   "Exception: too many values to unpack (expected 5)",
+   "Timeout (10s)"
+  ],
+  "seconds": 11.1,
+  "step": 6
+ }
+}

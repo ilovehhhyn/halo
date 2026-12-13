@@ -1,0 +1,64 @@
+{
+  "stats": {
+    "math_groups": 4,
+    "research_groups": 8,
+    "valid_math": 5,
+    "improved_math": 2,
+    "total_math": 24
+  },
+  "math_diagnostics": [
+    {
+      "pid": "circle_packing_26",
+      "round": 1,
+      "incumbent": 1.705,
+      "best_found": 1.705,
+      "n_valid": 0,
+      "errors": [
+        "SyntaxError: '(' was never closed",
+        "NameError: name 'random' is not defined. Did you forget to import 'random'?",
+        "no_python_block",
+        "ValueError: not enough values to unpack (expected 3, got 2)"
+      ]
+    },
+    {
+      "pid": "autocorrelation_first",
+      "round": 1,
+      "incumbent": 4.0,
+      "best_found": 2.0927999999999973,
+      "n_valid": 2,
+      "errors": [
+        "no_python_block",
+        "SyntaxError: invalid character '\u2211' (U+2211)",
+        "no_python_block",
+        "SyntaxError: expected 'else' after 'if' expression"
+      ]
+    },
+    {
+      "pid": "autocorrelation_first",
+      "round": 2,
+      "incumbent": 2.0927999999999973,
+      "best_found": 1.9999999999999991,
+      "n_valid": 2,
+      "errors": [
+        "no_python_block",
+        "SyntaxError: '(' was never closed",
+        "no_python_block",
+        "no_python_block"
+      ]
+    },
+    {
+      "pid": "minmax_distance_16",
+      "round": 1,
+      "incumbent": 50.0,
+      "best_found": 50.0,
+      "n_valid": 1,
+      "errors": [
+        "TypeError: 'NoneType' object is not iterable",
+        "no_python_block",
+        "SyntaxError: '(' was never closed",
+        "IndexError: index 3 is out of bounds for axis 0 with size 2"
+      ]
+    }
+  ],
+  "n_groups": 12
+}

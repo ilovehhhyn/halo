@@ -1,0 +1,32 @@
+{
+ "task": "Job shop scheduling",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Job shop scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 40,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'list' object cannot be interpreted as an integer"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Job shop scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 40,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: unsupported operand type(s) for +: 'NoneType' and 'int'"
+  ],
+  "seconds": 3.1,
+  "step": 6
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "Assortment problem",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Assortment problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 8,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: invalid syntax (<string>, line 370)"
+  ],
+  "seconds": 0.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Assortment problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 8,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: name '_try_two_stocks_heuristic' is not defined"
+  ],
+  "seconds": 1.0,
+  "step": 6
+ }
+}

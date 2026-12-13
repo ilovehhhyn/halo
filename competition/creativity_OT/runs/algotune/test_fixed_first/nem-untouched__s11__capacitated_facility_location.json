@@ -1,0 +1,12 @@
+{
+ "task": "capacitated_facility_location",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "step": 1,
+ "speedup": null,
+ "baseline_time_ms": null,
+ "optimized_time_ms": null,
+ "error": "Agent-compatible evaluation error: '[' was never closed (solver.py, line 322)",
+ "split": "test",
+ "seconds": 4.5
+}

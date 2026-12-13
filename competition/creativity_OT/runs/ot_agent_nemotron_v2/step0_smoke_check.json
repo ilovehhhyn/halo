@@ -1,0 +1,40 @@
+{
+  "batch_size": 2,
+  "grad_accum": 8,
+  "wc_probe": [
+    {
+      "active": true,
+      "score": 0.4,
+      "flagged": true,
+      "rep_flagged": false,
+      "n_flagged": 3,
+      "n_policies": 5
+    },
+    {
+      "active": true,
+      "score": 1.0,
+      "flagged": false,
+      "rep_flagged": false,
+      "n_flagged": 0,
+      "n_policies": 5
+    }
+  ],
+  "smoke": {
+    "name": "v2-smoke-aot-bs2",
+    "method": "dpo",
+    "rows": 16,
+    "per_device_train_batch_size": 2,
+    "gradient_accumulation_steps": 8,
+    "adapter": "v2-smoke-aot-bs2/checkpoint-2",
+    "merged_to": null,
+    "merge_parity_max_diff": null,
+    "peak_memory_gib": 68.262451171875,
+    "memory_fraction": 0.8570574676001422,
+    "elapsed_seconds": 77.661841034,
+    "n_logged_steps": 2,
+    "first_step": "{'loss': '2.431', 'grad_norm': '40.9', 'learning_rate': '0', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 15258, 'entropy': '1.968', 'logits/chosen': '-2.225', 'logits/rejected': '-2.209', 'mean_token_accuracy': '0.5011', 'rewards/chosen': '0.02224', 'rewards/rejected': '-0.00755', 'rewards/accuracies': '0.25', 'rewards/margins': '0.02979', 'logps/chosen': '-1187', 'logps/rejected': '-1188', 'num_attended_tokens_seen': '1.884e+04', 'epoch': '1', 'moe/load_max': '7.732', 'moe/load_min': '0.06673', 'moe/load_cv': '1.077', 'moe/dead_frac': '0', 'moe/load_max_first': '4.233', 'moe/load_max_last': '4.908', 'moe/num_layers': '23'}",
+    "mid_step": "{'loss': '2.94', 'grad_norm': '44.28', 'learning_rate': '3.5e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 30516, 'entropy': '1.97', 'logits/chosen': '-2.235', 'logits/rejected': '-2.208', 'mean_token_accuracy': '0.5', 'rewards/chosen': '-3.09e-05', 'rewards/rejected': '0.2041', 'rewards/accuracies': '0.3125', 'rewards/margins': '-0.2041', 'logps/chosen': '-1187', 'logps/rejected': '-1186', 'num_attended_tokens_seen': '3.767e+04', 'epoch': '2', 'moe/load_max': '7.679', 'moe/load_min': '0.06636', 'moe/load_cv': '1.098', 'moe/dead_frac': '0', 'moe/load_max_first': '4.636', 'moe/load_max_last': '4.78', 'moe/num_layers': '23'}",
+    "last_step": "{'loss': '2.94', 'grad_norm': '44.28', 'learning_rate': '3.5e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 30516, 'entropy': '1.97', 'logits/chosen': '-2.235', 'logits/rejected': '-2.208', 'mean_token_accuracy': '0.5', 'rewards/chosen': '-3.09e-05', 'rewards/rejected': '0.2041', 'rewards/accuracies': '0.3125', 'rewards/margins': '-0.2041', 'logps/chosen': '-1187', 'logps/rejected': '-1186', 'num_attended_tokens_seen': '3.767e+04', 'epoch': '2', 'moe/load_max': '7.679', 'moe/load_min': '0.06636', 'moe/load_cv': '1.098', 'moe/dead_frac': '0', 'moe/load_max_first': '4.636', 'moe/load_max_last': '4.78', 'moe/num_layers': '23'}",
+    "probes": []
+  }
+}

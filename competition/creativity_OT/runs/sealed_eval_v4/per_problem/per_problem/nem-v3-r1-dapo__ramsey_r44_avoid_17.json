@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "extremal_graph_theory",
+  "direction": "lower",
+  "baseline_score": 196.0,
+  "trivial_baseline": 40.0,
+  "sota_reference": 0.0,
+  "mean_best": 19.333333333333332,
+  "std_best": 27.34146220587984,
+  "best_of_seeds": 0.0,
+  "mean_gain": 176.66666666666666,
+  "mean_valid_rate": 0.611111111111111,
+  "beats_trivial_rate": 0.6666666666666666,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 0.0,
+      "net_gain": 196.0,
+      "beats_trivial": true,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 196.0,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 973
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 660
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 626
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: 'int' object is not iterable",
+          "tokens": 1305
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 734
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "SyntaxError: expected ':'",
+          "tokens": 2560
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 58.0,
+      "net_gain": 138.0,
+      "beats_trivial": false,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 129.0,
+          "best_so_far": 129.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 602
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 58.0,
+          "best_so_far": 58.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1241
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 58.0,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "AssertionError: Found 68 monochromatic K_4 cliques",
+          "tokens": 920
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 129.0,
+          "best_so_far": 58.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 628
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 58.0,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: Expected 0 monochromatic K_4s, got 65",
+          "tokens": 751
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 58.0,
+          "best_so_far": 58.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 945
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 0.0,
+      "net_gain": 196.0,
+      "beats_trivial": true,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 160.0,
+          "best_so_far": 160.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1118
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 48.0,
+          "best_so_far": 48.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 796
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 42.0,
+          "best_so_far": 42.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1059
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 42.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 17x17 matrix, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 42.0,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "AssertionError: Construction failed: score=1020.0, expected 0",
+          "tokens": 775
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 717
+        }
+      ]
+    }
+  ]
+}

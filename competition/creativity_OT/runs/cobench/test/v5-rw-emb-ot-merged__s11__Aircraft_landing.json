@@ -1,0 +1,33 @@
+{
+ "task": "Aircraft landing",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Aircraft landing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Pulp: Error while executing /scratch/gpfs/ARORA/NETID/envs/cobench-env/lib/python3.12/site-packages/pulp/apis/../solverdir/cbc/linux/64/cbc",
+   "Timeout (10s)"
+  ],
+  "seconds": 11.6,
+  "step": 1
+ },
+ "best": {
+  "task": "Aircraft landing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: __init__(): incompatible constructor arguments. The following argument types are supported:\n    1. ortools.util.python.sorted_interval_list.Domain(ar"
+  ],
+  "seconds": 1.9,
+  "step": 6
+ }
+}

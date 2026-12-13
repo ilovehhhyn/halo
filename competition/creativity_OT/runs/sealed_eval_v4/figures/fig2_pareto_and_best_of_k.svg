@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="620" viewBox="0 0 1400 620">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #0F172A; }
+  .title { font-size: 24px; font-weight: 700; }
+  .subtitle { font-size: 14px; fill: #475569; }
+  .panel-title { font-size: 17px; font-weight: 700; fill: #0F172A; }
+  .axis-label { font-size: 13px; font-weight: 600; fill: #334155; }
+  .tick { font-size: 12px; fill: #64748B; }
+  .task-name { font-size: 13px; font-weight: 600; fill: #1E293B; }
+  .val-label { font-size: 11px; font-weight: 600; fill: #1E293B; }
+  .badge { font-size: 11px; font-weight: 700; }
+  .section-tag { font-size: 12px; font-weight: 700; fill: #64748B; letter-spacing: 0.8px; }
+</style>
+<rect width="1400" height="620" fill="#FFFFFF"/>
+
+<text x="48" y="44" class="title">Statistical Rigor &amp; Iterative Search Mechanics (9 Sealed Tasks × 3 Seeds = 108 Trajectories)</text>
+<text x="48" y="68" class="subtitle">Left: 2D Pareto showing simultaneous gains in unseen execution validity and normalized score (95% task-clustered bootstrap CIs). Right: Monotonic Best-of-K search gain across K=1..6 iterations.</text>
+<rect x="100" y="125" width="540" height="395" fill="#F8FAFC" stroke="#CBD5E1" rx="6"/>
+<text x="100" y="113" class="panel-title">A. 2D Pareto: Unseen Code Validity vs. Normalized Gain</text>
+<line x1="149.1" y1="125" x2="149.1" y2="520" stroke="#E2E8F0"/>
+<text x="149.1" y="540" text-anchor="middle" class="tick">40%</text>
+<line x1="247.3" y1="125" x2="247.3" y2="520" stroke="#E2E8F0"/>
+<text x="247.3" y="540" text-anchor="middle" class="tick">50%</text>
+<line x1="345.5" y1="125" x2="345.5" y2="520" stroke="#E2E8F0"/>
+<text x="345.5" y="540" text-anchor="middle" class="tick">60%</text>
+<line x1="443.6" y1="125" x2="443.6" y2="520" stroke="#E2E8F0"/>
+<text x="443.6" y="540" text-anchor="middle" class="tick">70%</text>
+<line x1="541.8" y1="125" x2="541.8" y2="520" stroke="#E2E8F0"/>
+<text x="541.8" y="540" text-anchor="middle" class="tick">80%</text>
+<line x1="640.0" y1="125" x2="640.0" y2="520" stroke="#E2E8F0"/>
+<text x="640.0" y="540" text-anchor="middle" class="tick">90%</text>
+<line x1="100" y1="487.1" x2="640" y2="487.1" stroke="#E2E8F0"/>
+<text x="90" y="491.1" text-anchor="end" class="tick">0.75</text>
+<line x1="100" y1="421.2" x2="640" y2="421.2" stroke="#E2E8F0"/>
+<text x="90" y="425.2" text-anchor="end" class="tick">0.85</text>
+<line x1="100" y1="355.4" x2="640" y2="355.4" stroke="#E2E8F0"/>
+<text x="90" y="359.4" text-anchor="end" class="tick">0.95</text>
+<line x1="100" y1="289.6" x2="640" y2="289.6" stroke="#E2E8F0"/>
+<text x="90" y="293.6" text-anchor="end" class="tick">1.05</text>
+<line x1="100" y1="223.8" x2="640" y2="223.8" stroke="#E2E8F0"/>
+<text x="90" y="227.8" text-anchor="end" class="tick">1.15</text>
+<line x1="100" y1="157.9" x2="640" y2="157.9" stroke="#E2E8F0"/>
+<text x="90" y="161.9" text-anchor="end" class="tick">1.25</text>
+<text x="370.0" y="564" text-anchor="middle" class="axis-label">Unseen 6-Task Code Validity Rate (%)</text>
+<text x="36" y="322.5" text-anchor="middle" class="axis-label" transform="rotate(-90 36 322.5)">Mean Unconditional Normalized Gain (9 Tasks)</text>
+<rect x="492.7" y="151.3" width="117.8" height="92.2" fill="#DCFCE7" fill-opacity="0.55" stroke="#16A34A" stroke-width="1.8" stroke-dasharray="6,4" rx="6"/>
+<text x="551.6" y="193.4" text-anchor="middle" class="badge" style="fill:#15803D">v4 Target Zone</text>
+<text x="551.6" y="209.4" text-anchor="middle" class="tick" style="fill:#166534">(~80% valid, &gt;1.15 gain)</text>
+<circle cx="174.5" cy="450.0" r="8" fill="#94A3B8" stroke="#FFFFFF" stroke-width="2"/>
+<text x="186.5" y="468.0" text-anchor="start" class="badge" style="fill:#94A3B8">Untouched (baseline)</text>
+<line x1="310.9" y1="225.0" x2="310.9" y2="390.9" stroke="#2563EB" stroke-width="2.2" opacity="0.55"/>
+<line x1="305.9" y1="225.0" x2="315.9" y2="225.0" stroke="#2563EB" stroke-width="2" opacity="0.7"/>
+<line x1="305.9" y1="390.9" x2="315.9" y2="390.9" stroke="#2563EB" stroke-width="2" opacity="0.7"/>
+<circle cx="310.9" cy="317.9" r="8" fill="#2563EB" stroke="#FFFFFF" stroke-width="2"/>
+<text x="300.9" y="299.9" text-anchor="end" class="badge" style="fill:#2563EB">Stage-1 SFT (Δ+0.20)</text>
+<line x1="292.7" y1="231.1" x2="292.7" y2="446.6" stroke="#059669" stroke-width="2.2" opacity="0.55"/>
+<line x1="287.7" y1="231.1" x2="297.7" y2="231.1" stroke="#059669" stroke-width="2" opacity="0.7"/>
+<line x1="287.7" y1="446.6" x2="297.7" y2="446.6" stroke="#059669" stroke-width="2" opacity="0.7"/>
+<circle cx="292.7" cy="344.8" r="8" fill="#059669" stroke="#FFFFFF" stroke-width="2"/>
+<text x="304.7" y="350.8" text-anchor="start" class="badge" style="fill:#059669">v2 DAPO (Δ+0.16)</text>
+<line x1="356.4" y1="290.1" x2="356.4" y2="480.2" stroke="#EA580C" stroke-width="2.2" opacity="0.55"/>
+<line x1="351.4" y1="290.1" x2="361.4" y2="290.1" stroke="#EA580C" stroke-width="2" opacity="0.7"/>
+<line x1="351.4" y1="480.2" x2="361.4" y2="480.2" stroke="#EA580C" stroke-width="2" opacity="0.7"/>
+<circle cx="356.4" cy="380.7" r="8" fill="#EA580C" stroke="#FFFFFF" stroke-width="2"/>
+<text x="368.4" y="394.7" text-anchor="start" class="badge" style="fill:#EA580C">v3 R1 DAPO (Δ+0.11)</text>
+<rect x="740" y="125" width="470" height="395" fill="#F8FAFC" stroke="#CBD5E1" rx="6"/>
+<text x="740" y="113" class="panel-title">B. Best-of-K Iterative Discovery Curve (K = 1 → 6)</text>
+<line x1="740.0" y1="125" x2="740.0" y2="520" stroke="#E2E8F0"/>
+<text x="740.0" y="540" text-anchor="middle" class="tick">Iter 1</text>
+<line x1="834.0" y1="125" x2="834.0" y2="520" stroke="#E2E8F0"/>
+<text x="834.0" y="540" text-anchor="middle" class="tick">Iter 2</text>
+<line x1="928.0" y1="125" x2="928.0" y2="520" stroke="#E2E8F0"/>
+<text x="928.0" y="540" text-anchor="middle" class="tick">Iter 3</text>
+<line x1="1022.0" y1="125" x2="1022.0" y2="520" stroke="#E2E8F0"/>
+<text x="1022.0" y="540" text-anchor="middle" class="tick">Iter 4</text>
+<line x1="1116.0" y1="125" x2="1116.0" y2="520" stroke="#E2E8F0"/>
+<text x="1116.0" y="540" text-anchor="middle" class="tick">Iter 5</text>
+<line x1="1210.0" y1="125" x2="1210.0" y2="520" stroke="#E2E8F0"/>
+<text x="1210.0" y="540" text-anchor="middle" class="tick">Iter 6</text>
+<line x1="740" y1="487.1" x2="1210" y2="487.1" stroke="#E2E8F0"/>
+<text x="730" y="491.1" text-anchor="end" class="tick">0.50</text>
+<line x1="740" y1="421.2" x2="1210" y2="421.2" stroke="#E2E8F0"/>
+<text x="730" y="425.2" text-anchor="end" class="tick">0.60</text>
+<line x1="740" y1="355.4" x2="1210" y2="355.4" stroke="#E2E8F0"/>
+<text x="730" y="359.4" text-anchor="end" class="tick">0.70</text>
+<line x1="740" y1="289.6" x2="1210" y2="289.6" stroke="#E2E8F0"/>
+<text x="730" y="293.6" text-anchor="end" class="tick">0.80</text>
+<line x1="740" y1="223.8" x2="1210" y2="223.8" stroke="#E2E8F0"/>
+<text x="730" y="227.8" text-anchor="end" class="tick">0.90</text>
+<line x1="740" y1="157.9" x2="1210" y2="157.9" stroke="#E2E8F0"/>
+<text x="730" y="161.9" text-anchor="end" class="tick">1.00</text>
+<text x="975.0" y="564" text-anchor="middle" class="axis-label">Discovery Search Iteration (K)</text>
+<text x="692" y="322.5" text-anchor="middle" class="axis-label" transform="rotate(-90 692 322.5)">Best-So-Far Normalized Score</text>
+<polyline fill="none" stroke="#94A3B8" stroke-width="2.4" stroke-dasharray="6,4" points="740.0,649.6 834.0,409.5 928.0,300.9 1022.0,292.4 1116.0,291.6 1210.0,285.4"/>
+<circle cx="740.0" cy="649.6" r="4.5" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="834.0" cy="409.5" r="4.5" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="928.0" cy="300.9" r="4.5" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1022.0" cy="292.4" r="4.5" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1116.0" cy="291.6" r="4.5" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1210.0" cy="285.4" r="4.5" fill="#94A3B8" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1220" y="291.4" class="badge" style="fill:#94A3B8">Untouched (AUC 0.675)</text>
+<polyline fill="none" stroke="#2563EB" stroke-width="3.2" points="740.0,570.4 834.0,433.1 928.0,221.8 1022.0,194.0 1116.0,157.9 1210.0,153.3"/>
+<circle cx="740.0" cy="570.4" r="4.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="834.0" cy="433.1" r="4.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="928.0" cy="221.8" r="4.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1022.0" cy="194.0" r="4.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1116.0" cy="157.9" r="4.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1210.0" cy="153.3" r="4.5" fill="#2563EB" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1220" y="151.3" class="badge" style="fill:#2563EB">Stage-1 SFT (AUC 0.802)</text>
+<polyline fill="none" stroke="#059669" stroke-width="3.2" points="740.0,559.3 834.0,432.7 928.0,340.4 1022.0,288.6 1116.0,191.9 1210.0,180.2"/>
+<circle cx="740.0" cy="559.3" r="4.5" fill="#059669" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="834.0" cy="432.7" r="4.5" fill="#059669" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="928.0" cy="340.4" r="4.5" fill="#059669" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1022.0" cy="288.6" r="4.5" fill="#059669" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1116.0" cy="191.9" r="4.5" fill="#059669" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1210.0" cy="180.2" r="4.5" fill="#059669" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1220" y="184.2" class="badge" style="fill:#059669">v2 DAPO (AUC 0.735)</text>
+<polyline fill="none" stroke="#EA580C" stroke-width="3.2" points="740.0,692.1 834.0,412.4 928.0,275.0 1022.0,259.6 1116.0,226.9 1210.0,216.1"/>
+<circle cx="740.0" cy="692.1" r="4.5" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="834.0" cy="412.4" r="4.5" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="928.0" cy="275.0" r="4.5" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1022.0" cy="259.6" r="4.5" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1116.0" cy="226.9" r="4.5" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.5"/>
+<circle cx="1210.0" cy="216.1" r="4.5" fill="#EA580C" stroke="#FFFFFF" stroke-width="1.5"/>
+<text x="1220" y="222.1" class="badge" style="fill:#EA580C">v3 R1 DAPO (AUC 0.713)</text>
+</svg>

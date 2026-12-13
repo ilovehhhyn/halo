@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "extremal_graph_theory",
+  "direction": "lower",
+  "baseline_score": 196.0,
+  "trivial_baseline": 40.0,
+  "sota_reference": 0.0,
+  "mean_best": 0.0,
+  "std_best": 0.0,
+  "best_of_seeds": 0.0,
+  "mean_gain": 196.0,
+  "mean_valid_rate": 0.5555555555555555,
+  "beats_trivial_rate": 1.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 0.0,
+      "net_gain": 196.0,
+      "beats_trivial": true,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 196.0,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 805
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 6.0,
+          "best_so_far": 6.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 975
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1361
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "AttributeError: 'Bounds' object has no attribute 'intersection'",
+          "tokens": 2066
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 792
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "SyntaxError: invalid syntax",
+          "tokens": 2560
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 0.0,
+      "net_gain": 196.0,
+      "beats_trivial": true,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 196.0,
+          "improved": false,
+          "err_cat": "import_or_name",
+          "error": "NameError: name 'combinations' is not defined",
+          "tokens": 833
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 196.0,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 843
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 578
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 692
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 1478
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1040
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 0.0,
+      "net_gain": 196.0,
+      "beats_trivial": true,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 958
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 357.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1780
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1270
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: milp() got an unexpected keyword argument 'integer_variables'",
+          "tokens": 2333
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 684
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 1466
+        }
+      ]
+    }
+  ]
+}

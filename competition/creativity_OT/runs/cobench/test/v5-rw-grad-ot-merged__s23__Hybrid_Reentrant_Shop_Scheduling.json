@@ -1,0 +1,30 @@
+{
+ "task": "Hybrid Reentrant Shop Scheduling",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Hybrid Reentrant Shop Scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: name 'p' is not defined"
+  ],
+  "seconds": 0.9,
+  "step": 1
+ },
+ "best": {
+  "task": "Hybrid Reentrant Shop Scheduling",
+  "split": "test",
+  "score": 0.846369585055337,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 0.1,
+  "step": 6
+ }
+}

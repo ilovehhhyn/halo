@@ -1,0 +1,12 @@
+{
+ "task": "count_riemann_zeta_zeros",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "step": 1,
+ "speedup": null,
+ "baseline_time_ms": null,
+ "optimized_time_ms": null,
+ "error": "Agent-compatible evaluation error: name 'Any' is not defined",
+ "split": "test",
+ "seconds": 3.7
+}

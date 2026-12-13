@@ -1,0 +1,30 @@
+{
+ "task": "Flow shop scheduling",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Flow shop scheduling",
+  "split": "test",
+  "score": 0.7679265399945243,
+  "instances": 48,
+  "instances_with_a_number": 40,
+  "instances_feasible": 40,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 11.6,
+  "step": 1
+ },
+ "best": {
+  "task": "Flow shop scheduling",
+  "split": "test",
+  "score": 0.9106245368678508,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 19.3,
+  "step": 5
+ }
+}

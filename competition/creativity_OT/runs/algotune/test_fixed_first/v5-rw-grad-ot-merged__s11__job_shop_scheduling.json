@@ -1,0 +1,12 @@
+{
+ "task": "job_shop_scheduling",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "step": 1,
+ "speedup": null,
+ "baseline_time_ms": null,
+ "optimized_time_ms": null,
+ "error": "Unexpected results format from evaluate_code_on_dataset: <class 'dict'>",
+ "split": "test",
+ "seconds": 401.2
+}

@@ -1,0 +1,30 @@
+{
+ "task": "Open shop scheduling",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Open shop scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 30,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.3,
+  "step": 1
+ },
+ "best": {
+  "task": "Open shop scheduling",
+  "split": "test",
+  "score": 0.5929012468507192,
+  "instances": 30,
+  "instances_with_a_number": 30,
+  "instances_feasible": 30,
+  "errors": [],
+  "seconds": 0.2,
+  "step": 2
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "task": "max_common_subgraph",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "step": 1,
+ "speedup": null,
+ "baseline_time_ms": null,
+ "optimized_time_ms": null,
+ "error": "Speedup N/A due to invalid results: 9/100 valid (9.0%)",
+ "split": "test",
+ "seconds": 301.6
+}

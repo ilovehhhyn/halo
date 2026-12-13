@@ -1,0 +1,33 @@
+{
+ "task": "Constrained guillotine cutting",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Constrained guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 3,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Placement 0 dimensions (9, 17) do not match expected (19, 11)",
+   "Exception: Placement 0 has invalid piece type index 0"
+  ],
+  "seconds": 0.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Constrained guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 3,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: solve.<locals>.constructive_phase() got an unexpected keyword argument 'max_restarts'"
+  ],
+  "seconds": 0.0,
+  "step": 6
+ }
+}

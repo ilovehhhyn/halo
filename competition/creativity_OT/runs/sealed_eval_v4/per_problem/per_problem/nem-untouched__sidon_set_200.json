@@ -1,0 +1,223 @@
+{
+  "suite": "legacy_sealed",
+  "domain": "set_theory_additive_combinatorics",
+  "direction": "higher",
+  "baseline_score": 8.0,
+  "trivial_baseline": 14.0,
+  "sota_reference": 16.0,
+  "mean_best": 12.0,
+  "std_best": 2.8284271247461903,
+  "best_of_seeds": 14.0,
+  "mean_gain": 4.0,
+  "mean_valid_rate": 0.4444444444444444,
+  "beats_trivial_rate": 0.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 14.0,
+      "net_gain": 6.0,
+      "beats_trivial": false,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 8.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Must return a list/tuple of ints",
+          "tokens": 2560
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 14.0,
+          "best_so_far": 14.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 874
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 14.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Duplicate pairwise sum 14 from (7, 7)",
+          "tokens": 1126
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 14.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1957
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 14.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Duplicate pairwise sum 2 from (1, 1)",
+          "tokens": 1576
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 13.0,
+          "best_so_far": 14.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1260
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 8.0,
+      "net_gain": 0.0,
+      "beats_trivial": false,
+      "valid_rate": 0.16666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 8.0,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 1334
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 8.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Duplicate pairwise sum 2 from (1, 1)",
+          "tokens": 594
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 5.0,
+          "best_so_far": 8.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 857
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 8.0,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 1127
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 8.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Duplicate pairwise sum 5 from (1, 4)",
+          "tokens": 1296
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 8.0,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "SyntaxError: name 'best_set' is used prior to nonlocal declaration",
+          "tokens": 2560
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 14.0,
+      "net_gain": 6.0,
+      "beats_trivial": false,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 14.0,
+          "best_so_far": 14.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1792
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 14.0,
+          "best_so_far": 14.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1907
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 14.0,
+          "improved": false,
+          "err_cat": "import_or_name",
+          "error": "NameError: name 'sums_set' is not defined",
+          "tokens": 1922
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 14.0,
+          "best_so_far": 14.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 935
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 14.0,
+          "best_so_far": 14.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1181
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 14.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Must return a list/tuple of ints",
+          "tokens": 2560
+        }
+      ]
+    }
+  ]
+}

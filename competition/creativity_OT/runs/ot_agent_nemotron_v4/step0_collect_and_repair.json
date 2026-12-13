@@ -1,0 +1,364 @@
+{
+  "start_model": "v1:nem-stage1-sft-merged",
+  "parts": [
+    {
+      "total_math": 24,
+      "valid_math": 5,
+      "validity_rate": 0.2083,
+      "improved_math": 3,
+      "active_groups": 1,
+      "rft_winners": 3,
+      "median_wall_s": 1.028,
+      "error_categories": {
+        "syntax_api_err": 10,
+        "constraint_fail": 3,
+        "runtime_err": 6
+      },
+      "wc_active": 6,
+      "ot_axis": {
+        "fitted": false,
+        "n_chunks": 43,
+        "error": "Need both positive and negative pivotal chunks to fit OT axis (got pos=0, neg=26)"
+      }
+    },
+    {
+      "total_math": 24,
+      "valid_math": 11,
+      "validity_rate": 0.4583,
+      "improved_math": 7,
+      "active_groups": 3,
+      "rft_winners": 8,
+      "median_wall_s": 2.4,
+      "error_categories": {
+        "constraint_fail": 4,
+        "runtime_err": 3,
+        "syntax_api_err": 3,
+        "timeout": 3
+      },
+      "wc_active": 6,
+      "ot_axis": {
+        "fitted": true,
+        "n_chunks": 33,
+        "w1_distance": 0.0678
+      }
+    },
+    {
+      "total_math": 24,
+      "valid_math": 8,
+      "validity_rate": 0.3333,
+      "improved_math": 7,
+      "active_groups": 2,
+      "rft_winners": 5,
+      "median_wall_s": 1.698,
+      "error_categories": {
+        "runtime_err": 3,
+        "timeout": 1,
+        "syntax_api_err": 10,
+        "constraint_fail": 2
+      },
+      "wc_active": 14,
+      "ot_axis": {
+        "fitted": true,
+        "n_chunks": 81,
+        "w1_distance": 0.0798
+      }
+    },
+    {
+      "total_math": 24,
+      "valid_math": 10,
+      "validity_rate": 0.4167,
+      "improved_math": 5,
+      "active_groups": 2,
+      "rft_winners": 6,
+      "median_wall_s": 1.68,
+      "error_categories": {
+        "timeout": 3,
+        "runtime_err": 5,
+        "syntax_api_err": 4,
+        "constraint_fail": 2
+      },
+      "wc_active": 10,
+      "ot_axis": {
+        "fitted": true,
+        "n_chunks": 34,
+        "w1_distance": 0.0947
+      }
+    },
+    {
+      "total_math": 24,
+      "valid_math": 6,
+      "validity_rate": 0.25,
+      "improved_math": 4,
+      "active_groups": 2,
+      "rft_winners": 5,
+      "median_wall_s": 2.32,
+      "error_categories": {
+        "constraint_fail": 2,
+        "syntax_api_err": 9,
+        "runtime_err": 6,
+        "timeout": 1
+      },
+      "wc_active": 9,
+      "ot_axis": {
+        "fitted": true,
+        "n_chunks": 47,
+        "w1_distance": 0.068
+      }
+    },
+    {
+      "total_math": 24,
+      "valid_math": 11,
+      "validity_rate": 0.4583,
+      "improved_math": 7,
+      "active_groups": 2,
+      "rft_winners": 6,
+      "median_wall_s": 11.104,
+      "error_categories": {
+        "runtime_err": 5,
+        "syntax_api_err": 3,
+        "constraint_fail": 3,
+        "timeout": 2
+      },
+      "wc_active": 13,
+      "ot_axis": {
+        "fitted": true,
+        "n_chunks": 115,
+        "w1_distance": 0.073
+      }
+    }
+  ],
+  "total_rft_winners": 33,
+  "total_active_grpo_groups": 12,
+  "math_diagnostics": [
+    {
+      "pid": "circle_packing_26",
+      "incumbent": 1.705,
+      "best": 1.705,
+      "n_valid": 0,
+      "n_improved": 0,
+      "n_repaired_win": 0,
+      "errors": [
+        "AttributeError: module 'math' has no attribute 'time'",
+        "AssertionError: Expected 26 circles, got NoneType",
+        "NameError: name 'Bounds' is not defined. Did you mean: 'bounds'?"
+      ]
+    },
+    {
+      "pid": "circle_packing_15",
+      "incumbent": 1.14,
+      "best": 1.14,
+      "n_valid": 0,
+      "n_improved": 0,
+      "n_repaired_win": 0,
+      "errors": [
+        "NameError: name 'overlap' is not defined",
+        "IndexError: list index out of range",
+        "SyntaxError: '[' was never closed"
+      ]
+    },
+    {
+      "pid": "autocorrelation_first",
+      "incumbent": 4.0,
+      "best": 1.9999999999999991,
+      "n_valid": 5,
+      "n_improved": 3,
+      "n_repaired_win": 2,
+      "errors": [
+        "no_python_block",
+        "AssertionError: Expected length 100, got NoneType",
+        "SyntaxError: unterminated string literal (detected at line 88)"
+      ]
+    },
+    {
+      "pid": "autocorrelation_second",
+      "incumbent": 0.6675,
+      "best": 0.8116539478567515,
+      "n_valid": 6,
+      "n_improved": 4,
+      "n_repaired_win": 0,
+      "errors": [
+        "AssertionError: Expected length 60, got NoneType",
+        "ValueError: The number of bounds is not compatible with the length of `x0`."
+      ]
+    },
+    {
+      "pid": "cross_overlap_50",
+      "incumbent": 0.64,
+      "best": 0.4207918993526705,
+      "n_valid": 3,
+      "n_improved": 2,
+      "n_repaired_win": 1,
+      "errors": [
+        "AssertionError: Expected length 50, got NoneType",
+        "IndentationError: expected an indented block after function definition on line 220",
+        "AssertionError: Expected length 50, got NoneType"
+      ]
+    },
+    {
+      "pid": "minmax_distance_16",
+      "incumbent": 50.0,
+      "best": 19.92447841207467,
+      "n_valid": 2,
+      "n_improved": 1,
+      "n_repaired_win": 1,
+      "errors": [
+        "SyntaxError: keyword argument repeated: atol",
+        "SyntaxError: keyword argument repeated: atol",
+        "UnboundLocalError: cannot access local variable 'np' where it is not associated with a value"
+      ]
+    },
+    {
+      "pid": "golomb_ruler_10",
+      "incumbent": 511.0,
+      "best": 429.0,
+      "n_valid": 1,
+      "n_improved": 1,
+      "n_repaired_win": 1,
+      "errors": [
+        "IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed",
+        "timeout_after_15.0s",
+        "IndexError: list index out of range"
+      ]
+    },
+    {
+      "pid": "no_3ap_100",
+      "incumbent": 7.0,
+      "best": 24.0,
+      "n_valid": 7,
+      "n_improved": 6,
+      "n_repaired_win": 0,
+      "errors": [
+        "AssertionError: 3-AP found: (1, 6, 11)"
+      ]
+    },
+    {
+      "pid": "thomson_sphere_16",
+      "incumbent": 103.00431277766448,
+      "best": 103.00431277766448,
+      "n_valid": 0,
+      "n_improved": 0,
+      "n_repaired_win": 0,
+      "errors": [
+        "AttributeError: module 'math' has no attribute 'time'",
+        "AttributeError: module 'math' has no attribute 'time'",
+        "AttributeError: module 'math' has no attribute 'perf_counter'"
+      ]
+    },
+    {
+      "pid": "max_min_dist_square_12",
+      "incumbent": 0.19999999999999996,
+      "best": 0.19999999999999996,
+      "n_valid": 3,
+      "n_improved": 0,
+      "n_repaired_win": 0,
+      "errors": [
+        "timeout_after_15.0s",
+        "timeout_after_15.0s",
+        "ValueError: `constraint` of an unknown type is passed."
+      ]
+    },
+    {
+      "pid": "max_cut_circulant_30",
+      "incumbent": 42.0,
+      "best": 90.0,
+      "n_valid": 4,
+      "n_improved": 3,
+      "n_repaired_win": 2,
+      "errors": [
+        "SyntaxError: unterminated string literal (detected at line 163)",
+        "TypeError: ufunc 'bitwise_xor' not supported for the input types, and the inputs could not be safely coerced to any supported types according to the casting rule ''safe''",
+        "numpy._core._exceptions._UFuncOutputCastingError: Cannot cast ufunc 'add' output from dtype('float64') to dtype('int64') with casting rule 'same_kind'"
+      ]
+    },
+    {
+      "pid": "low_discrepancy_24",
+      "incumbent": 0.10609308687033778,
+      "best": 0.01851333926310454,
+      "n_valid": 3,
+      "n_improved": 2,
+      "n_repaired_win": 1,
+      "errors": [
+        "SyntaxError: keyword argument repeated: atol",
+        "timeout_after_15.0s",
+        "AssertionError: Expected 24 points, got NoneType"
+      ]
+    },
+    {
+      "pid": "costas_array_14",
+      "incumbent": 78.0,
+      "best": 3.0,
+      "n_valid": 3,
+      "n_improved": 2,
+      "n_repaired_win": 0,
+      "errors": [
+        "AssertionError: Must be a permutation of 0..13",
+        "SyntaxError: invalid syntax",
+        "SyntaxError: invalid syntax"
+      ]
+    },
+    {
+      "pid": "schur_3color_45",
+      "incumbent": 56.0,
+      "best": 33.0,
+      "n_valid": 3,
+      "n_improved": 2,
+      "n_repaired_win": 2,
+      "errors": [
+        "SyntaxError: unmatched ']'",
+        "AssertionError: Expected length 45 coloring, got NoneType",
+        "TypeError: 'bool' object is not iterable"
+      ]
+    },
+    {
+      "pid": "grassmann_rp3_12",
+      "incumbent": 1.0,
+      "best": 1.0,
+      "n_valid": 0,
+      "n_improved": 0,
+      "n_repaired_win": 0,
+      "errors": [
+        "SyntaxError: invalid syntax",
+        "AttributeError: module 'math' has no attribute 'monotonic'",
+        "timeout_after_15.0s"
+      ]
+    },
+    {
+      "pid": "torus_maxmin_3d_16",
+      "incumbent": 0.369754986443726,
+      "best": 0.369754986443726,
+      "n_valid": 2,
+      "n_improved": 0,
+      "n_repaired_win": 0,
+      "errors": [
+        "RuntimeError: The map-like callable must be of the form f(func, iterable), returning a sequence of numbers the same length as 'iterable'",
+        "NameError: name 'waps' is not defined. Did you mean: 'wraps'?",
+        "AssertionError: Expected 16 3D points, got 32"
+      ]
+    },
+    {
+      "pid": "sign_spectral_12",
+      "incumbent": 12.000000000000004,
+      "best": 5.125878577866176,
+      "n_valid": 3,
+      "n_improved": 3,
+      "n_repaired_win": 1,
+      "errors": [
+        "IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed",
+        "IndexError: too many indices for array: array is 1-dimensional, but 2 were indexed",
+        "AssertionError: Invalid entry 0"
+      ]
+    },
+    {
+      "pid": "qap_nugent_20",
+      "incumbent": 8664.0,
+      "best": 7478.0,
+      "n_valid": 6,
+      "n_improved": 4,
+      "n_repaired_win": 1,
+      "errors": [
+        "SyntaxError: '[' was never closed",
+        "timeout_after_15.0s"
+      ]
+    }
+  ]
+}

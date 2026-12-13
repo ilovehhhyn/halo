@@ -1,0 +1,34 @@
+{
+ "task": "Set partitioning",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Set partitioning",
+  "split": "test",
+  "score": 0.0,
+  "instances": 30,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'",
+   "Timeout (10s)"
+  ],
+  "seconds": 37.3,
+  "step": 1
+ },
+ "best": {
+  "task": "Set partitioning",
+  "split": "test",
+  "score": 0.13562789667696004,
+  "instances": 30,
+  "instances_with_a_number": 6,
+  "instances_feasible": 6,
+  "errors": [
+   "Exception: Row 1 is covered 0 times; each row must be covered exactly once.",
+   "Timeout (10s)"
+  ],
+  "seconds": 30.1,
+  "step": 3
+ }
+}

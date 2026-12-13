@@ -1,0 +1,28 @@
+{
+ "task": "Common due date scheduling",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Common due date scheduling",
+  "split": "test",
+  "score": 0.9191978882012294,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 19.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Common due date scheduling",
+  "split": "test",
+  "score": 0.9647723007598143,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 19.1,
+  "step": 6
+ }
+}

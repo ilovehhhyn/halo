@@ -1,0 +1,39 @@
+{
+ "task": "Capacitated warehouse location",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Capacitated warehouse location",
+  "split": "test",
+  "score": 0.0753509937770955,
+  "instances": 37,
+  "instances_with_a_number": 3,
+  "instances_feasible": 3,
+  "errors": [
+   "Exception: Customer 0 has allocation 146.0 for warehouse 1, which is closed.",
+   "Exception: Customer 0 has allocation 146.0 for warehouse 8, which is closed.",
+   "Exception: Customer 1 has allocation 13.0 for warehouse 13, which is closed.",
+   "Exception: Customer 2 has allocation 30.0 for warehouse 30, which is closed.",
+   "Exception: Customer 2 has allocation 671.9999999999999 for warehouse 1, which is closed.",
+   "Exception: Customer 2 has allocation 68.0 for warehouse 97, which is closed.",
+   "Exception: Customer 3 has allocation 1337.0 for warehouse 4, which is closed.",
+   "Exception: Customer 3 has allocation 1337.0 for warehouse 6, which is closed."
+  ],
+  "seconds": 6.7,
+  "step": 1
+ },
+ "best": {
+  "task": "Capacitated warehouse location",
+  "split": "test",
+  "score": 0.6254511059219295,
+  "instances": 37,
+  "instances_with_a_number": 28,
+  "instances_feasible": 28,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 13.3,
+  "step": 5
+ }
+}

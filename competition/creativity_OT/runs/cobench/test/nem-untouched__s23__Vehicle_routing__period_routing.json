@@ -1,0 +1,32 @@
+{
+ "task": "Vehicle routing: period routing",
+ "arm": "nem-untouched",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Vehicle routing: period routing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 5,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Vehicle routing: period routing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 5,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: unsupported operand type(s) for -: 'list' and 'int'"
+  ],
+  "seconds": 0.3,
+  "step": 6
+ }
+}

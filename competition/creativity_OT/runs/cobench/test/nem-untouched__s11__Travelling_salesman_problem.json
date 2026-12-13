@@ -1,0 +1,32 @@
+{
+ "task": "Travelling salesman problem",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Travelling salesman problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected an indented block after 'if' statement on line 247 (<string>, line 323)"
+  ],
+  "seconds": 3.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Travelling salesman problem",
+  "split": "test",
+  "score": 0.6106671124309445,
+  "instances": 48,
+  "instances_with_a_number": 32,
+  "instances_feasible": 32,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 23.0,
+  "step": 2
+ }
+}

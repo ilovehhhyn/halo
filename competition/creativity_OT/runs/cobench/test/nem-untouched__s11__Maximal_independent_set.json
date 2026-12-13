@@ -1,0 +1,37 @@
+{
+ "task": "Maximal independent set",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Maximal independent set",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Not an independent set: edge exists between 119 and 18",
+   "Exception: Not an independent set: edge exists between 121 and 195",
+   "Exception: Not an independent set: edge exists between 127 and 597",
+   "Exception: Not an independent set: edge exists between 130 and 143",
+   "Exception: Not an independent set: edge exists between 132 and 359",
+   "Exception: Not an independent set: edge exists between 155 and 537",
+   "Exception: Not an independent set: edge exists between 166 and 355",
+   "Exception: Not an independent set: edge exists between 174 and 393"
+  ],
+  "seconds": 517.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Maximal independent set",
+  "split": "test",
+  "score": 0.8663175053455044,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 517.2,
+  "step": 6
+ }
+}

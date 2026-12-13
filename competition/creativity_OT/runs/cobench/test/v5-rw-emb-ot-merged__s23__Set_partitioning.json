@@ -1,0 +1,33 @@
+{
+ "task": "Set partitioning",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Set partitioning",
+  "split": "test",
+  "score": 0.0,
+  "instances": 30,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: cannot access local variable 'selected_cost' where it is not associated with a value",
+   "Timeout (10s)"
+  ],
+  "seconds": 53.9,
+  "step": 1
+ },
+ "best": {
+  "task": "Set partitioning",
+  "split": "test",
+  "score": 0.0,
+  "instances": 30,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: '(' was never closed (<string>, line 427)"
+  ],
+  "seconds": 41.2,
+  "step": 6
+ }
+}

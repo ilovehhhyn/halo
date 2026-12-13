@@ -1,0 +1,32 @@
+{
+ "task": "Unconstrained guillotine cutting",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Unconstrained guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 13,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected an indented block after 'for' statement on line 290 (<string>, line 321)"
+  ],
+  "seconds": 0.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Unconstrained guillotine cutting",
+  "split": "test",
+  "score": 0.4027741840149667,
+  "instances": 13,
+  "instances_with_a_number": 7,
+  "instances_feasible": 7,
+  "errors": [
+   "Exception: Overlapping detected between placements."
+  ],
+  "seconds": 0.1,
+  "step": 6
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "Packing unequal rectangles and squares area",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal rectangles and squares area",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: invalid syntax (<string>, line 313)"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal rectangles and squares area",
+  "split": "test",
+  "score": 0.08275765458618962,
+  "instances": 9,
+  "instances_with_a_number": 3,
+  "instances_feasible": 3,
+  "errors": [
+   "Exception: 'CpModel' object has no attribute 'NewContinuousVariable'"
+  ],
+  "seconds": 0.5,
+  "step": 5
+ }
+}

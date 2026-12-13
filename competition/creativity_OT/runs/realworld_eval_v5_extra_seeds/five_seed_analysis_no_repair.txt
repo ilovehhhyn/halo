@@ -1,0 +1,19 @@
+Scores WITHOUT self-repair
+task                          nem-untouched   v5-rw-no-ot-merged   v5-rw-emb-ot-merge   v5-rw-grad-ot-merg   (mean best over 5 seeds; beats reference k/5)
+eval_llm_sql_reorder         0.2172 (1/5)       0.2829 (1/5)       0.2958 (1/5)       0.4503 (3/5)
+eval_sr_transform           -0.5350 (0/5)      -0.5207 (1/5)      -1.2577 (0/5)      -0.0749 (0/5)
+sci_pde_burgers              2.7206 (0/5)       2.7389 (0/5)       3.0879 (1/5)       3.3086 (1/5)
+sys_cache_eviction           0.6726 (4/5)       0.6339 (4/5)       0.6807 (5/5)       0.7252 (4/5)
+sys_cloudcast                6.2185 (0/5)       6.2710 (0/5)       6.2710 (0/5)       6.2710 (0/5)
+sys_moe_eplb                 0.6963 (0/5)       0.6935 (0/5)       0.6928 (0/5)       0.6988 (0/5)
+v5-rw-no-ot-merged vs nem-untouched, all 6 tasks: tasks W-L 3-3 (p=1.00); task-seed pairs W-L 10-9 (p=1.000); runs beating the reference 6/30 vs 5/30
+v5-rw-no-ot-merged vs nem-untouched, 2 held-out tasks: tasks W-L 2-0 (p=0.50); task-seed pairs W-L 6-4 (p=0.754); runs beating the reference 2/10 vs 1/10
+v5-rw-emb-ot-merged vs nem-untouched, all 6 tasks: tasks W-L 3-3 (p=1.00); task-seed pairs W-L 10-11 (p=1.000); runs beating the reference 7/30 vs 5/30
+v5-rw-emb-ot-merged vs nem-untouched, 2 held-out tasks: tasks W-L 1-1 (p=1.00); task-seed pairs W-L 3-7 (p=0.344); runs beating the reference 1/10 vs 1/10
+v5-rw-grad-ot-merged vs nem-untouched, all 6 tasks: tasks W-L 5-1 (p=0.22); task-seed pairs W-L 14-6 (p=0.115); runs beating the reference 8/30 vs 5/30
+v5-rw-grad-ot-merged vs nem-untouched, 2 held-out tasks: tasks W-L 2-0 (p=0.50); task-seed pairs W-L 8-2 (p=0.109); runs beating the reference 3/10 vs 1/10
+
+v5-rw-emb-ot-merged vs v5-rw-no-ot-merged, all 6 tasks: tasks W-L 3-2 (p=1.00); task-seed pairs W-L 10-8 (p=0.815); runs beating the reference 7/30 vs 6/30
+v5-rw-emb-ot-merged vs v5-rw-no-ot-merged, 2 held-out tasks: tasks W-L 1-1 (p=1.00); task-seed pairs W-L 3-7 (p=0.344); runs beating the reference 1/10 vs 2/10
+v5-rw-grad-ot-merged vs v5-rw-no-ot-merged, all 6 tasks: tasks W-L 5-0 (p=0.06); task-seed pairs W-L 13-7 (p=0.263); runs beating the reference 8/30 vs 6/30
+v5-rw-grad-ot-merged vs v5-rw-no-ot-merged, 2 held-out tasks: tasks W-L 2-0 (p=0.50); task-seed pairs W-L 6-4 (p=0.754); runs beating the reference 3/10 vs 2/10

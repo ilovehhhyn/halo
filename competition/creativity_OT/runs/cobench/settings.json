@@ -1,0 +1,10 @@
+{
+ "refinement_steps": 6,
+ "dev_instances": 16,
+ "max_new_tokens": 4096,
+ "greedy_seed": 11,
+ "temperature": 0.75,
+ "top_p": 0.95,
+ "scorer_workers": 8,
+ "scorer_memory_limit_gib": 24
+}

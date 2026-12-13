@@ -1,0 +1,12 @@
+{
+ "task": "ode_nbodyproblem",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "step": 1,
+ "speedup": null,
+ "baseline_time_ms": null,
+ "optimized_time_ms": null,
+ "error": "Speedup N/A due to invalid results: 66/100 valid (66.0%)",
+ "split": "test",
+ "seconds": 535.2
+}

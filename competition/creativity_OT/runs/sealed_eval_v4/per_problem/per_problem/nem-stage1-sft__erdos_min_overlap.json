@@ -1,0 +1,223 @@
+{
+  "suite": "legacy_sealed",
+  "domain": "combinatorics",
+  "direction": "lower",
+  "baseline_score": 0.6,
+  "trivial_baseline": 0.5,
+  "sota_reference": 0.3809,
+  "mean_best": 0.4839126456323906,
+  "std_best": 0.016777281838115395,
+  "best_of_seeds": 0.46076554000000003,
+  "mean_gain": 0.11608735436760932,
+  "mean_valid_rate": 0.611111111111111,
+  "beats_trivial_rate": 0.6666666666666666,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 0.46076554000000003,
+      "net_gain": 0.13923445999999995,
+      "beats_trivial": true,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.6,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Values must be in [0, 1]",
+          "tokens": 837
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.6,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected length 100, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.46076554000000003,
+          "best_so_far": 0.46076554000000003,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 730
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.54,
+          "best_so_far": 0.46076554000000003,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 379
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 1.0,
+          "best_so_far": 0.46076554000000003,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 2505
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.46076554000000003,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Mean must be 0.5 (within 1e-3), got 0.060000",
+          "tokens": 958
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 0.4909723968971719,
+      "net_gain": 0.10902760310282805,
+      "beats_trivial": true,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.6632653061224489,
+          "best_so_far": 0.6,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 646
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.6,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "AssertionError: Mean constraint violated",
+          "tokens": 628
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.4909723968971719,
+          "best_so_far": 0.4909723968971719,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 391
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.4909723968971719,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Values must be in [0, 1]",
+          "tokens": 632
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.609814852449734,
+          "best_so_far": 0.4909723968971719,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 659
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.9929875926114291,
+          "best_so_far": 0.4909723968971719,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 837
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 0.5,
+      "net_gain": 0.09999999999999998,
+      "beats_trivial": false,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.5,
+          "best_so_far": 0.5,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 616
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.5,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "SyntaxError: invalid syntax",
+          "tokens": 2560
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.98,
+          "best_so_far": 0.5,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 671
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.52,
+          "best_so_far": 0.5,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 673
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.5,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 1035
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.68,
+          "best_so_far": 0.5,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 818
+        }
+      ]
+    }
+  ]
+}

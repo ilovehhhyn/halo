@@ -1,0 +1,30 @@
+{
+ "task": "Maximal independent set",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Maximal independent set",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: module 'networkx.algorithms.approximation' has no attribute 'maximal_independent_set'"
+  ],
+  "seconds": 649.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Maximal independent set",
+  "split": "test",
+  "score": 0.7290177415376595,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 578.0,
+  "step": 4
+ }
+}

@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "signal_processing_statistical_physics",
+  "direction": "higher",
+  "baseline_score": 0.06377551020408163,
+  "trivial_baseline": 2.5,
+  "sota_reference": 8.68,
+  "mean_best": 4.477339181286549,
+  "std_best": 0.5168909219199909,
+  "best_of_seeds": 5.208333333333333,
+  "mean_gain": 4.413563671082468,
+  "mean_valid_rate": 0.7777777777777778,
+  "beats_trivial_rate": 1.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 4.1118421052631575,
+      "net_gain": 4.048066595059076,
+      "beats_trivial": true,
+      "valid_rate": 0.8333333333333334,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.06377551020408163,
+          "best_so_far": 0.06377551020408163,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 903
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.2851277372262774,
+          "best_so_far": 0.2851277372262774,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 601
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 3.90625,
+          "best_so_far": 3.90625,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1644
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 3.90625,
+          "best_so_far": 3.90625,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 2203
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.90625,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 2003
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 4.1118421052631575,
+          "best_so_far": 4.1118421052631575,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1150
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 5.208333333333333,
+      "net_gain": 5.144557823129252,
+      "beats_trivial": true,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 3.7202380952380953,
+          "best_so_far": 3.7202380952380953,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 939
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.7202380952380953,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 1761
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 3.5511363636363638,
+          "best_so_far": 3.7202380952380953,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1259
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.7202380952380953,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "IndexError: list index out of range",
+          "tokens": 1030
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 5.208333333333333,
+          "best_so_far": 5.208333333333333,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1263
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 5.208333333333333,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: Calling np.sum(generator) is deprecated. Use np.sum(np.fromiter(generator)) or the python sum builtin instead.",
+          "tokens": 1445
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 4.1118421052631575,
+      "net_gain": 4.048066595059076,
+      "beats_trivial": true,
+      "valid_rate": 1.0,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.78125,
+          "best_so_far": 0.78125,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 790
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 4.1118421052631575,
+          "best_so_far": 4.1118421052631575,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 994
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 1.6622340425531914,
+          "best_so_far": 4.1118421052631575,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1217
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.10557432432432433,
+          "best_so_far": 4.1118421052631575,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1579
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 1.5024038461538463,
+          "best_so_far": 4.1118421052631575,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1507
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 1.2807377049180328,
+          "best_so_far": 4.1118421052631575,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1074
+        }
+      ]
+    }
+  ]
+}

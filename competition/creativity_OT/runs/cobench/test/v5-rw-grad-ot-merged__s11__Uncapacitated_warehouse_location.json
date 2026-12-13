@@ -1,0 +1,32 @@
+{
+ "task": "Uncapacitated warehouse location",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Uncapacitated warehouse location",
+  "split": "test",
+  "score": 0.0,
+  "instances": 8,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 11.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Uncapacitated warehouse location",
+  "split": "test",
+  "score": 0.7380957929087609,
+  "instances": 8,
+  "instances_with_a_number": 6,
+  "instances_feasible": 6,
+  "errors": [
+   "Exception: Customer 0 assignment violation: total assigned value 100 does not equal 1."
+  ],
+  "seconds": 1.5,
+  "step": 3
+ }
+}

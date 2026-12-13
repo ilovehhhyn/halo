@@ -1,0 +1,34 @@
+{
+ "task": "Uncapacitated warehouse location",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Uncapacitated warehouse location",
+  "split": "test",
+  "score": 0.0,
+  "instances": 8,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Uncapacitated warehouse location",
+  "split": "test",
+  "score": 0.25,
+  "instances": 8,
+  "instances_with_a_number": 2,
+  "instances_feasible": 2,
+  "errors": [
+   "Exception: ",
+   "Exception: cannot fit 'int' into an index-sized integer",
+   "Timeout (10s)"
+  ],
+  "seconds": 11.2,
+  "step": 4
+ }
+}

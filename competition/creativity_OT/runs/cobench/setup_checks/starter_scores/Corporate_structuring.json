@@ -1,0 +1,1 @@
+{"task": "Corporate structuring", "split": "dev", "score": 0.08393862369642166, "feedback": "tax1.txt -> Scores: ['0.374']\ntax3.txt -> Scores: ['0.025']\ntax5.txt -> Scores: ['0.007']\ntax7.txt -> Scores: ['0.006']\ntax9.txt -> Scores: ['0.006']\nAvg Score 0.08393862369642166", "instances": 5, "instances_with_a_number": 5, "instances_feasible": 5, "errors": [], "seconds": 0.0}

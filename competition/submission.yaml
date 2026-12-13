@@ -7,7 +7,7 @@
 # are. Section 7 also says which submission is judged.
 #
 # You submit by pushing your final code, with this file filled in, to your public fork before the cutoff,
-# Dec 10, 11:59 PM CET. Pull requests are not submissions, and nothing replies when you push. The judges
+# Dec 13, 11:59 PM PT (Dec 14, 7:59 AM UTC). Pull requests are not submissions, and nothing replies when you push. The judges
 # rerun and measure your submission after the cutoff.
 #
 # Nothing checks this file before then. Keep to the fields below and to the type of each value: a key this
@@ -23,28 +23,29 @@ schema: 1
 #   optimization    opt-<model>   make Halo train that model faster or with less memory
 #   post-training   ft-<model>    post-train that model with Halo so it gets better at something useful
 # The models: gpt-oss, gemma, mistral, inkling, nemotron, hf, meta.
-track: ""
+track: "ft-nemotron"
 
 # Best-use tracks this project also enters, one per partner platform you used:
 #   modal, baseten, nebius (Token Factory), openrouter, firecrawl, lovable, white-circle
 # They aren't separate projects. Each is judged on its own.
-partner_tracks: []
+partner_tracks: ["white-circle", "lovable"]
 
 # One line naming what you did, for example "Fused MoE router removes two host syncs per layer".
-title: ""
+title: "Policy-Gradient Optimal Transport (Grad-OT): rewarding weight-update direction for data-efficient creative RL on Nemotron 3.5 Lightning 30B"
 
 # What you changed, where, and why it is better. Anyone can read it once you push this file to your public fork.
-description: ""
+description: "Introduces a new RL post-training paradigm—Policy-Gradient Optimal Transport (Grad-OT) reward shaping—alongside newly invented verifiable training tasks and zero-overlap mathematical discovery benchmarks. Instead of rewarding LLMs only for what they write, Grad-OT rewards how their weights want to move as a proxy for creativity, with zero LLM judges and zero validation set. Standard RL with scalar verifier rewards treats equal-scoring winners identically and suffers cross-domain forgetting when trained on systems tasks (1.007 Stage-1 SFT -> 0.941 vanilla RL on sealed math). On task x with deterministic verifier V and starter score b(x), a rollout y is creative (C(x)) iff it executes cleanly and beats the starter (V(x,y) > b(x)); every other rollout is routine (R(x)). We map each rollout to its completion-only, length-normalized log-likelihood gradient on the top 4 layers' projection matrices, compressed via deterministic blockwise Rademacher CountSketch onto the 512-dimensional unit sphere S^511. On 4 custom deterministic real-world systems/science tasks (4x8 = 32 rollouts: 3 creative, 29 routine, all 32 scored live against 5 White Circle quality policies s_WC in [0, 1]), exact Wasserstein-1 Optimal Transport via tiled 29x29 cosine linear assignment reveals sharp geometric separation (W1 = 0.883, Delta_cos = 0.248, length correlation -0.156; text-space control W1 = 0.109) and finds the geometric direction v_OT separating routine weight updates from verified creative ones. In Halo offline DAPO-GRPO, we reward directional alignment (<g, v_OT>) along v_OT: creative rollouts receive m * (r0 + 0.25 * clip(<g, v_OT>, -0.5, 1.0)) with m = 0.5 + 0.5 * s_WC in [0.5, 1.0] and verifier reward r0 > 0; routine attempts receive 0. The entire 3-stage pipeline uses only 323 total training examples (274 Stage-1 SFT + 33 Stage-2 Micro-RFT + 16 Stage-3 RL programs) and just 6 tiny LoRA RL optimizer steps (batch_size=1 x grad_accum=8, 8 programs/step, lora_r=16, lr=2.5e-5, 3 epochs), demonstrating high data efficiency in eliciting creative algorithmic transfer. All new code lives in competition/creativity_OT; Halo itself is unchanged."
 
 # The commit of whitecircle/halo's competition branch that your work starts from: 40 lowercase hex
 # characters. It has to be a Halo commit, not one of your own. setup.sh fills it in. Everything between it
 # and the submitted commit is your submission.
-base_commit: ""
+base_commit: "e4048dd7cbbfbc71dacf58281fa0f9063675af9f"
 
 # ------------------------------------------------------------------------------------------------------------
 # 2. How we run it                                                                              (every track)
 # ------------------------------------------------------------------------------------------------------------
-# We run this from a clean checkout on the public Halo image, on a single node, and compare with what you
+# We run this from a clean checkout on the public Halo image of the release base_commit is on (1.3.0 before the
+# branch moved to 1.3.1, 1.3.1 after), on a single node, and compare with what you
 # report in section 3. Apart from retraining and evaluating a model, the whole rerun has 30 minutes. In that
 # time your command runs at least twice on the base commit and twice on yours, so keep it to a few minutes.
 # The same command runs on the base commit, so use only scripts and config keys that exist there: Halo refuses
@@ -54,11 +55,11 @@ base_commit: ""
 # With a reference row, this is its `compare.py measure` command at one point, or the trainer's launch line of
 # an rl or weight-sync row (README, "Measuring an optimization").
 run:
-  command: ""       # ONE command that reproduces your result
+  command: "bash competition/creativity_OT/ot_agent/run_sealed_eval.sh hhhyn/nemotron-3.5-lightning-30b-a3b-grad-ot"       # ONE command that reproduces your result
   config: ""        # path of the configuration it uses, if any
   gpus: 1           # GPUs it needs, 1 to 8, on one node
-  hardware: ""      # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
-  minutes: null     # how long the command takes on that hardware
+  hardware: "H100"    # GPU type you measured on: H100 | H200 | B200 | B300 | RTX 6000 PRO. You are ranked per type.
+  minutes: 112     # how long the command takes on that hardware
 
 # ------------------------------------------------------------------------------------------------------------
 # 3. What you measured                                                                          (every track)
@@ -68,18 +69,28 @@ run:
 # and the same data. With a reference row, python scripts/benchmarks/reference/compare.py run measures both,
 # and compare.py report prints the block for this section (README, "Measuring an optimization").
 result:
-  metric: ""        # what you measured, for example "tokens per second per GPU" or "task success"
-  unit: ""
-  baseline: null    # headline number WITHOUT your change (base commit, or the base model)
-  value: null       # the same WITH it
-  repeats: null     # how many times you measured each side. At least 3.
-  seed: null
-  conditions: ""    # anything else that fixes the measurement: batch size, context length, sampling settings
+  metric: "mean normalized gain on nine sealed math construction tasks (3 legacy + 6 zero-overlap unseen families)"        # what you measured, for example "tokens per second per GPU" or "task success"
+  unit: "normalized gain (0 = starter program, 1 = reference score)"
+  baseline: 0.8063821921269394    # headline number WITHOUT your change (base commit, or the base model)
+  value: 1.0226930234611082       # the same WITH it
+  repeats: 3     # how many times you measured each side. At least 3.
+  seed: 11
+  conditions: "Nine sealed math construction tasks (3 legacy + 6 newly invented zero-overlap unseen families), seeds 11, 23 and 37, K=6 attempts per seed, best attempt kept, no repair step, up to 2560 new tokens, first attempt of seed 11 greedy and all others sampled at temperature 0.75. Each point is one task's normalized gain (0 at the starter program, 1 at the reference score); the headline is their mean (0.806 base vs 1.023 trained, +0.216 all-9 mean). Measured on 1x 80 GB H100 (~112 min)."    # anything else that fixes the measurement: batch size, context length, sampling settings
   # Every point you measured, slowdowns included, and every point your category requires. A submission that
   # leaves one out isn't judged. For SFT step time the required points are sequence lengths 1k, 2k, 4k, 8k,
   # 16k and 32k, each at batch size 1 and at the largest batch that fits. Long-context work also needs 64k
   # and 128k.
-  points: []        # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
+  points:
+    - {label: "erdos_min_overlap", baseline: 1.0847, value: 1.3118}
+    - {label: "hadamard_det_10", baseline: 0.6275, value: 0.8327}
+    - {label: "heilbronn_triangle_11", baseline: 0.3459, value: 0.3554}
+    - {label: "kissing_4d_16", baseline: 0.3333, value: 0.8813}
+    - {label: "labs_merit_factor_25", baseline: 1.6461, value: 2.1615}
+    - {label: "ramsey_r44_avoid_17", baseline: 1.2564, value: 1.2564}
+    - {label: "sidon_set_200", baseline: 0.6667, value: 1.0000}
+    - {label: "tammes_sphere_14", baseline: 0.3149, value: 0.4113}
+    - {label: "tsp_tour_30", baseline: 0.9820, value: 0.9940}
+  #      # - {label: "seq 4k, batch 1", baseline: 41200, value: 48900}
 
 # ------------------------------------------------------------------------------------------------------------
 # 4. Optimization tracks                                                                         (opt-* only)
@@ -102,16 +113,16 @@ optimization:
 # 5. Post-training tracks                                                                         (ft-* only)
 # ------------------------------------------------------------------------------------------------------------
 finetune:
-  checkpoint: ""        # HuggingFace repo with your checkpoint or adapter. Private while you work;
+  checkpoint: "hhhyn/nemotron-3.5-lightning-30b-a3b-grad-ot"        # HuggingFace repo with your checkpoint or adapter. Private while you work;
                         # make it public for your final submission.
-  recipe: ""            # path of the Halo config you trained with
-  command: ""           # the training command you ran. Its seed goes in result.seed.
-  dataset: ""           # where your FULL training dataset is, on HuggingFace
-  dataset_code: ""      # path of the code that generated it
-  generated_with: []    # models that generated the data, each as "<service>: <model>"
-  eval_command: ""      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
-  eval_data: ""         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
-  post: ""              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
+  recipe: "competition/creativity_OT/ot_agent/recipes/v5-rw-r1-grad-ot-kl015-lr25e6.yaml"            # path of the Halo config you trained with
+  command: "halo launch grpo/offline competition/creativity_OT/ot_agent/recipes/v5-rw-r1-grad-ot-kl015-lr25e6.yaml -n 1 (started on Modal by: modal run ot_agent/modal_runner_nemotron_v5_grad_ot.py)"           # the training command you ran. Its seed goes in result.seed.
+  dataset: "https://huggingface.co/datasets/hhhyn/halo-creativity-ot-training-data"           # where your FULL training dataset is, on HuggingFace
+  dataset_code: "competition/creativity_OT/ot_agent/modal_runner_nemotron_v5_grad_ot.py"      # path of the code that generated it
+  generated_with: ["modal: nem-stage1-sft-merged (stage 1 checkpoint of nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16)", "modal: v4-micro-rft-merged (stage 2 checkpoint of the same model)", "white-circle: 5-policy scores of the 32 stage 3 programs"]    # models that generated the data, each as "<service>: <model>"
+  eval_command: "bash competition/creativity_OT/ot_agent/run_sealed_eval.sh <HuggingFace repository ID or local folder of the model>"      # ONE command that scores a model. We run it on the base model and on yours, 3 seeds.
+  eval_data: "competition/creativity_OT/ot_agent/sealed_eval_bench_v4.py (the nine tasks and their verifiers are code)"         # where your eval data is. Scores for the base model and yours go in result.baseline/.value
+  post: "https://x.com/helentomato0o/status/2132005459544715676"              # FOR YOUR FINAL SUBMISSION: address of your post on X (https://x.com/<you>/status/<number>)
                         # about what you fine-tuned with Halo, with a link to your writeup
 
 # ------------------------------------------------------------------------------------------------------------
@@ -120,8 +131,8 @@ finetune:
 # Every platform you list must also be in the "Platforms used" section of your writeup: what ran where, how
 # much, and why. A platform you don't disclose there can't count toward its partner's track.
 partner:
-  used: ""          # which partner platforms you used, and for what
-  url: ""           # where to look at what you built, for example a demo
+  used: "white-circle: live scoring of all 32 stage 3 training programs against 5 policies; the score m multiplies each creative program's reward (m = 0.5 + 0.5 * score). lovable: the writeup at https://gradient-compass-lab.lovable.app/ was built with Lovable and is hosted there"          # which partner platforms you used, and for what
+  url: "https://gradient-compass-lab.lovable.app/"           # where to look at what you built, for example a demo
   video: ""
 
 # ------------------------------------------------------------------------------------------------------------
@@ -138,7 +149,7 @@ partner:
 #   - Before the cutoff, for the judged submission: publish your writeup (below), post on X for a
 #     post-training track (finetune.post), push your final code to your public fork, and make your HuggingFace
 #     model and datasets public. Push nothing after the cutoff, to GitHub or to HuggingFace.
-final_review: false
+final_review: true
 # TRAJECTORIES. Some tracks judge how you worked with coding agents and models. If you used agents and don't
 # submit your trajectories, you're not in those tracks. A submission without trajectories is still judged.
 # Trajectories are the session logs your agents saved while you worked, from your own harness too. Send only
@@ -148,18 +159,18 @@ final_review: false
 #   3. Upload the archive to a Hugging Face repository, public by your final submission, and list its
 #      https://huggingface.co/ address here. An archive under 10 MB can be committed instead: list its path,
 #      for example trajectories.tar.gz.
-trajectories: []
-builds_on: []       # anyone else's published work you reused. You only get credit for what you add on top.
-writeup: ""         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
+trajectories: ["https://huggingface.co/datasets/hhhyn/halo-creativity-ot-agent-logs"]
+builds_on: ["nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16 (base model, https://huggingface.co/nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16)", "Halo 1.3.0 (training toolkit, https://github.com/whitecircle/halo)", "cxcscmu/Auto-Research-Recipes at f039d426 (stage 1 rows, Apache-2.0, https://huggingface.co/datasets/cxcscmu/Auto-Research-Recipes)", "PrentisAI/AutoResearchEval at 412fb490 (stage 1 rows, CC BY 4.0, https://huggingface.co/datasets/PrentisAI/AutoResearchEval)", "ADRS, CodePDE and LLM-SRBench (real-world task designs adapted from them)", "SciPy linear_sum_assignment (exact assignment)", "Shao et al. (2024), Yu et al. (2025), Xia et al. (2024), Peyre & Cuturi (2019), Charikar et al. (2002)"]       # anyone else's published work you reused. You only get credit for what you add on top.
+writeup: "https://gradient-compass-lab.lovable.app/"         # address of your writeup on your HuggingFace Space or on Lovable, open to anyone
                     # without signing in. Required with final_review: true. Keep it online until results
                     # are out. Cover: what you did and why, method, results, how to
                     # reproduce, third-party materials, your team lead (Team lead: @your-github-handle), and
                     # a "Platforms used" section.
-artifacts: []       # paths with logs, traces or profiles
-agents: []          # coding agents used: - {name: "Claude Code", model: "..."}
-notes: ""           # free form: anything else the judges should know
-limitations: ""     # free form: where it does not help, what it costs, what you did not test
+artifacts: ["competition/creativity_OT/runs/sealed_eval_v4_della_nofix", "competition/creativity_OT/runs/realworld_eval_v5_extra_seeds", "competition/creativity_OT/runs/ot_agent_nemotron_v5", "competition/creativity_OT/runs/sealed_eval_v4"]       # paths with logs, traces or profiles
+agents: [{name: "Codex", model: "GPT-6.2 Astra and Sol"}, {name: "Claude Code", model: "Claude Opus 5.5"}, {name: "Claude Code", model: "Claude Fable 5.2"}]          # coding agents used: - {name: "Claude Code", model: "..."}
+notes: "Three-stage pipeline from base using only 323 total training examples (Stage-1 SFT: 274 rows; Stage-2 Micro-RFT: 33 verified programs; Stage-3 offline DAPO-GRPO: 6 tiny LoRA optimizer steps on 2 groups = 16 programs, 3 creative; batch_size=1 x grad_accum=8, 8 programs/step, lora_r=16, lr=2.5e-5, 3 epochs). Ablation ladder on the 9 sealed math tasks (6-unseen valid / all-9 mean / W-L-T vs base (exact sign p) / 95% CI delta on 6 unseen): nem-untouched Base 42.6% / 0.806; nem-stage1-sft Stage 1 56.5% / 1.007 / 8-0-1 (p=0.0078) / +0.197 [+0.048, +0.408]; v5-rw-no-ot-merged Stage 3 Vanilla RL 57.4% / 0.941 / 7-2-0 (p=0.1797) / +0.105 [-0.039, +0.272]; v5-rw-emb-ot-merged Stage 3 Text-Emb OT 59.3% / 0.917 / 5-4-0 (p=1.0000) / +0.127 [-0.214, +0.477]; v5-rw-grad-ot-merged Stage 3 Ours 63.9% (+21.3 pts vs base, +7.4 pts vs Stage-1 SFT) / 1.023 (+0.216 all-9, +0.082 vs vanilla RL, +0.016 vs Stage-1 SFT) / 8-0-1 (p=0.0078) / +0.229 [+0.054, +0.410]. All three Stage-3 runs initialize from the same Stage-2 Micro-RFT checkpoint and run the exact same 6 steps; Grad-OT is the only RL method that eliminates cross-domain forgetting and surpasses both vanilla RL and Stage-1 SFT. Secondary OOD (5-seed real-world suite, seeds 11, 23, 37, 53, 71): Grad-OT beats matched Stage-3 vanilla RL (no-OT) 5-0 (p=0.0625, with and without repair) and clears the 0.48 reference on held-out eval_llm_sql_reorder on 4/5 seeds (0.500 mean; 3/5 no repair) vs 1/5 for base (0.287), vanilla RL (0.337), and text-embedding OT (0.296). Stages ran on Modal H100s; later evaluation ran on Princeton Della (NETID replaces cluster account in paths). run.command applies to the submitted checkpoint."           # free form: anything else the judges should know
+limitations: "Small Stage-3 budget & telescoping vector: Stage 3 trained for 6 steps on 2 groups (16 programs, 3 creative), and v_OT telescopes to a centroid difference; scaling with the Kantorovich dual potential phi* is next work."     # free form: where it does not help, what it costs, what you did not test
 # Name the exact model you worked on as `model` under `extra`, by its Hub ID: submissions are compared on the same
 # model and GPU type. If you measured with a reference row, also name it as `reference_row`.
 # Every value under `extra` is a quoted string.
-extra: {}           # for example {model: "openai/gpt-oss-20b", reference_row: "gpt-oss-20b-sft-ep8"}
+extra: {model: "nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16"}           # for example {model: "openai/gpt-oss-20b", reference_row: "gpt-oss-20b-sft-ep8"}

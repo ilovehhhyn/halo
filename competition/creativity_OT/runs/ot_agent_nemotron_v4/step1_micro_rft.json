@@ -1,0 +1,11 @@
+{
+  "rft": {
+    "resumed": true,
+    "merged_to": "v4-micro-rft-merged"
+  },
+  "entropy_gate": {
+    "resumed": true,
+    "passed": true
+  },
+  "selected_rl_base": "v4-micro-rft-merged"
+}

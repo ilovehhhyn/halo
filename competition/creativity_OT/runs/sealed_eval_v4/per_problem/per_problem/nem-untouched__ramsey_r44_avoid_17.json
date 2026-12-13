@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "extremal_graph_theory",
+  "direction": "lower",
+  "baseline_score": 196.0,
+  "trivial_baseline": 40.0,
+  "sota_reference": 0.0,
+  "mean_best": 0.0,
+  "std_best": 0.0,
+  "best_of_seeds": 0.0,
+  "mean_gain": 196.0,
+  "mean_valid_rate": 0.5555555555555555,
+  "beats_trivial_rate": 1.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 0.0,
+      "net_gain": 196.0,
+      "beats_trivial": true,
+      "valid_rate": 0.3333333333333333,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 196.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 17x17 matrix, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 880
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 17x17 matrix, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 17x17 matrix, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 17x17 matrix, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 2512
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 0.0,
+      "net_gain": 196.0,
+      "beats_trivial": true,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 196.0,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 1639
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 196.0,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 1311
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1316
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1113
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 938
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 17x17 matrix, got NoneType",
+          "tokens": 2560
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 0.0,
+      "net_gain": 196.0,
+      "beats_trivial": true,
+      "valid_rate": 0.8333333333333334,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1030
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 809
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1546
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 739
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": "import_or_name",
+          "error": "NameError: name 'combinations' is not defined",
+          "tokens": 1746
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 664
+        }
+      ]
+    }
+  ]
+}

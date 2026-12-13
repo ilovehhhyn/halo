@@ -1,0 +1,33 @@
+{
+ "task": "Crew scheduling",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Crew scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected an indented block after 'else' statement on line 388 (<string>, line 398)"
+  ],
+  "seconds": 0.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Crew scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: cannot access local variable 'best_cost' where it is not associated with a value",
+   "Exception: name 'sorted_c' is not defined"
+  ],
+  "seconds": 0.5,
+  "step": 6
+ }
+}

@@ -1,0 +1,30 @@
+{
+ "task": "Corporate structuring",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Corporate structuring",
+  "split": "test",
+  "score": 0.0,
+  "instances": 5,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected an indented block after 'if' statement on line 68 (<string>, line 86)"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Corporate structuring",
+  "split": "test",
+  "score": 0.4563252084645664,
+  "instances": 5,
+  "instances_with_a_number": 5,
+  "instances_feasible": 5,
+  "errors": [],
+  "seconds": 4.9,
+  "step": 6
+ }
+}

@@ -1,0 +1,50 @@
+{
+  "nem-aot-sft": {
+    "name": "nem-aot-sft",
+    "method": "dpo",
+    "rows": 557,
+    "adapter": "nem-aot-sft/checkpoint-140",
+    "merged_to": null,
+    "merge_parity_max_diff": null,
+    "peak_memory_gib": 65.002685546875,
+    "memory_fraction": 0.8161300408293383,
+    "elapsed_seconds": 546.886716822,
+    "n_logged_steps": 140,
+    "first_step": "{'loss': '1.55', 'grad_norm': '2.822', 'learning_rate': '0', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 2766, 'entropy': '2.048', 'logits/chosen': '-2.091', 'logits/rejected': '-2.134', 'mean_token_accuracy': '0.4889', 'rewards/chosen': '0', 'rewards/rejected': '0', 'rewards/accuracies': '0', 'rewards/margins': '0', 'logps/chosen': '-485.9', 'logps/rejected': '-509.5', 'num_attended_tokens_seen': '5838', 'epoch': '0.01436', 'moe/load_max': '8.79', 'moe/load_min': '0.05525', 'moe/load_cv': '1.105', 'moe/dead_frac': '0', 'moe/load_max_first': '2.275', 'moe/load_max_last': '5.399', 'moe/num_layers': '23'}",
+    "mid_step": "{'loss': '1.089', 'grad_norm': '2.61', 'learning_rate': '1.369e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 180313, 'entropy': '2.102', 'logits/chosen': '-2.138', 'logits/rejected': '-2.087', 'mean_token_accuracy': '0.5257', 'rewards/chosen': '3.188', 'rewards/rejected': '2.095', 'rewards/accuracies': '1', 'rewards/margins': '1.093', 'logps/chosen': '-373.6', 'logps/rejected': '-366.1', 'num_attended_tokens_seen': '3.871e+05', 'epoch': '1.014', 'moe/load_max': '6.793', 'moe/load_min': '0.1261', 'moe/load_cv': '0.703', 'moe/dead_frac': '0', 'moe/load_max_first': '1.512', 'moe/load_max_last': '4.614', 'moe/num_layers': '23'}",
+    "last_step": "{'loss': '1.109', 'grad_norm': '5.323', 'learning_rate': '3.54e-09', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 356306, 'entropy': '1.969', 'logits/chosen': '-2.195', 'logits/rejected': '-2.176', 'mean_token_accuracy': '0.5273', 'rewards/chosen': '3.819', 'rewards/rejected': '2.806', 'rewards/accuracies': '0.8', 'rewards/margins': '1.013', 'logps/chosen': '-308.8', 'logps/rejected': '-373.4', 'num_attended_tokens_seen': '7.633e+05', 'epoch': '2', 'moe/load_max': '5.092', 'moe/load_min': '0.2911', 'moe/load_cv': '0.4614', 'moe/dead_frac': '0', 'moe/load_max_first': '1.461', 'moe/load_max_last': '3.604', 'moe/num_layers': '23'}",
+    "probes": []
+  },
+  "nem-aot-shuffled": {
+    "name": "nem-aot-shuffled",
+    "method": "dpo",
+    "rows": 557,
+    "adapter": "nem-aot-shuffled/checkpoint-140",
+    "merged_to": null,
+    "merge_parity_max_diff": null,
+    "peak_memory_gib": 64.944091796875,
+    "memory_fraction": 0.8153943770767175,
+    "elapsed_seconds": 538.402756476,
+    "n_logged_steps": 140,
+    "first_step": "{'loss': '1.629', 'grad_norm': '2.476', 'learning_rate': '0', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 2766, 'entropy': '2.048', 'logits/chosen': '-2.085', 'logits/rejected': '-2.139', 'mean_token_accuracy': '0.4603', 'rewards/chosen': '0', 'rewards/rejected': '0', 'rewards/accuracies': '0', 'rewards/margins': '0', 'logps/chosen': '-509', 'logps/rejected': '-486.3', 'num_attended_tokens_seen': '5838', 'epoch': '0.01436', 'moe/load_max': '8.79', 'moe/load_min': '0.05525', 'moe/load_cv': '1.105', 'moe/dead_frac': '0', 'moe/load_max_first': '2.275', 'moe/load_max_last': '5.399', 'moe/num_layers': '23'}",
+    "mid_step": "{'loss': '1.47', 'grad_norm': '2.896', 'learning_rate': '1.369e-05', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 180313, 'entropy': '2.216', 'logits/chosen': '-2.053', 'logits/rejected': '-2.024', 'mean_token_accuracy': '0.5077', 'rewards/chosen': '2.058', 'rewards/rejected': '1.943', 'rewards/accuracies': '0.625', 'rewards/margins': '0.115', 'logps/chosen': '-363.1', 'logps/rejected': '-402.3', 'num_attended_tokens_seen': '3.871e+05', 'epoch': '1.014', 'moe/load_max': '6.918', 'moe/load_min': '0.1307', 'moe/load_cv': '0.7168', 'moe/dead_frac': '0', 'moe/load_max_first': '1.478', 'moe/load_max_last': '4.86', 'moe/num_layers': '23'}",
+    "last_step": "{'loss': '1.522', 'grad_norm': '4.252', 'learning_rate': '3.54e-09', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'num_unmasked_output_tokens_seen': 356306, 'entropy': '2.318', 'logits/chosen': '-2.024', 'logits/rejected': '-2.013', 'mean_token_accuracy': '0.5063', 'rewards/chosen': '2.656', 'rewards/rejected': '2.652', 'rewards/accuracies': '0.6', 'rewards/margins': '0.003854', 'logps/chosen': '-378.1', 'logps/rejected': '-330.5', 'num_attended_tokens_seen': '7.633e+05', 'epoch': '2', 'moe/load_max': '5.229', 'moe/load_min': '0.2889', 'moe/load_cv': '0.4777', 'moe/dead_frac': '0.0003397', 'moe/load_max_first': '1.448', 'moe/load_max_last': '3.756', 'moe/num_layers': '23'}",
+    "probes": []
+  },
+  "nem-smpo": {
+    "name": "nem-smpo",
+    "method": "smpo",
+    "rows": 557,
+    "adapter": "nem-smpo/checkpoint-140",
+    "merged_to": null,
+    "merge_parity_max_diff": null,
+    "peak_memory_gib": 64.768310546875,
+    "memory_fraction": 0.8131873858188551,
+    "elapsed_seconds": 435.07428495600004,
+    "n_logged_steps": 140,
+    "first_step": "{'loss': '6.003', 'grad_norm': '4.788', 'learning_rate': '0', 'logits/chosen': '-2.091', 'logits/rejected': '-2.134', 'logps/chosen': '-2.855', 'logps/rejected': '-1.327', 'rewards/accuracies': '0', 'rewards/chosen': '-2.855', 'rewards/margins': '-1.528', 'rewards/rejected': '-1.327', 'sft_loss/chosen': '2.855', 'sft_loss/rejected': '3.094', 'target_margin': '0.2', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '0.01436', 'moe/load_max': '8.79', 'moe/load_min': '0.05525', 'moe/load_cv': '1.105', 'moe/dead_frac': '0', 'moe/load_max_first': '2.275', 'moe/load_max_last': '5.399', 'moe/num_layers': '23'}",
+    "mid_step": "{'loss': '3.413', 'grad_norm': '3.372', 'learning_rate': '1.095e-05', 'logits/chosen': '-2.002', 'logits/rejected': '-1.934', 'logps/chosen': '-1.948', 'logps/rejected': '-1.098', 'rewards/accuracies': '0', 'rewards/chosen': '-1.948', 'rewards/margins': '-0.8501', 'rewards/rejected': '-1.098', 'sft_loss/chosen': '1.948', 'sft_loss/rejected': '2.039', 'target_margin': '0.3', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '1.014', 'moe/load_max': '6.726', 'moe/load_min': '0.1303', 'moe/load_cv': '0.6987', 'moe/dead_frac': '0', 'moe/load_max_first': '1.485', 'moe/load_max_last': '4.629', 'moe/num_layers': '23'}",
+    "last_step": "{'loss': '3.309', 'grad_norm': '5.287', 'learning_rate': '2.832e-09', 'logits/chosen': '-2.094', 'logits/rejected': '-2.105', 'logps/chosen': '-1.724', 'logps/rejected': '-0.9432', 'rewards/accuracies': '0', 'rewards/chosen': '-1.724', 'rewards/margins': '-0.781', 'rewards/rejected': '-0.9432', 'sft_loss/chosen': '1.724', 'sft_loss/rejected': '1.846', 'target_margin': '0.3986', 'parallelism/dp_size': 1, 'parallelism/ep_size': 1, 'parallelism/num_ep_groups': 1, 'parallelism/grouped_gemm_only': '1', 'epoch': '2', 'moe/load_max': '5.239', 'moe/load_min': '0.2867', 'moe/load_cv': '0.4767', 'moe/dead_frac': '0', 'moe/load_max_first': '1.701', 'moe/load_max_last': '3.503', 'moe/num_layers': '23'}",
+    "probes": []
+  }
+}

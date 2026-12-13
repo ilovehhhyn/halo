@@ -1,0 +1,39 @@
+{
+ "task": "Crew scheduling",
+ "arm": "nem-untouched",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Crew scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected an indented block after 'if' statement on line 373 (<string>, line 384)"
+  ],
+  "seconds": 0.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Crew scheduling",
+  "split": "test",
+  "score": 0.07338276925996415,
+  "instances": 29,
+  "instances_with_a_number": 3,
+  "instances_feasible": 3,
+  "errors": [
+   "Exception: Invalid solution: one crew has an empty schedule.",
+   "Exception: Invalid solution: tasks 140 and 131 overlap.",
+   "Exception: Invalid solution: tasks 140 and 132 overlap.",
+   "Exception: Invalid solution: tasks 140 and 139 overlap.",
+   "Exception: Invalid solution: tasks 196 and 177 overlap.",
+   "Exception: Invalid solution: tasks 196 and 186 overlap.",
+   "Exception: Invalid solution: tasks 196 and 191 overlap.",
+   "Exception: Invalid solution: tasks 223 and 204 overlap."
+  ],
+  "seconds": 10.2,
+  "step": 6
+ }
+}

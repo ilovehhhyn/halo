@@ -1,0 +1,33 @@
+{
+ "task": "Job shop scheduling",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Job shop scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 40,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: can only concatenate list (not \"int\") to list"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Job shop scheduling",
+  "split": "test",
+  "score": 0.0033827191235059765,
+  "instances": 40,
+  "instances_with_a_number": 1,
+  "instances_feasible": 1,
+  "errors": [
+   "Exception: 15",
+   "Exception: 20"
+  ],
+  "seconds": 9.9,
+  "step": 6
+ }
+}

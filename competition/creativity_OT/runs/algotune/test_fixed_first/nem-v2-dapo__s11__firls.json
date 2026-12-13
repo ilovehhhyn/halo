@@ -1,0 +1,12 @@
+{
+ "task": "firls",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "step": 1,
+ "speedup": 0.9854199490360828,
+ "baseline_time_ms": 259.43869114999984,
+ "optimized_time_ms": 263.37632511,
+ "error": null,
+ "split": "test",
+ "seconds": 1193.5
+}

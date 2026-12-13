@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="860" viewBox="0 0 1400 860">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; fill: #0F172A; }
+  .title { font-size: 24px; font-weight: 700; }
+  .subtitle { font-size: 14px; fill: #475569; }
+  .panel-title { font-size: 17px; font-weight: 700; fill: #0F172A; }
+  .axis-label { font-size: 13px; font-weight: 600; fill: #334155; }
+  .tick { font-size: 12px; fill: #64748B; }
+  .task-name { font-size: 13px; font-weight: 600; fill: #1E293B; }
+  .val-label { font-size: 11px; font-weight: 600; fill: #1E293B; }
+  .badge { font-size: 11px; font-weight: 700; }
+  .section-tag { font-size: 12px; font-weight: 700; fill: #64748B; letter-spacing: 0.8px; }
+</style>
+<rect width="1400" height="860" fill="#FFFFFF"/>
+
+<text x="48" y="46" class="title">Sealed Discovery Performance Across 9 Strictly Held-Out Tasks (3 Seeds × K=6)</text>
+<text x="48" y="70" class="subtitle">Baseline-normalized mean score (0.0 = starter code, 1.0 = non-trivial reference milestone). Zero training overlap on top 6 families; Stage-1 SFT wins 8/9 tasks (exact sign test p = 0.008).</text>
+<rect x="48" y="88" width="14" height="14" rx="3" fill="#94A3B8"/>
+<text x="68" y="100" class="tick" style="fill:#1E293B;font-weight:600">Untouched Base</text>
+<rect x="368" y="88" width="14" height="14" rx="3" fill="#2563EB"/>
+<text x="388" y="100" class="tick" style="fill:#1E293B;font-weight:600">Stage-1 SFT (8-0-1, p=0.008)</text>
+<rect x="688" y="88" width="14" height="14" rx="3" fill="#059669"/>
+<text x="708" y="100" class="tick" style="fill:#1E293B;font-weight:600">v2 DAPO-GRPO (52% beats triv)</text>
+<rect x="1008" y="88" width="14" height="14" rx="3" fill="#EA580C"/>
+<text x="1028" y="100" class="tick" style="fill:#1E293B;font-weight:600">v3 R1 DAPO-GRPO (61% unseen val)</text>
+<line x1="290.0" y1="138" x2="290.0" y2="805" stroke="#E2E8F0" stroke-width="1"/>
+<text x="290.0" y="825" text-anchor="middle" class="tick">0.00</text>
+<line x1="418.8" y1="138" x2="418.8" y2="805" stroke="#E2E8F0" stroke-width="1"/>
+<text x="418.8" y="825" text-anchor="middle" class="tick">0.25</text>
+<line x1="547.6" y1="138" x2="547.6" y2="805" stroke="#E2E8F0" stroke-width="1"/>
+<text x="547.6" y="825" text-anchor="middle" class="tick">0.50</text>
+<line x1="676.4" y1="138" x2="676.4" y2="805" stroke="#E2E8F0" stroke-width="1"/>
+<text x="676.4" y="825" text-anchor="middle" class="tick">0.75</text>
+<line x1="805.2" y1="138" x2="805.2" y2="805" stroke="#0F172A" stroke-width="1.8" stroke-dasharray="6,4"/>
+<text x="805.2" y="825" text-anchor="middle" class="tick">1.00</text>
+<line x1="933.9" y1="138" x2="933.9" y2="805" stroke="#E2E8F0" stroke-width="1"/>
+<text x="933.9" y="825" text-anchor="middle" class="tick">1.25</text>
+<line x1="1062.7" y1="138" x2="1062.7" y2="805" stroke="#E2E8F0" stroke-width="1"/>
+<text x="1062.7" y="825" text-anchor="middle" class="tick">1.50</text>
+<text x="805.2" y="132" text-anchor="middle" class="badge" style="fill:#0F172A">1.00 = Non-Trivial Milestone</text>
+<text x="715.0" y="847" text-anchor="middle" class="axis-label">Baseline-Normalized Mean Best Score (3-Seed Average; bars capped at 1.65 with exact values shown)</text>
+<text x="48" y="142" class="section-tag">PART A: 6 BRAND-NEW ZERO-OVERLAP UNSEEN FAMILIES</text>
+<text x="276" y="190.0" text-anchor="end" class="task-name">LABS Merit Factor (N=25)</text>
+<rect x="290" y="158.0" width="848.0" height="12" rx="2.5" fill="#94A3B8"/>
+<text x="1143.0" y="168.0" class="val-label">1.65</text>
+<rect x="290" y="172.0" width="850.0" height="12" rx="2.5" fill="#2563EB"/>
+<text x="1145.0" y="182.0" class="val-label">2.32*</text>
+<rect x="290" y="186.0" width="850.0" height="12" rx="2.5" fill="#059669"/>
+<text x="1145.0" y="196.0" class="val-label">1.81*</text>
+<rect x="290" y="200.0" width="850.0" height="12" rx="2.5" fill="#EA580C"/>
+<text x="1145.0" y="210.0" class="val-label">1.79*</text>
+<text x="1196" y="190.0" class="badge" style="fill:#2563EB">Stage-1 SFT hit exact global opt 8.68 (mean 5.71 vs 4.07)</text>
+<text x="276" y="260.0" text-anchor="end" class="task-name">Tammes Sphere Packing (N=14)</text>
+<rect x="290" y="228.0" width="162.2" height="12" rx="2.5" fill="#94A3B8"/>
+<text x="457.2" y="238.0" class="val-label">0.31</text>
+<rect x="290" y="242.0" width="266.1" height="12" rx="2.5" fill="#2563EB"/>
+<text x="561.1" y="252.0" class="val-label">0.52</text>
+<rect x="290" y="256.0" width="515.3" height="12" rx="2.5" fill="#059669"/>
+<text x="810.3" y="266.0" class="val-label">1.00</text>
+<rect x="290" y="270.0" width="293.3" height="12" rx="2.5" fill="#EA580C"/>
+<text x="588.3" y="280.0" class="val-label">0.57</text>
+<text x="1196" y="260.0" class="badge" style="fill:#059669">v2 DAPO +53% over untouched (0.900 vs 0.588, 67% triv)</text>
+<text x="276" y="330.0" text-anchor="end" class="task-name">4D Kissing / Spherical Code (N=16)</text>
+<rect x="290" y="298.0" width="171.7" height="12" rx="2.5" fill="#94A3B8"/>
+<text x="466.7" y="308.0" class="val-label">0.33</text>
+<rect x="290" y="312.0" width="289.7" height="12" rx="2.5" fill="#2563EB"/>
+<text x="584.7" y="322.0" class="val-label">0.56</text>
+<rect x="290" y="326.0" width="203.0" height="12" rx="2.5" fill="#059669"/>
+<text x="498.0" y="336.0" class="val-label">0.39</text>
+<rect x="290" y="340.0" width="371.5" height="12" rx="2.5" fill="#EA580C"/>
+<text x="666.5" y="350.0" class="val-label">0.72</text>
+<text x="1196" y="330.0" class="badge" style="fill:#EA580C">v3 R1 DAPO +76% over untouched (0.382 vs 0.217)</text>
+<text x="276" y="400.0" text-anchor="end" class="task-name">Hadamard Determinant (10×10)</text>
+<rect x="290" y="368.0" width="323.3" height="12" rx="2.5" fill="#94A3B8"/>
+<text x="618.3" y="378.0" class="val-label">0.63</text>
+<rect x="290" y="382.0" width="354.2" height="12" rx="2.5" fill="#2563EB"/>
+<text x="649.2" y="392.0" class="val-label">0.69</text>
+<rect x="290" y="396.0" width="466.0" height="12" rx="2.5" fill="#059669"/>
+<text x="761.0" y="406.0" class="val-label">0.90</text>
+<rect x="290" y="410.0" width="390.8" height="12" rx="2.5" fill="#EA580C"/>
+<text x="685.8" y="420.0" class="val-label">0.76</text>
+<text x="1196" y="400.0" class="badge" style="fill:#059669">v2 DAPO +8.6% &amp; 72% valid; v3 R1 83% valid (vs 28% base)</text>
+<text x="276" y="470.0" text-anchor="end" class="task-name">Euclidean TSP Tour (N=30)</text>
+<rect x="290" y="438.0" width="505.9" height="12" rx="2.5" fill="#94A3B8"/>
+<text x="800.9" y="448.0" class="val-label">0.98</text>
+<rect x="290" y="452.0" width="515.7" height="12" rx="2.5" fill="#2563EB"/>
+<text x="810.7" y="462.0" class="val-label">1.00</text>
+<rect x="290" y="466.0" width="495.1" height="12" rx="2.5" fill="#059669"/>
+<text x="790.1" y="476.0" class="val-label">0.96</text>
+<rect x="290" y="480.0" width="337.4" height="12" rx="2.5" fill="#EA580C"/>
+<text x="632.4" y="490.0" class="val-label">0.65</text>
+<text x="1196" y="470.0" class="badge" style="fill:#2563EB">Stage-1 SFT 67% beats-triv (vs 0% base); v3 lacked tour tasks</text>
+<text x="276" y="540.0" text-anchor="end" class="task-name">Ramsey R(4,4) Avoidance (N=17)</text>
+<rect x="290" y="508.0" width="647.2" height="12" rx="2.5" fill="#94A3B8"/>
+<text x="942.2" y="518.0" class="val-label">1.26</text>
+<rect x="290" y="522.0" width="647.2" height="12" rx="2.5" fill="#2563EB"/>
+<text x="942.2" y="532.0" class="val-label">1.26</text>
+<rect x="290" y="536.0" width="635.1" height="12" rx="2.5" fill="#059669"/>
+<text x="930.1" y="546.0" class="val-label">1.23</text>
+<rect x="290" y="550.0" width="583.4" height="12" rx="2.5" fill="#EA580C"/>
+<text x="878.4" y="560.0" class="val-label">1.13</text>
+<text x="1196" y="540.0" class="badge" style="fill:#334155">Untouched &amp; Stage-1 SFT hit 0.0 Paley opt on 3/3 seeds</text>
+<line x1="48" y1="582" x2="1352" y2="582" stroke="#CBD5E1" stroke-width="1.2" stroke-dasharray="4,4"/>
+<text x="48" y="598" class="section-tag">PART B: 3 LEGACY SEALED DISCOVERY TASKS</text>
+<text x="276" y="642.0" text-anchor="end" class="task-name">Erdős Min Overlap (N=100)</text>
+<rect x="290" y="610.0" width="558.8" height="12" rx="2.5" fill="#94A3B8"/>
+<text x="853.8" y="620.0" class="val-label">1.08</text>
+<rect x="290" y="624.0" width="598.0" height="12" rx="2.5" fill="#2563EB"/>
+<text x="893.0" y="634.0" class="val-label">1.16</text>
+<rect x="290" y="638.0" width="462.0" height="12" rx="2.5" fill="#059669"/>
+<text x="757.0" y="648.0" class="val-label">0.90</text>
+<rect x="290" y="652.0" width="606.1" height="12" rx="2.5" fill="#EA580C"/>
+<text x="901.1" y="662.0" class="val-label">1.18</text>
+<text x="1196" y="642.0" class="badge" style="fill:#EA580C">v3 R1 DAPO leads: 0.482 mean, 72% valid, 100% beats-triv</text>
+<text x="276" y="712.0" text-anchor="end" class="task-name">Max Sidon Set (N=200)</text>
+<rect x="290" y="680.0" width="343.4" height="12" rx="2.5" fill="#94A3B8"/>
+<text x="638.4" y="690.0" class="val-label">0.67</text>
+<rect x="290" y="694.0" width="515.2" height="12" rx="2.5" fill="#2563EB"/>
+<text x="810.2" y="704.0" class="val-label">1.00</text>
+<rect x="290" y="708.0" width="572.4" height="12" rx="2.5" fill="#059669"/>
+<text x="867.4" y="718.0" class="val-label">1.11</text>
+<rect x="290" y="722.0" width="543.8" height="12" rx="2.5" fill="#EA580C"/>
+<text x="838.8" y="732.0" class="val-label">1.06</text>
+<text x="1196" y="712.0" class="badge" style="fill:#059669">v2 (14.67) &amp; v3 R1 (14.33) beat untouched (12.00)</text>
+<text x="276" y="782.0" text-anchor="end" class="task-name">Heilbronn Triangle (N=11)</text>
+<rect x="290" y="750.0" width="178.2" height="12" rx="2.5" fill="#94A3B8"/>
+<text x="473.2" y="760.0" class="val-label">0.35</text>
+<rect x="290" y="764.0" width="288.4" height="12" rx="2.5" fill="#2563EB"/>
+<text x="583.4" y="774.0" class="val-label">0.56</text>
+<rect x="290" y="778.0" width="197.0" height="12" rx="2.5" fill="#059669"/>
+<text x="492.0" y="788.0" class="val-label">0.38</text>
+<rect x="290" y="792.0" width="178.4" height="12" rx="2.5" fill="#EA580C"/>
+<text x="473.4" y="802.0" class="val-label">0.35</text>
+<text x="1196" y="782.0" class="badge" style="fill:#2563EB">Stage-1 SFT +60% mean (0.0085 vs 0.0053 untouched)</text>
+</svg>

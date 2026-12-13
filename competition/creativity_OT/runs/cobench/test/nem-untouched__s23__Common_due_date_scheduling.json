@@ -1,0 +1,28 @@
+{
+ "task": "Common due date scheduling",
+ "arm": "nem-untouched",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Common due date scheduling",
+  "split": "test",
+  "score": 0.7968450665386223,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 0.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Common due date scheduling",
+  "split": "test",
+  "score": 0.9677096717473525,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 19.3,
+  "step": 4
+ }
+}

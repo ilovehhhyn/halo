@@ -1,0 +1,28 @@
+{
+ "task": "Bin packing - one-dimensional",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Bin packing - one-dimensional",
+  "split": "test",
+  "score": 0.76245855672619,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 39,
+  "errors": [],
+  "seconds": 0.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Bin packing - one-dimensional",
+  "split": "test",
+  "score": 0.76245855672619,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 39,
+  "errors": [],
+  "seconds": 0.2,
+  "step": 1
+ }
+}

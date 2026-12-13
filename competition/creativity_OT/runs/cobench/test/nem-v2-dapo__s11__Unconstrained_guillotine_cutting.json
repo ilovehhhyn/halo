@@ -1,0 +1,33 @@
+{
+ "task": "Unconstrained guillotine cutting",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Unconstrained guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 13,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: solve.<locals>.overlaps() takes 4 positional arguments but 8 were given"
+  ],
+  "seconds": 0.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Unconstrained guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 13,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'int' object is not subscriptable",
+   "Timeout (10s)"
+  ],
+  "seconds": 11.2,
+  "step": 6
+ }
+}

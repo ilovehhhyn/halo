@@ -1,0 +1,32 @@
+{
+ "task": "Constrained non-guillotine cutting",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Constrained non-guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: '(' was never closed (<string>, line 402)"
+  ],
+  "seconds": 2.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Constrained non-guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected an indented block after 'if' statement on line 477 (<string>, line 479)"
+  ],
+  "seconds": 2.2,
+  "step": 6
+ }
+}

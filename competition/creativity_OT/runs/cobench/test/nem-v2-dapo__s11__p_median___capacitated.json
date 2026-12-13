@@ -1,0 +1,34 @@
+{
+ "task": "p-median - capacitated",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "p-median - capacitated",
+  "split": "test",
+  "score": 0.0,
+  "instances": 10,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Customer 1 is assigned to 2 which is not in the list of selected medians.",
+   "Exception: Customer 1 is assigned to 3 which is not in the list of selected medians.",
+   "Exception: Customer 1 is assigned to 5 which is not in the list of selected medians.",
+   "Exception: Customer 1 is assigned to 6 which is not in the list of selected medians.",
+   "Exception: Customer 1 is assigned to 9 which is not in the list of selected medians."
+  ],
+  "seconds": 1.8,
+  "step": 1
+ },
+ "best": {
+  "task": "p-median - capacitated",
+  "split": "test",
+  "score": 0.5552489290420441,
+  "instances": 10,
+  "instances_with_a_number": 10,
+  "instances_feasible": 10,
+  "errors": [],
+  "seconds": 0.6,
+  "step": 5
+ }
+}

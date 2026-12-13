@@ -1,0 +1,61 @@
+{
+  "start_model": "v4:v4-micro-rft-merged",
+  "active_groups": 2,
+  "grad_ot": {
+    "fitted": true,
+    "w1_grad_distance": 0.88278,
+    "grad_cos_separation": 0.2477,
+    "n_pos": 3,
+    "n_neg": 29,
+    "corr_grad_ot_len": -0.1559
+  },
+  "emb_ot": {
+    "fitted": true,
+    "w1_emb_distance": 0.10948,
+    "emb_cos_separation": 0.05529,
+    "corr_emb_ot_len": -0.0452
+  },
+  "corr_grad_vs_emb_ot": 0.4009,
+  "task_diags": [
+    {
+      "pid": "sys_moe_eplb",
+      "incumbent": 0.69217,
+      "ref": 0.77,
+      "best": 0.69503,
+      "n_valid": 5,
+      "n_repaired": 1,
+      "n_imp": 2,
+      "n_beats_ref": 0
+    },
+    {
+      "pid": "sys_cache_eviction",
+      "incumbent": 0.54131,
+      "ref": 0.58,
+      "best": 0.622,
+      "n_valid": 6,
+      "n_repaired": 2,
+      "n_imp": 1,
+      "n_beats_ref": 1
+    },
+    {
+      "pid": "sys_cloudcast",
+      "incumbent": 6.271,
+      "ref": 5.2,
+      "best": 6.271,
+      "n_valid": 2,
+      "n_repaired": 0,
+      "n_imp": 0,
+      "n_beats_ref": 0
+    },
+    {
+      "pid": "sci_pde_burgers",
+      "incumbent": 2.72058,
+      "ref": 3.5,
+      "best": 2.72058,
+      "n_valid": 5,
+      "n_repaired": 2,
+      "n_imp": 0,
+      "n_beats_ref": 0
+    }
+  ]
+}

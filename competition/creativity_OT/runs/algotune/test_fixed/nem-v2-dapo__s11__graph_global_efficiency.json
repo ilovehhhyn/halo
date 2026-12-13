@@ -1,0 +1,12 @@
+{
+ "task": "graph_global_efficiency",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "step": 4,
+ "speedup": 2.1394166992494537,
+ "baseline_time_ms": 130.19761508,
+ "optimized_time_ms": 60.86230070999999,
+ "error": null,
+ "split": "test",
+ "seconds": 454.7
+}

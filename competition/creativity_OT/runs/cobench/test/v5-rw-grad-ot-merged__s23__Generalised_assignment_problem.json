@@ -1,0 +1,28 @@
+{
+ "task": "Generalised assignment problem",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Generalised assignment problem",
+  "split": "test",
+  "score": 0.9980692444416828,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 11.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Generalised assignment problem",
+  "split": "test",
+  "score": 0.9980692444416828,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 10.8,
+  "step": 6
+ }
+}

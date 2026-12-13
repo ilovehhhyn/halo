@@ -1,0 +1,28 @@
+{
+ "task": "Packing unequal rectangles and squares area",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal rectangles and squares area",
+  "split": "test",
+  "score": 0.8449615096544093,
+  "instances": 9,
+  "instances_with_a_number": 9,
+  "instances_feasible": 9,
+  "errors": [],
+  "seconds": 1.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal rectangles and squares area",
+  "split": "test",
+  "score": 0.8449615096544093,
+  "instances": 9,
+  "instances_with_a_number": 9,
+  "instances_feasible": 9,
+  "errors": [],
+  "seconds": 1.1,
+  "step": 1
+ }
+}

@@ -1,0 +1,12 @@
+{
+ "task": "tensor_completion_3d",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "step": 1,
+ "speedup": null,
+ "baseline_time_ms": null,
+ "optimized_time_ms": null,
+ "error": "Agent-compatible evaluation error: expected 'except' or 'finally' block (solver.py, line 303)",
+ "split": "test",
+ "seconds": 3.2
+}

@@ -1,0 +1,31 @@
+{
+ "task": "p-median - capacitated",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "p-median - capacitated",
+  "split": "test",
+  "score": 0.0,
+  "instances": 10,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: The solution must contain exactly 10 medians; found 0.",
+   "Exception: The solution must contain exactly 5 medians; found 0."
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "p-median - capacitated",
+  "split": "test",
+  "score": 0.23779928987355659,
+  "instances": 10,
+  "instances_with_a_number": 10,
+  "instances_feasible": 10,
+  "errors": [],
+  "seconds": 0.2,
+  "step": 6
+ }
+}

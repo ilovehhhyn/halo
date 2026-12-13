@@ -1,0 +1,28 @@
+{
+ "task": "Multidimensional knapsack problem",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Multidimensional knapsack problem",
+  "split": "test",
+  "score": 0.9675254732329536,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 1.5,
+  "step": 1
+ },
+ "best": {
+  "task": "Multidimensional knapsack problem",
+  "split": "test",
+  "score": 0.9675254732329536,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 1.5,
+  "step": 1
+ }
+}

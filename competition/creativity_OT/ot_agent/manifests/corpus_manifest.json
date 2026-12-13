@@ -1,0 +1,107 @@
+{
+  "dropped_leak": 0,
+  "dropped_len": 0,
+  "audit_counts": {
+    "dev": 117,
+    "test": 225,
+    "train": 1792
+  },
+  "sft_counts": {
+    "train": 270,
+    "dev": 15,
+    "test": 21
+  },
+  "pref_counts": {
+    "train": 917,
+    "dev": 81,
+    "test": 64
+  },
+  "task_families_by_split": {
+    "train": [
+      "s1_parameter_golf",
+      "s2_W2885828982",
+      "s2_W4321077501",
+      "s2_W4366341245",
+      "s2_clinical_trial_outcome_cto",
+      "s2_cosmobench_cloud_params",
+      "s2_mehnet_ccsdt_energy",
+      "s2_migration_barrier_tl",
+      "s2_network_dynamics_sr",
+      "s2_ns_inverse_vorticity",
+      "s2_torax_plasma_evolution"
+    ],
+    "dev": [
+      "s1_cifar_airbench96",
+      "s2_W2962764565",
+      "s2_W3023746197",
+      "s2_inverse_scattering",
+      "s2_omnideconv_deconvolution"
+    ],
+    "test": [
+      "s1_nanochat_d12",
+      "s2_W4311637764",
+      "s2_W4324018599",
+      "s2_W4396610907",
+      "s2_batchie_combo_screen",
+      "s2_dmff_dta",
+      "s2_echonet_lvef",
+      "s2_rna_inverse_3d_recovery"
+    ]
+  },
+  "total_distinct_task_families": 24,
+  "canary_validation": {
+    "planted": 5,
+    "caught": 5,
+    "passed": true
+  },
+  "audit_validation": {
+    "total_records": 2134,
+    "missing_fields_count": 0,
+    "leakage_count": 0,
+    "leaks": [],
+    "overlapping_task_families": {},
+    "token_overflow_count": 0,
+    "passed": true
+  },
+  "pref_validation": {
+    "train": {
+      "total_pairs": 917,
+      "mean_chosen_tokens": 144.28,
+      "mean_rejected_tokens": 145.27,
+      "chosen_to_rejected_len_ratio": 0.9932,
+      "ab_counts": {
+        "A": 459,
+        "B": 458
+      },
+      "a_fraction": 0.5005,
+      "token_overflow_count": 0,
+      "passed": true
+    },
+    "dev": {
+      "total_pairs": 81,
+      "mean_chosen_tokens": 130.95,
+      "mean_rejected_tokens": 134.42,
+      "chosen_to_rejected_len_ratio": 0.9742,
+      "ab_counts": {
+        "A": 41,
+        "B": 40
+      },
+      "a_fraction": 0.5062,
+      "token_overflow_count": 0,
+      "passed": true
+    },
+    "test": {
+      "total_pairs": 64,
+      "mean_chosen_tokens": 161.7,
+      "mean_rejected_tokens": 154.09,
+      "chosen_to_rejected_len_ratio": 1.0494,
+      "ab_counts": {
+        "A": 32,
+        "B": 32
+      },
+      "a_fraction": 0.5,
+      "token_overflow_count": 0,
+      "passed": true
+    }
+  }
+}

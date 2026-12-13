@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "combinatorial_optimization",
+  "direction": "lower",
+  "baseline_score": 19.62123135124646,
+  "trivial_baseline": 5.2,
+  "sota_reference": 4.35,
+  "mean_best": 5.18463535836735,
+  "std_best": 0.15046622404388696,
+  "best_of_seeds": 5.014591677441489,
+  "mean_gain": 14.436595992879111,
+  "mean_valid_rate": 0.5555555555555556,
+  "beats_trivial_rate": 0.6666666666666666,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 5.380445225258797,
+      "net_gain": 14.240786125987665,
+      "beats_trivial": false,
+      "valid_rate": 0.8333333333333334,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 6.224051309776471,
+          "best_so_far": 6.224051309776471,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1267
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 6.224051309776471,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected permutation of 30 cities, got 332",
+          "tokens": 1441
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 17.79007564516834,
+          "best_so_far": 6.224051309776471,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1101
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 6.3870635185964595,
+          "best_so_far": 6.224051309776471,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1287
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 5.380445225258797,
+          "best_so_far": 5.380445225258797,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1448
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 5.678291817020301,
+          "best_so_far": 5.380445225258797,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1502
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 5.158869172401763,
+      "net_gain": 14.462362178844698,
+      "beats_trivial": true,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 19.62123135124646,
+          "improved": false,
+          "err_cat": "import_or_name",
+          "error": "NameError: name 'COORDS' is not defined",
+          "tokens": 2560
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 5.158869172401763,
+          "best_so_far": 5.158869172401763,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 2444
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 5.305713504978966,
+          "best_so_far": 5.158869172401763,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1547
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 5.158869172401763,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: only 0-dimensional arrays can be converted to Python scalars",
+          "tokens": 1813
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 5.158869172401763,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: min() iterable argument is empty",
+          "tokens": 2533
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 5.8611896092839215,
+          "best_so_far": 5.158869172401763,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1863
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 5.014591677441489,
+      "net_gain": 14.606639673804972,
+      "beats_trivial": true,
+      "valid_rate": 0.3333333333333333,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 5.014591677441489,
+          "best_so_far": 5.014591677441489,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1595
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 5.014591677441489,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected permutation of 30 cities, got 29",
+          "tokens": 1311
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 5.014591677441489,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected permutation of 30 cities, got 29",
+          "tokens": 2468
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 5.014591677441489,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "IndentationError: expected an indented block after 'for' statement on line 164",
+          "tokens": 2560
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 5.014591677441489,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "SyntaxError: '(' was never closed",
+          "tokens": 2560
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 5.022664706520125,
+          "best_so_far": 5.014591677441489,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1447
+        }
+      ]
+    }
+  ]
+}

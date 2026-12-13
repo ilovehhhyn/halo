@@ -1,0 +1,30 @@
+{
+ "task": "Packing unequal circles",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal circles",
+  "split": "test",
+  "score": 0.0,
+  "instances": 4,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.3,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal circles",
+  "split": "test",
+  "score": 0.8712121212121212,
+  "instances": 4,
+  "instances_with_a_number": 4,
+  "instances_feasible": 4,
+  "errors": [],
+  "seconds": 5.6,
+  "step": 6
+ }
+}

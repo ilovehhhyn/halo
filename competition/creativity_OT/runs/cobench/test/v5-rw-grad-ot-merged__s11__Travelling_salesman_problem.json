@@ -1,0 +1,32 @@
+{
+ "task": "Travelling salesman problem",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Travelling salesman problem",
+  "split": "test",
+  "score": 0.5320701718993979,
+  "instances": 48,
+  "instances_with_a_number": 32,
+  "instances_feasible": 32,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 22.9,
+  "step": 1
+ },
+ "best": {
+  "task": "Travelling salesman problem",
+  "split": "test",
+  "score": 0.5320701718993979,
+  "instances": 48,
+  "instances_with_a_number": 32,
+  "instances_feasible": 32,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 22.9,
+  "step": 1
+ }
+}

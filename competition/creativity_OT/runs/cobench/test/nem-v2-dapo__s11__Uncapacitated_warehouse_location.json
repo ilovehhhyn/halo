@@ -1,0 +1,30 @@
+{
+ "task": "Uncapacitated warehouse location",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Uncapacitated warehouse location",
+  "split": "test",
+  "score": 0.6853322622369886,
+  "instances": 8,
+  "instances_with_a_number": 8,
+  "instances_feasible": 8,
+  "errors": [],
+  "seconds": 5.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Uncapacitated warehouse location",
+  "split": "test",
+  "score": 0.7364902406082854,
+  "instances": 8,
+  "instances_with_a_number": 6,
+  "instances_feasible": 6,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 11.2,
+  "step": 6
+ }
+}

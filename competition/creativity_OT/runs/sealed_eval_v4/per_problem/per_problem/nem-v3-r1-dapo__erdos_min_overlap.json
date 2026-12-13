@@ -1,0 +1,223 @@
+{
+  "suite": "legacy_sealed",
+  "domain": "combinatorics",
+  "direction": "lower",
+  "baseline_score": 0.6,
+  "trivial_baseline": 0.5,
+  "sota_reference": 0.3809,
+  "mean_best": 0.4823464952127068,
+  "std_best": 0.021072925934551488,
+  "best_of_seeds": 0.45272628824216665,
+  "mean_gain": 0.11765350478729321,
+  "mean_valid_rate": 0.7222222222222222,
+  "beats_trivial_rate": 1.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 0.4999999796839536,
+      "net_gain": 0.10000002031604638,
+      "beats_trivial": true,
+      "valid_rate": 0.8333333333333334,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.7090887123886715,
+          "best_so_far": 0.6,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 703
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.56,
+          "best_so_far": 0.56,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 517
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.5,
+          "best_so_far": 0.5,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 865
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.78,
+          "best_so_far": 0.5,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1154
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.5,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "SyntaxError: unterminated string literal (detected at line 66)",
+          "tokens": 2388
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.4999999796839536,
+          "best_so_far": 0.4999999796839536,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1210
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 0.45272628824216665,
+      "net_gain": 0.14727371175783333,
+      "beats_trivial": true,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.7040833547680931,
+          "best_so_far": 0.6,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 811
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.45272628824216665,
+          "best_so_far": 0.45272628824216665,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1078
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.45272628824216665,
+          "improved": false,
+          "err_cat": "no_python_block",
+          "error": "no_python_block",
+          "tokens": 297
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 1.0,
+          "best_so_far": 0.45272628824216665,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1161
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.5,
+          "best_so_far": 0.45272628824216665,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1263
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.45272628824216665,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 1863
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 0.49431321771200004,
+      "net_gain": 0.10568678228799994,
+      "beats_trivial": true,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.6,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Mean must be 0.5 (within 1e-3), got 0.530000",
+          "tokens": 510
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.49431321771200004,
+          "best_so_far": 0.49431321771200004,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 645
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.4961292535018715,
+          "best_so_far": 0.49431321771200004,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1109
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.5,
+          "best_so_far": 0.49431321771200004,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 806
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.49431321771200004,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 2560
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.56884012947066,
+          "best_so_far": 0.49431321771200004,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1138
+        }
+      ]
+    }
+  ]
+}

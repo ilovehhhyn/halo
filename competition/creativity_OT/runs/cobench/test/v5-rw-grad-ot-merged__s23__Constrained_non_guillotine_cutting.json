@@ -1,0 +1,32 @@
+{
+ "task": "Constrained non-guillotine cutting",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Constrained non-guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 23.4,
+  "step": 1
+ },
+ "best": {
+  "task": "Constrained non-guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 23.6,
+  "step": 6
+ }
+}

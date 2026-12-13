@@ -1,0 +1,28 @@
+{
+ "task": "Container loading",
+ "arm": "nem-untouched",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Container loading",
+  "split": "test",
+  "score": 0.47575691683464133,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 0.3,
+  "step": 1
+ },
+ "best": {
+  "task": "Container loading",
+  "split": "test",
+  "score": 0.47575691683464133,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 0.3,
+  "step": 1
+ }
+}

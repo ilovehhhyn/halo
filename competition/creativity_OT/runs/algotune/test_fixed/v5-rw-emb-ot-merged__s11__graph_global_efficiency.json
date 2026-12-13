@@ -1,0 +1,12 @@
+{
+ "task": "graph_global_efficiency",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "step": 4,
+ "speedup": 2.5805537801360745,
+ "baseline_time_ms": 130.19761508,
+ "optimized_time_ms": 50.458095599999986,
+ "error": null,
+ "split": "test",
+ "seconds": 421.7
+}

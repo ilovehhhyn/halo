@@ -1,0 +1,46 @@
+{
+ "task": "Multi-Demand Multidimensional Knapsack problem",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Multi-Demand Multidimensional Knapsack problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 12718.",
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 12839.",
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 13162.",
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 30973.",
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 31464.",
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 32105.",
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 62698.",
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 63366."
+  ],
+  "seconds": 1.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Multi-Demand Multidimensional Knapsack problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 12718.",
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 12839.",
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 13162.",
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 30973.",
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 31464.",
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 32105.",
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 62698.",
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 63366."
+  ],
+  "seconds": 1.3,
+  "step": 6
+ }
+}

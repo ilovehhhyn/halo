@@ -1,0 +1,32 @@
+{
+ "task": "Flow shop scheduling",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Flow shop scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: list index out of range"
+  ],
+  "seconds": 0.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Flow shop scheduling",
+  "split": "test",
+  "score": 0.5914274067202813,
+  "instances": 48,
+  "instances_with_a_number": 31,
+  "instances_feasible": 31,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 15.2,
+  "step": 5
+ }
+}

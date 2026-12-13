@@ -1,0 +1,223 @@
+{
+  "suite": "legacy_sealed",
+  "domain": "discrete_geometry",
+  "direction": "higher",
+  "baseline_score": 0.00020804571430852598,
+  "trivial_baseline": 0.015,
+  "sota_reference": 0.0365,
+  "mean_best": 0.00586353553538678,
+  "std_best": 0.007998070406831856,
+  "best_of_seeds": 0.017174515177543287,
+  "mean_gain": 0.005655489821078254,
+  "mean_valid_rate": 0.4444444444444444,
+  "beats_trivial_rate": 0.3333333333333333,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 0.00020804571430852598,
+      "net_gain": 0.0,
+      "beats_trivial": false,
+      "valid_rate": 0.16666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 960
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "UnboundLocalError: cannot access local variable 'math' where it is not associated with a value",
+          "tokens": 2560
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "AttributeError: 'Random' object has no attribute 'normal'",
+          "tokens": 1106
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Point (-0.3052664440038783,0.6684402726984865) outside unit-area triangle",
+          "tokens": 1273
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 2265
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "IndexError: list index out of range",
+          "tokens": 1964
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 0.017174515177543287,
+      "net_gain": 0.01696646946323476,
+      "beats_trivial": true,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.006802465299217228,
+          "best_so_far": 0.006802465299217228,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1006
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.017174515177543287,
+          "best_so_far": 0.017174515177543287,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1839
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.017174515177543287,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "IndexError: list index out of range",
+          "tokens": 2510
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.017174515177543287,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1792
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.017174515177543287,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: list indices must be integers or slices, not tuple",
+          "tokens": 1512
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.017174515177543287,
+          "improved": false,
+          "err_cat": "import_or_name",
+          "error": "NameError: name 'LinearConstraint' is not defined. Did you mean: 'linear_constraint'?",
+          "tokens": 2560
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 0.00020804571430852598,
+      "net_gain": 0.0,
+      "beats_trivial": false,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: only integer scalar arrays can be converted to a scalar index",
+          "tokens": 1042
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": "import_or_name",
+          "error": "NameError: name 'qm' is not defined. Did you mean: 'qmc'?",
+          "tokens": 716
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 6.938893903907228e-18,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1284
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1422
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1150
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 3.743243848487732e-05,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 615
+        }
+      ]
+    }
+  ]
+}

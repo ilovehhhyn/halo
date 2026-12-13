@@ -1,0 +1,33 @@
+{
+ "task": "Container loading",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Container loading",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: name 'perm' is not defined",
+   "Timeout (10s)"
+  ],
+  "seconds": 11.8,
+  "step": 1
+ },
+ "best": {
+  "task": "Container loading",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected 'except' or 'finally' block (<string>, line 371)"
+  ],
+  "seconds": 0.3,
+  "step": 6
+ }
+}

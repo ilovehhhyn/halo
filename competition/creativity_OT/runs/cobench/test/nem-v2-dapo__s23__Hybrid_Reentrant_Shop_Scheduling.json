@@ -1,0 +1,32 @@
+{
+ "task": "Hybrid Reentrant Shop Scheduling",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Hybrid Reentrant Shop Scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected an indented block after 'for' statement on line 72 (<string>, line 180)"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Hybrid Reentrant Shop Scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'CpModel' object has no attribute 'AddInversePermutation'"
+  ],
+  "seconds": 0.9,
+  "step": 6
+ }
+}

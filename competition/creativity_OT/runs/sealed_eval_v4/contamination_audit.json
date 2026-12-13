@@ -1,0 +1,52 @@
+{
+  "n_rl_train_tasks": 18,
+  "n_sealed_eval_tasks": 9,
+  "rl_train_ids": [
+    "autocorrelation_first",
+    "autocorrelation_second",
+    "circle_packing_15",
+    "circle_packing_26",
+    "costas_array_14",
+    "cross_overlap_50",
+    "golomb_ruler_10",
+    "grassmann_rp3_12",
+    "low_discrepancy_24",
+    "max_cut_circulant_30",
+    "max_min_dist_square_12",
+    "minmax_distance_16",
+    "no_3ap_100",
+    "qap_nugent_20",
+    "schur_3color_45",
+    "sign_spectral_12",
+    "thomson_sphere_16",
+    "torus_maxmin_3d_16"
+  ],
+  "sealed_eval_ids": [
+    "erdos_min_overlap",
+    "hadamard_det_10",
+    "heilbronn_triangle_11",
+    "kissing_4d_16",
+    "labs_merit_factor_25",
+    "ramsey_r44_avoid_17",
+    "sidon_set_200",
+    "tammes_sphere_14",
+    "tsp_tour_30"
+  ],
+  "shared_problem_ids": [],
+  "shared_scorer_functions": [],
+  "max_statement_8gram_jaccard": 0.047619,
+  "max_overlap_pair": [
+    "thomson_sphere_16",
+    "tammes_sphere_14"
+  ],
+  "flagged_pairs_gt_0_05": [],
+  "zero_overlap_verified": true,
+  "file_sha256": {
+    "ot_agent/math_discovery_bench_v3.py": "cfd3bae6fab509da21c330fe3c3647775a581f637aa9c39b36ada2e984efd0c8",
+    "ot_agent/math_discovery_bench_v4.py": "a42dec13a7dedafd71deae563d2e893c016119e272bc4932ff7c7fb77d8a48ae",
+    "ot_agent/sealed_eval_bench_v4.py": "602bb36eb90448d7a19931c8353c37b0e6bf83f01481d6b1cdba30a32e8a1356",
+    "ot_agent/modal_eval_sealed_v4.py": "539bd922173caae016520c48e258f0d25a68b8b7490ae97ad19dfbe756748e72",
+    "ot_agent/modal_runner_nemotron_v4.py": "c67f800989c516fb96966da4076eccbd65f1b479a6293c4a5ab51feb51ea2cd9",
+    "ot_agent/analyze_sealed_v4.py": "75b15f309692382b3ccfe0229bced541a3bbd4e1f85d167c1053b507e0b342cf"
+  }
+}

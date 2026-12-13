@@ -1,0 +1,25 @@
+{
+ "claude_code_project_dir": "~/.claude/projects/-Users-USER-halo-private",
+ "claude_code_sessions": [
+  "3991584e-2da1-4db5-aecc-4ba55238e0f1",
+  "43f23129-4ef4-4397-968a-8e4d5db2955b",
+  "47fc6198-814b-4a56-94d2-09808191a113",
+  "4937fdb6-30a5-4c0b-b2b9-11f252a78ec3",
+  "50ed1345-79d7-411a-b978-a1804d9fa104",
+  "56a1551d-0908-4e8b-9ffe-9a435d9743c2",
+  "5c719029-9d47-4054-8c12-79ecd74e68b0",
+  "5fc68a17-f497-4b65-9ebb-dfa46d07b80f",
+  "79f85b6a-eb41-484e-9937-f58d26c20efa",
+  "904f73bf-7b00-461f-8576-fff04afb5911",
+  "9253d8e8-c0b2-4beb-97f0-5931d705c29d",
+  "92906687-f32a-4bcd-90fe-9561c9783290",
+  "a63b706b-6f4c-4ccd-8754-81ab2fc8e040",
+  "c1bb1644-4db2-4d3d-9eff-5f7786ef47e4",
+  "e516319c-50d6-400f-bb37-e7615437b807",
+  "e61466c9-62f4-4125-94f4-0fd3c9701e77"
+ ],
+ "codex_sessions_dir": "~/.codex/sessions",
+ "codex_rollouts": [
+  "2026/12/01/rollout-2026-12-01T16-06-51-01a23413-52f0-7783-97a2-175ef53085f2.jsonl"
+ ]
+}

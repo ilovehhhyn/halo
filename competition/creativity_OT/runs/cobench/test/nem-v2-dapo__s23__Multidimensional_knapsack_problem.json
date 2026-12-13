@@ -1,0 +1,28 @@
+{
+ "task": "Multidimensional knapsack problem",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Multidimensional knapsack problem",
+  "split": "test",
+  "score": 0.9644152038743499,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 5.4,
+  "step": 1
+ },
+ "best": {
+  "task": "Multidimensional knapsack problem",
+  "split": "test",
+  "score": 0.9914908207569065,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 20.2,
+  "step": 6
+ }
+}

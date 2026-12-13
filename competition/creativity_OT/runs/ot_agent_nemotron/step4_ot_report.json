@@ -1,0 +1,96 @@
+{
+  "research": {
+    "nem-final-untouched": {
+      "W1_base_to_model": 2.7755575615628914e-17,
+      "W1_base_to_expert": 0.16528102587611546,
+      "W1_model_to_expert": 0.16528102587611546,
+      "transport_gain": 0.0,
+      "base_diversity": 0.08772520744349287,
+      "model_diversity": 0.08772520744349287,
+      "expert_diversity": 0.02977174743165567
+    },
+    "nem-final-stage1-sft": {
+      "W1_base_to_model": 0.08214900146164775,
+      "W1_base_to_expert": 0.16528102587611546,
+      "W1_model_to_expert": 0.1175075854101275,
+      "transport_gain": 0.04777344046598796,
+      "base_diversity": 0.08772520744349287,
+      "model_diversity": 0.07115665591793446,
+      "expert_diversity": 0.02977174743165567
+    },
+    "nem-final-nem-aot-shuffled": {
+      "W1_base_to_model": 0.07523057551377055,
+      "W1_base_to_expert": 0.16528102587611546,
+      "W1_model_to_expert": 0.1070872192614069,
+      "transport_gain": 0.05819380661470856,
+      "base_diversity": 0.08772520744349287,
+      "model_diversity": 0.07852471508013978,
+      "expert_diversity": 0.02977174743165567
+    },
+    "nem-final-stage2-nem-aot-sft": {
+      "W1_base_to_model": 0.05509934260128264,
+      "W1_base_to_expert": 0.16528102587611546,
+      "W1_model_to_expert": 0.11470847938595348,
+      "transport_gain": 0.050572546490161976,
+      "base_diversity": 0.08772520744349287,
+      "model_diversity": 0.07649823411579952,
+      "expert_diversity": 0.02977174743165567
+    },
+    "nem-final-stage3-grpo-ot": {
+      "W1_base_to_model": 0.08616735655119435,
+      "W1_base_to_expert": 0.16528102587611546,
+      "W1_model_to_expert": 0.12389978034744642,
+      "transport_gain": 0.041381245528669036,
+      "base_diversity": 0.08772520744349287,
+      "model_diversity": 0.07755452430148015,
+      "expert_diversity": 0.02977174743165567
+    }
+  },
+  "transfer": {
+    "nem-final-untouched": {
+      "W1_base_to_model": 5.551115123125783e-17,
+      "W1_base_to_expert": 5.551115123125783e-17,
+      "W1_model_to_expert": 5.551115123125783e-17,
+      "transport_gain": 0.0,
+      "base_diversity": 0.30920935600261223,
+      "model_diversity": 0.30920935600261223,
+      "expert_diversity": 0.30920935600261223
+    },
+    "nem-final-stage1-sft": {
+      "W1_base_to_model": 0.042860231088214046,
+      "W1_base_to_expert": 5.551115123125783e-17,
+      "W1_model_to_expert": 0.042860231088214046,
+      "transport_gain": -0.04286023108821399,
+      "base_diversity": 0.30920935600261223,
+      "model_diversity": 0.3129437896350225,
+      "expert_diversity": 0.30920935600261223
+    },
+    "nem-final-nem-aot-shuffled": {
+      "W1_base_to_model": 0.05110663294733191,
+      "W1_base_to_expert": 5.551115123125783e-17,
+      "W1_model_to_expert": 0.05110663294733191,
+      "transport_gain": -0.05110663294733186,
+      "base_diversity": 0.30920935600261223,
+      "model_diversity": 0.32826146485661206,
+      "expert_diversity": 0.30920935600261223
+    },
+    "nem-final-stage2-nem-aot-sft": {
+      "W1_base_to_model": 0.04558544819330949,
+      "W1_base_to_expert": 5.551115123125783e-17,
+      "W1_model_to_expert": 0.04558544819330949,
+      "transport_gain": -0.04558544819330943,
+      "base_diversity": 0.30920935600261223,
+      "model_diversity": 0.30411198272892054,
+      "expert_diversity": 0.30920935600261223
+    },
+    "nem-final-stage3-grpo-ot": {
+      "W1_base_to_model": 0.06460807558783203,
+      "W1_base_to_expert": 5.551115123125783e-17,
+      "W1_model_to_expert": 0.06460807558783203,
+      "transport_gain": -0.06460807558783198,
+      "base_diversity": 0.30920935600261223,
+      "model_diversity": 0.3013556100303808,
+      "expert_diversity": 0.30920935600261223
+    }
+  }
+}

@@ -1,0 +1,28 @@
+{
+ "task": "Equitable partitioning problem",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Equitable partitioning problem",
+  "split": "test",
+  "score": 0.7777777777777778,
+  "instances": 6,
+  "instances_with_a_number": 6,
+  "instances_feasible": 6,
+  "errors": [],
+  "seconds": 9.5,
+  "step": 1
+ },
+ "best": {
+  "task": "Equitable partitioning problem",
+  "split": "test",
+  "score": 1.0,
+  "instances": 6,
+  "instances_with_a_number": 6,
+  "instances_feasible": 6,
+  "errors": [],
+  "seconds": 9.5,
+  "step": 6
+ }
+}

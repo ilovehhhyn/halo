@@ -1,0 +1,32 @@
+{
+ "task": "Aircraft landing",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Aircraft landing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'CpModel' object has no attribute 'NewRealVar'"
+  ],
+  "seconds": 0.8,
+  "step": 1
+ },
+ "best": {
+  "task": "Aircraft landing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 3.0,
+  "step": 6
+ }
+}

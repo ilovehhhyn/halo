@@ -1,0 +1,30 @@
+{
+ "task": "p-median - uncapacitated",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "p-median - uncapacitated",
+  "split": "test",
+  "score": 0.0,
+  "instances": 20,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: '(' was never closed (<string>, line 390)"
+  ],
+  "seconds": 5.6,
+  "step": 1
+ },
+ "best": {
+  "task": "p-median - uncapacitated",
+  "split": "test",
+  "score": 0.9348065877874967,
+  "instances": 20,
+  "instances_with_a_number": 20,
+  "instances_feasible": 20,
+  "errors": [],
+  "seconds": 7.9,
+  "step": 2
+ }
+}

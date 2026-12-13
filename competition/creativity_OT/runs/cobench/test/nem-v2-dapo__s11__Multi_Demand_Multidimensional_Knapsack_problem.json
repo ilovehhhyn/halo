@@ -1,0 +1,33 @@
+{
+ "task": "Multi-Demand Multidimensional Knapsack problem",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Multi-Demand Multidimensional Knapsack problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: COIN_CMD.solve_CBC() got an unexpected keyword argument 'timeLimit'"
+  ],
+  "seconds": 2.8,
+  "step": 1
+ },
+ "best": {
+  "task": "Multi-Demand Multidimensional Knapsack problem",
+  "split": "test",
+  "score": 0.5847854192576549,
+  "instances": 48,
+  "instances_with_a_number": 32,
+  "instances_feasible": 32,
+  "errors": [
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 12718.",
+   "Timeout (10s)"
+  ],
+  "seconds": 22.4,
+  "step": 5
+ }
+}

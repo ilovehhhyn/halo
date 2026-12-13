@@ -1,0 +1,39 @@
+{
+ "task": "Job shop scheduling",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Job shop scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 40,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Job 0 operation 1 starts at 108 but previous operation finishes at 113",
+   "Exception: Job 0 operation 1 starts at 109 but previous operation finishes at 244",
+   "Exception: Job 0 operation 1 starts at 136 but previous operation finishes at 246",
+   "Exception: Job 0 operation 1 starts at 142 but previous operation finishes at 198",
+   "Exception: Job 0 operation 1 starts at 160 but previous operation finishes at 188",
+   "Exception: Job 0 operation 1 starts at 160 but previous operation finishes at 211",
+   "Exception: Job 0 operation 1 starts at 178 but previous operation finishes at 273",
+   "Exception: Job 0 operation 1 starts at 180 but previous operation finishes at 241"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Job shop scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 40,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.2,
+  "step": 6
+ }
+}

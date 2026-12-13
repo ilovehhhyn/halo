@@ -1,0 +1,36 @@
+{
+ "task": "Vehicle routing: period routing",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Vehicle routing: period routing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 5,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Vehicle routing: period routing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 5,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: On day 1: Missing visits for customers such as [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]. ",
+   "Exception: On day 1: Missing visits for customers such as [1, 2, 3, 5, 6, 10, 12, 15, 16, 18]. ",
+   "Exception: On day 1: Missing visits for customers such as [1, 2, 9, 12, 13, 15, 18, 20, 21, 26]. ",
+   "Exception: On day 1: Missing visits for customers such as [1, 4, 6, 7, 8, 9, 11, 13, 14, 16]. ",
+   "Exception: On day 1: Missing visits for customers such as [6, 7, 8, 10, 11, 14, 15, 16, 17, 18]. "
+  ],
+  "seconds": 0.1,
+  "step": 6
+ }
+}

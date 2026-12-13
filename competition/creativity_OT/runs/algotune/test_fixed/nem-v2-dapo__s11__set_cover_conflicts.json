@@ -1,0 +1,12 @@
+{
+ "task": "set_cover_conflicts",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "step": 5,
+ "speedup": 1.0669632304314491,
+ "baseline_time_ms": 31.038508509999993,
+ "optimized_time_ms": 32.29954782000001,
+ "error": null,
+ "split": "test",
+ "seconds": 734.0
+}

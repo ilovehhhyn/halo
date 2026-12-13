@@ -1,0 +1,30 @@
+{
+ "task": "Equitable partitioning problem",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Equitable partitioning problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 6,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 11.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Equitable partitioning problem",
+  "split": "test",
+  "score": 0.8666666666666667,
+  "instances": 6,
+  "instances_with_a_number": 6,
+  "instances_feasible": 6,
+  "errors": [],
+  "seconds": 0.2,
+  "step": 3
+ }
+}

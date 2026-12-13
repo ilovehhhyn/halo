@@ -1,0 +1,33 @@
+{
+ "task": "Euclidean Steiner problem",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Euclidean Steiner problem",
+  "split": "test",
+  "score": 0.09539432788776268,
+  "instances": 48,
+  "instances_with_a_number": 7,
+  "instances_feasible": 6,
+  "errors": [
+   "Exception: Candidate solution for problem violates constraint: candidate_value (2.1778477394949194) > mst_original (2.1778466338652813).",
+   "Timeout (10s)"
+  ],
+  "seconds": 22.4,
+  "step": 1
+ },
+ "best": {
+  "task": "Euclidean Steiner problem",
+  "split": "test",
+  "score": 0.14693275814132914,
+  "instances": 48,
+  "instances_with_a_number": 37,
+  "instances_feasible": 34,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 12.3,
+  "step": 4
+ }
+}

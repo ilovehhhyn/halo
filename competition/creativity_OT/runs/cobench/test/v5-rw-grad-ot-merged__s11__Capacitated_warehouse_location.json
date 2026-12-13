@@ -1,0 +1,32 @@
+{
+ "task": "Capacitated warehouse location",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Capacitated warehouse location",
+  "split": "test",
+  "score": 0.6636490060697278,
+  "instances": 37,
+  "instances_with_a_number": 32,
+  "instances_feasible": 32,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 12.6,
+  "step": 1
+ },
+ "best": {
+  "task": "Capacitated warehouse location",
+  "split": "test",
+  "score": 0.6636490060697278,
+  "instances": 37,
+  "instances_with_a_number": 32,
+  "instances_feasible": 32,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 12.6,
+  "step": 6
+ }
+}

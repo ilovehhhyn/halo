@@ -1,0 +1,30 @@
+{
+ "task": "Packing unequal circles",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal circles",
+  "split": "test",
+  "score": 0.0,
+  "instances": 4,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: '(' was never closed (<string>, line 117)"
+  ],
+  "seconds": 0.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal circles",
+  "split": "test",
+  "score": 0.8295454545454546,
+  "instances": 4,
+  "instances_with_a_number": 4,
+  "instances_feasible": 4,
+  "errors": [],
+  "seconds": 5.8,
+  "step": 4
+ }
+}

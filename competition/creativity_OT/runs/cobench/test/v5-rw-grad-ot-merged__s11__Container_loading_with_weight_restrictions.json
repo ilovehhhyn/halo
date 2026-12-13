@@ -1,0 +1,32 @@
+{
+ "task": "Container loading with weight restrictions",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Container loading with weight restrictions",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.6,
+  "step": 1
+ },
+ "best": {
+  "task": "Container loading with weight restrictions",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'lb'"
+  ],
+  "seconds": 0.2,
+  "step": 6
+ }
+}

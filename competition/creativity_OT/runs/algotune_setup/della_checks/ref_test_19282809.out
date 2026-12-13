@@ -1,0 +1,10 @@
+exit 0 wall 1590 s
+{
+ "speedup": 1.002596039205352,
+ "baseline_time_ms": 107.43297348,
+ "optimized_time_ms": 107.15818307999996,
+ "error": null,
+ "task": "water_filling",
+ "split": "test",
+ "seconds": 1589.1
+}

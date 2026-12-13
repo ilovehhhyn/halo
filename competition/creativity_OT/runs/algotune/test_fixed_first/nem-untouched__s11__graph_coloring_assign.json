@@ -1,0 +1,12 @@
+{
+ "task": "graph_coloring_assign",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "step": 1,
+ "speedup": 0.9620790928150322,
+ "baseline_time_ms": 155.79466872999996,
+ "optimized_time_ms": 164.84768935000002,
+ "error": null,
+ "split": "test",
+ "seconds": 1232.2
+}

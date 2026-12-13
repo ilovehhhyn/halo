@@ -1,0 +1,32 @@
+{
+ "task": "Euclidean Steiner problem",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Euclidean Steiner problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: name '_mst_length_length' is not defined"
+  ],
+  "seconds": 0.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Euclidean Steiner problem",
+  "split": "test",
+  "score": 0.016666666666666666,
+  "instances": 48,
+  "instances_with_a_number": 47,
+  "instances_feasible": 1,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 11.2,
+  "step": 5
+ }
+}

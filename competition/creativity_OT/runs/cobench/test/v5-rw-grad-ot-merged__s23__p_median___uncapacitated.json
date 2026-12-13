@@ -1,0 +1,32 @@
+{
+ "task": "p-median - uncapacitated",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "p-median - uncapacitated",
+  "split": "test",
+  "score": 0.0,
+  "instances": 20,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 9.4,
+  "step": 1
+ },
+ "best": {
+  "task": "p-median - uncapacitated",
+  "split": "test",
+  "score": 0.8380445036462765,
+  "instances": 20,
+  "instances_with_a_number": 17,
+  "instances_feasible": 17,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 18.8,
+  "step": 2
+ }
+}

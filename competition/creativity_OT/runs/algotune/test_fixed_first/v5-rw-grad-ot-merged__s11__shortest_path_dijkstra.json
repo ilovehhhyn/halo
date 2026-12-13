@@ -1,0 +1,12 @@
+{
+ "task": "shortest_path_dijkstra",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "step": 1,
+ "speedup": 0.32197086355399585,
+ "baseline_time_ms": 204.13733132999997,
+ "optimized_time_ms": 634.1067255199999,
+ "error": null,
+ "split": "test",
+ "seconds": 2542.7
+}

@@ -1,0 +1,32 @@
+{
+ "task": "Set covering",
+ "arm": "nem-untouched",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Set covering",
+  "split": "test",
+  "score": 0.855062174167447,
+  "instances": 48,
+  "instances_with_a_number": 43,
+  "instances_feasible": 43,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 106.3,
+  "step": 1
+ },
+ "best": {
+  "task": "Set covering",
+  "split": "test",
+  "score": 0.855062174167447,
+  "instances": 48,
+  "instances_with_a_number": 43,
+  "instances_feasible": 43,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 106.3,
+  "step": 1
+ }
+}

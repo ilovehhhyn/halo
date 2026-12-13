@@ -1,0 +1,33 @@
+{
+ "task": "Set covering",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Set covering",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'VariableExpr' object has no attribute 'SetCostCoefficient'",
+   "Timeout (10s)"
+  ],
+  "seconds": 94.8,
+  "step": 1
+ },
+ "best": {
+  "task": "Set covering",
+  "split": "test",
+  "score": 0.8511013294626922,
+  "instances": 48,
+  "instances_with_a_number": 44,
+  "instances_feasible": 44,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 95.4,
+  "step": 2
+ }
+}

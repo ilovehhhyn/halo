@@ -1,0 +1,28 @@
+{
+ "task": "Assignment problem",
+ "arm": "nem-untouched",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Assignment problem",
+  "split": "test",
+  "score": 1.0,
+  "instances": 8,
+  "instances_with_a_number": 8,
+  "instances_feasible": 8,
+  "errors": [],
+  "seconds": 4.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Assignment problem",
+  "split": "test",
+  "score": 1.0,
+  "instances": 8,
+  "instances_with_a_number": 8,
+  "instances_feasible": 8,
+  "errors": [],
+  "seconds": 4.1,
+  "step": 6
+ }
+}

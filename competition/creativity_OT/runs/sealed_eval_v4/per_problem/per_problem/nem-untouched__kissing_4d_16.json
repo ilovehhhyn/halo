@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "high_dimensional_coding_theory",
+  "direction": "higher",
+  "baseline_score": 0.07612046748871304,
+  "trivial_baseline": 0.5,
+  "sota_reference": 0.75,
+  "mean_best": 0.21741364499247537,
+  "std_best": 0.19981872789660976,
+  "best_of_seeds": 0.5,
+  "mean_gain": 0.14129317750376233,
+  "mean_valid_rate": 0.5,
+  "beats_trivial_rate": 0.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 0.07612046748871304,
+      "net_gain": 0.0,
+      "beats_trivial": false,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "IndexError: index 4 is out of bounds for axis 0 with size 4",
+          "tokens": 1092
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 797
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 926
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.032594989015296116,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1435
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "SyntaxError: invalid syntax",
+          "tokens": 1950
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.07612046748871304,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1467
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 0.07612046748871304,
+      "net_gain": 0.0,
+      "beats_trivial": false,
+      "valid_rate": 0.3333333333333333,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "AttributeError: module 'numpy' has no attribute 'randomn'. Did you mean: 'random'?",
+          "tokens": 777
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: matmul: Input operand 1 has a mismatch in its core dimension 0, with gufunc signature (n?,k),(k,m?)->(n?,m?) (size 4 is different from 3)",
+          "tokens": 1064
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: cannot reshape array of size 256 into shape (16,4)",
+          "tokens": 890
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 2.8708256771814433e-08,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 643
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Each vector must be 4D",
+          "tokens": 881
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": -2.220446049250313e-16,
+          "best_so_far": 0.07612046748871304,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 857
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 0.5,
+      "net_gain": 0.42387953251128696,
+      "beats_trivial": false,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.5,
+          "best_so_far": 0.5,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1400
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.5,
+          "best_so_far": 0.5,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 2200
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.5,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 16 4D unit vectors, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.4999999999999998,
+          "best_so_far": 0.5,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1070
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.5,
+          "best_so_far": 0.5,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1469
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.5,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: bad operand type for unary -: 'tuple'",
+          "tokens": 1189
+        }
+      ]
+    }
+  ]
+}

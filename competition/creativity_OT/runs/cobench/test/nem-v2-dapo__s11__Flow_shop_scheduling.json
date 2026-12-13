@@ -1,0 +1,28 @@
+{
+ "task": "Flow shop scheduling",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Flow shop scheduling",
+  "split": "test",
+  "score": 0.8947118132509452,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 12.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Flow shop scheduling",
+  "split": "test",
+  "score": 0.8947118132509452,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 12.2,
+  "step": 1
+ }
+}

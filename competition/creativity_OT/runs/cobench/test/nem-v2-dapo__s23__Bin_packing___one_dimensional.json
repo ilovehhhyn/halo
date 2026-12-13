@@ -1,0 +1,30 @@
+{
+ "task": "Bin packing - one-dimensional",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Bin packing - one-dimensional",
+  "split": "test",
+  "score": 0.18996591511541727,
+  "instances": 48,
+  "instances_with_a_number": 14,
+  "instances_feasible": 10,
+  "errors": [
+   "Exception: list index out of range"
+  ],
+  "seconds": 0.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Bin packing - one-dimensional",
+  "split": "test",
+  "score": 0.8385696247868366,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 43,
+  "errors": [],
+  "seconds": 0.5,
+  "step": 5
+ }
+}

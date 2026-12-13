@@ -1,0 +1,32 @@
+{
+ "task": "Packing unequal rectangles and squares area",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal rectangles and squares area",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'CpModel' object has no attribute 'NewVar'"
+  ],
+  "seconds": 0.6,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal rectangles and squares area",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'CpModel' object has no attribute 'NewVar'"
+  ],
+  "seconds": 0.4,
+  "step": 6
+ }
+}

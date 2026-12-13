@@ -1,0 +1,30 @@
+{
+ "task": "Open shop scheduling",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Open shop scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 30,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'CpModel' object has no attribute 'Not'"
+  ],
+  "seconds": 0.9,
+  "step": 1
+ },
+ "best": {
+  "task": "Open shop scheduling",
+  "split": "test",
+  "score": 0.9930284498507208,
+  "instances": 30,
+  "instances_with_a_number": 30,
+  "instances_feasible": 30,
+  "errors": [],
+  "seconds": 1.7,
+  "step": 6
+ }
+}

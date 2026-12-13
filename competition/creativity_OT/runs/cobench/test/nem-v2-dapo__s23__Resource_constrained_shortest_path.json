@@ -1,0 +1,32 @@
+{
+ "task": "Resource constrained shortest path",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Resource constrained shortest path",
+  "split": "test",
+  "score": 0.7508899529136808,
+  "instances": 12,
+  "instances_with_a_number": 11,
+  "instances_feasible": 11,
+  "errors": [
+   "Exception: Invalid solution: no valid arc from vertex 1 to vertex 200."
+  ],
+  "seconds": 1.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Resource constrained shortest path",
+  "split": "test",
+  "score": 0.7508899529136808,
+  "instances": 12,
+  "instances_with_a_number": 11,
+  "instances_feasible": 11,
+  "errors": [
+   "Exception: Invalid solution: no valid arc from vertex 1 to vertex 200."
+  ],
+  "seconds": 0.8,
+  "step": 5
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "Aircraft landing",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Aircraft landing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'CpModel' object has no attribute 'new_var'"
+  ],
+  "seconds": 0.7,
+  "step": 1
+ },
+ "best": {
+  "task": "Aircraft landing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: unterminated triple-quoted string literal (detected at line 375) (<string>, line 374)"
+  ],
+  "seconds": 0.3,
+  "step": 6
+ }
+}

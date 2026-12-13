@@ -1,0 +1,12 @@
+{
+ "task": "set_cover_conflicts",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "step": 4,
+ "speedup": 1.167546927133671,
+ "baseline_time_ms": 31.038508509999993,
+ "optimized_time_ms": 27.22740886000001,
+ "error": null,
+ "split": "test",
+ "seconds": 716.3
+}

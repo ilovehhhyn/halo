@@ -1,0 +1,32 @@
+{
+ "task": "Open shop scheduling",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Open shop scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 30,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'CpModel' object has no attribute 'new_interval_variable'"
+  ],
+  "seconds": 1.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Open shop scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 30,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'CpModel' object has no attribute 'new_interval_variable'"
+  ],
+  "seconds": 0.8,
+  "step": 6
+ }
+}

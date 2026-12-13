@@ -1,0 +1,28 @@
+{
+ "task": "Capacitated warehouse location",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Capacitated warehouse location",
+  "split": "test",
+  "score": 0.6643287566687182,
+  "instances": 37,
+  "instances_with_a_number": 37,
+  "instances_feasible": 37,
+  "errors": [],
+  "seconds": 3.8,
+  "step": 1
+ },
+ "best": {
+  "task": "Capacitated warehouse location",
+  "split": "test",
+  "score": 0.6643287566687182,
+  "instances": 37,
+  "instances_with_a_number": 37,
+  "instances_feasible": 37,
+  "errors": [],
+  "seconds": 5.2,
+  "step": 6
+ }
+}

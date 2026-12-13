@@ -1,0 +1,32 @@
+{
+ "task": "Euclidean Steiner problem",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Euclidean Steiner problem",
+  "split": "test",
+  "score": 0.08209768736412133,
+  "instances": 48,
+  "instances_with_a_number": 8,
+  "instances_feasible": 6,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 22.3,
+  "step": 1
+ },
+ "best": {
+  "task": "Euclidean Steiner problem",
+  "split": "test",
+  "score": 0.12325792638063753,
+  "instances": 48,
+  "instances_with_a_number": 12,
+  "instances_feasible": 9,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 22.4,
+  "step": 5
+ }
+}

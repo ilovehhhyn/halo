@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "signal_processing_statistical_physics",
+  "direction": "higher",
+  "baseline_score": 0.06377551020408163,
+  "trivial_baseline": 2.5,
+  "sota_reference": 8.68,
+  "mean_best": 4.074025443510737,
+  "std_best": 0.37653766213394296,
+  "best_of_seeds": 4.595588235294118,
+  "mean_gain": 4.010249933306656,
+  "mean_valid_rate": 0.5555555555555555,
+  "beats_trivial_rate": 1.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 3.7202380952380953,
+      "net_gain": 3.6564625850340136,
+      "beats_trivial": true,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.13241525423728814,
+          "best_so_far": 0.13241525423728814,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1278
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 3.7202380952380953,
+          "best_so_far": 3.7202380952380953,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1563
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.7202380952380953,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 1460
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.7202380952380953,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "IndexError: index 30 is out of bounds for axis 0 with size 30",
+          "tokens": 1408
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.7202380952380953,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected length 25, got 24",
+          "tokens": 1483
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 3.125,
+          "best_so_far": 3.7202380952380953,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 2097
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 3.90625,
+      "net_gain": 3.842474489795918,
+      "beats_trivial": true,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.06377551020408163,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: All entries must be -1 or +1",
+          "tokens": 1015
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.06377551020408163,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "UnboundLocalError: cannot access local variable 'k' where it is not associated with a value",
+          "tokens": 872
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 3.90625,
+          "best_so_far": 3.90625,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1147
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 3.7202380952380953,
+          "best_so_far": 3.90625,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1504
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 1.7755681818181819,
+          "best_so_far": 3.90625,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 950
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.9765625,
+          "best_so_far": 3.90625,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1123
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 4.595588235294118,
+      "net_gain": 4.531812725090036,
+      "beats_trivial": true,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.06377551020408163,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: matmul: Input operand 0 does not have enough dimensions (has 0, gufunc core with signature (n?,k),(k,m?)->(n?,m?) requires 1)",
+          "tokens": 1053
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 4.595588235294118,
+          "best_so_far": 4.595588235294118,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1540
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 3.2552083333333335,
+          "best_so_far": 4.595588235294118,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1385
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 4.595588235294118,
+          "best_so_far": 4.595588235294118,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1607
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.595588235294118,
+          "improved": false,
+          "err_cat": "import_or_name",
+          "error": "NameError: name 'x' is not defined",
+          "tokens": 2560
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.595588235294118,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "SyntaxError: expected ':'",
+          "tokens": 2560
+        }
+      ]
+    }
+  ]
+}

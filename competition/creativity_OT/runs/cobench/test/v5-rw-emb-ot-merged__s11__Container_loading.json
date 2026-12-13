@@ -1,0 +1,32 @@
+{
+ "task": "Container loading",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Container loading",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Container loading",
+  "split": "test",
+  "score": 0.21874060950316151,
+  "instances": 48,
+  "instances_with_a_number": 43,
+  "instances_feasible": 37,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 21.7,
+  "step": 2
+ }
+}

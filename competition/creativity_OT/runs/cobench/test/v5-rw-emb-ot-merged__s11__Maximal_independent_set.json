@@ -1,0 +1,37 @@
+{
+ "task": "Maximal independent set",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Maximal independent set",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: <generator object _local_search.<locals>.<genexpr> at 0x14f8d4a3e080>",
+   "Exception: <generator object _local_search.<locals>.<genexpr> at 0x14f8d4a3e140>",
+   "Exception: <generator object _local_search.<locals>.<genexpr> at 0x14f8d4a3e2c0>",
+   "Exception: <generator object _local_search.<locals>.<genexpr> at 0x14f8d4a3e500>",
+   "Exception: <generator object _local_search.<locals>.<genexpr> at 0x14f8d4a3e5c0>",
+   "Exception: <generator object _local_search.<locals>.<genexpr> at 0x14f8d4a3e680>",
+   "Exception: <generator object _local_search.<locals>.<genexpr> at 0x14f8d4a3e740>",
+   "Exception: <generator object _local_search.<locals>.<genexpr> at 0x14f8d4a3e8c0>"
+  ],
+  "seconds": 512.9,
+  "step": 1
+ },
+ "best": {
+  "task": "Maximal independent set",
+  "split": "test",
+  "score": 0.8663175053455044,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 505.7,
+  "step": 3
+ }
+}

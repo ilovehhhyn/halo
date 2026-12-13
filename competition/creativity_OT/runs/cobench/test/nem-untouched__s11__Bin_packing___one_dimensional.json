@@ -1,0 +1,30 @@
+{
+ "task": "Bin packing - one-dimensional",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Bin packing - one-dimensional",
+  "split": "test",
+  "score": 0.2632125436607966,
+  "instances": 48,
+  "instances_with_a_number": 14,
+  "instances_feasible": 14,
+  "errors": [
+   "Exception: list index out of range"
+  ],
+  "seconds": 9.7,
+  "step": 1
+ },
+ "best": {
+  "task": "Bin packing - one-dimensional",
+  "split": "test",
+  "score": 0.9299321953612015,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 18.3,
+  "step": 2
+ }
+}

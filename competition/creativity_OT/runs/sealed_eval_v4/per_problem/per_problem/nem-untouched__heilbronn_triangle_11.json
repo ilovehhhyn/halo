@@ -1,0 +1,223 @@
+{
+  "suite": "legacy_sealed",
+  "domain": "discrete_geometry",
+  "direction": "higher",
+  "baseline_score": 0.00020804571430852598,
+  "trivial_baseline": 0.015,
+  "sota_reference": 0.0365,
+  "mean_best": 0.005324914137082128,
+  "std_best": 0.0038152164060679967,
+  "best_of_seeds": 0.009365595796000006,
+  "mean_gain": 0.005116868422773602,
+  "mean_valid_rate": 0.7222222222222222,
+  "beats_trivial_rate": 0.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 0.006401100900937852,
+      "net_gain": 0.006193055186629326,
+      "beats_trivial": false,
+      "valid_rate": 1.0,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1161
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.001006762384073167,
+          "best_so_far": 0.001006762384073167,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 893
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.006401100900937852,
+          "best_so_far": 0.006401100900937852,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1186
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 8.888511106278259e-05,
+          "best_so_far": 0.006401100900937852,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1298
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.005662215196459479,
+          "best_so_far": 0.006401100900937852,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1418
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.0020231937344181022,
+          "best_so_far": 0.006401100900937852,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1455
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 0.00020804571430852598,
+      "net_gain": 0.0,
+      "beats_trivial": false,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: cannot unpack non-iterable float object",
+          "tokens": 976
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 11 points, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1563
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1866
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1388
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: 'float' object cannot be interpreted as an integer",
+          "tokens": 1162
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 0.009365595796000006,
+      "net_gain": 0.00915755008169148,
+      "beats_trivial": false,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "UnboundLocalError: cannot access local variable 'random' where it is not associated with a value",
+          "tokens": 2560
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 1.0373711980572742e-12,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1288
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.00020804571430852598,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "UnboundLocalError: cannot access local variable 'i' where it is not associated with a value",
+          "tokens": 1481
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.005356388684500002,
+          "best_so_far": 0.005356388684500002,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 2348
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.00588669404400001,
+          "best_so_far": 0.00588669404400001,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1205
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 0.009365595796000006,
+          "best_so_far": 0.009365595796000006,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 2396
+        }
+      ]
+    }
+  ]
+}

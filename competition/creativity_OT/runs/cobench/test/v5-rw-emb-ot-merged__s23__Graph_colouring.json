@@ -1,0 +1,32 @@
+{
+ "task": "Graph colouring",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Graph colouring",
+  "split": "test",
+  "score": 0.15047464881474978,
+  "instances": 15,
+  "instances_with_a_number": 10,
+  "instances_feasible": 10,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 12.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Graph colouring",
+  "split": "test",
+  "score": 0.6792854149303715,
+  "instances": 15,
+  "instances_with_a_number": 13,
+  "instances_feasible": 13,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 12.1,
+  "step": 6
+ }
+}

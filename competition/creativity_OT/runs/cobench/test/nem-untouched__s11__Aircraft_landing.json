@@ -1,0 +1,39 @@
+{
+ "task": "Aircraft landing",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Aircraft landing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.8,
+  "step": 1
+ },
+ "best": {
+  "task": "Aircraft landing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Separation violation on runway 1: Plane 1 lands at 0.0 and Plane 2 at 79.0 (required gap: 96.0).",
+   "Exception: Separation violation on runway 1: Plane 1 lands at 1157.0 and Plane 4 at 1181.0 (required gap: 68.0).",
+   "Exception: Separation violation on runway 1: Plane 1 lands at 155.0 and Plane 13 at 161.0 (required gap: 15.0).",
+   "Exception: Separation violation on runway 1: Plane 1 lands at 92.0 and Plane 2 at 93.0 (required gap: 8.0).",
+   "Exception: Separation violation on runway 1: Plane 2 lands at 1359.0 and Plane 4 at 1417.0 (required gap: 135.0).",
+   "Exception: Separation violation on runway 1: Plane 2 lands at 137.0 and Plane 3 at 271.0 (required gap: 200.0).",
+   "Exception: Separation violation on runway 1: Plane 3 lands at 1378.0 and Plane 8 at 1401.0 (required gap: 68.0).",
+   "Exception: Separation violation on runway 1: Plane 3 lands at 160.0 and Plane 19 at 160.0 (required gap: 15.0)."
+  ],
+  "seconds": 11.5,
+  "step": 6
+ }
+}

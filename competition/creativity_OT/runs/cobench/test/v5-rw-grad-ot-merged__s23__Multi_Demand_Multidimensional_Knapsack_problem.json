@@ -1,0 +1,39 @@
+{
+ "task": "Multi-Demand Multidimensional Knapsack problem",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Multi-Demand Multidimensional Knapsack problem",
+  "split": "test",
+  "score": 0.01167748624994962,
+  "instances": 48,
+  "instances_with_a_number": 1,
+  "instances_feasible": 1,
+  "errors": [
+   "Exception: <= Constraint 1 violated: computed sum 12476 exceeds RHS 12201.",
+   "Exception: <= Constraint 1 violated: computed sum 13008 exceeds RHS 12841.",
+   "Exception: <= Constraint 1 violated: computed sum 13160 exceeds RHS 12841.",
+   "Exception: <= Constraint 1 violated: computed sum 13517 exceeds RHS 13462.",
+   "Exception: <= Constraint 1 violated: computed sum 29700 exceeds RHS 29562.",
+   "Exception: <= Constraint 1 violated: computed sum 29716 exceeds RHS 29461.",
+   "Exception: <= Constraint 1 violated: computed sum 29795 exceeds RHS 29562.",
+   "Exception: <= Constraint 1 violated: computed sum 32000 exceeds RHS 31985."
+  ],
+  "seconds": 12.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Multi-Demand Multidimensional Knapsack problem",
+  "split": "test",
+  "score": 0.14449462140050448,
+  "instances": 48,
+  "instances_with_a_number": 11,
+  "instances_feasible": 11,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 23.0,
+  "step": 4
+ }
+}

@@ -1,0 +1,35 @@
+{
+ "task": "Multi-Demand Multidimensional Knapsack problem",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Multi-Demand Multidimensional Knapsack problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'",
+   "Exception: type object 'LpVariable' has no attribute 'dsList'"
+  ],
+  "seconds": 2.5,
+  "step": 1
+ },
+ "best": {
+  "task": "Multi-Demand Multidimensional Knapsack problem",
+  "split": "test",
+  "score": 0.6743379594251927,
+  "instances": 48,
+  "instances_with_a_number": 34,
+  "instances_feasible": 34,
+  "errors": [
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 12718.",
+   "Exception: >= Constraint 1 violated: computed sum 0 is less than RHS 31464.",
+   "Timeout (10s)"
+  ],
+  "seconds": 19.4,
+  "step": 6
+ }
+}

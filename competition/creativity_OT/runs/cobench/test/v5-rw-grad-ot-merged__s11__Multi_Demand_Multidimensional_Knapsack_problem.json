@@ -1,0 +1,32 @@
+{
+ "task": "Multi-Demand Multidimensional Knapsack problem",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Multi-Demand Multidimensional Knapsack problem",
+  "split": "test",
+  "score": 0.10924683374345329,
+  "instances": 48,
+  "instances_with_a_number": 6,
+  "instances_feasible": 6,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 23.3,
+  "step": 1
+ },
+ "best": {
+  "task": "Multi-Demand Multidimensional Knapsack problem",
+  "split": "test",
+  "score": 0.10924683374345329,
+  "instances": 48,
+  "instances_with_a_number": 6,
+  "instances_feasible": 6,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 23.3,
+  "step": 1
+ }
+}

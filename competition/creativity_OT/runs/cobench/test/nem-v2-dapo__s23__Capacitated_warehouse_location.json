@@ -1,0 +1,33 @@
+{
+ "task": "Capacitated warehouse location",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Capacitated warehouse location",
+  "split": "test",
+  "score": 0.0,
+  "instances": 37,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'Solver' object has no attribute 'ContinuousVar'"
+  ],
+  "seconds": 2.3,
+  "step": 1
+ },
+ "best": {
+  "task": "Capacitated warehouse location",
+  "split": "test",
+  "score": 0.0,
+  "instances": 37,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'",
+   "Exception: 'Solver' object has no attribute 'MakeBoolVar'"
+  ],
+  "seconds": 2.3,
+  "step": 6
+ }
+}

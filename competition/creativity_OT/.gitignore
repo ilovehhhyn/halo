@@ -1,0 +1,27 @@
+__pycache__/
+.pytest_cache/
+# Cell files of the 22-action runs are large and reproducible from seeds; tables.npz holds their gains.
+runs/targets-*/selection.jsonl
+runs/targets-*/replay.jsonl
+# Parents of the extra label runs are reproducible from their seeds.
+runs/targets-[5-8]*/parents.json
+runs/rounds-dev-all-*/second.jsonl
+runs/rounds-1[34]*/second.jsonl
+runs/rounds-1[34]*/incumbents.json
+runs/rounds-1[34]*/first.jsonl
+traces/
+runs/rounds-verify-*/second.jsonl
+runs/rounds-verify-*/incumbents.json
+runs/rounds-verify-*/first.jsonl
+runs/rounds-pairs-*/second.jsonl
+runs/rounds-pairs-*/incumbents.json
+runs/rounds-pairs-*/first.jsonl
+runs/model/pairs/train-pairs.jsonl
+runs/model/pairs/train-audit.jsonl
+runs/model/menu4/train-pairs.jsonl
+runs/model/menu4/train-audit.jsonl
+runs/rounds-sealed-*/second.jsonl
+runs/rounds-sealed-*/incumbents.json
+runs/rounds-sealed-*/first.jsonl
+runs/rounds-sealed-*/parents.json
+trajectories/out/

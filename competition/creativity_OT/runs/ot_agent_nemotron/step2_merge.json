@@ -1,0 +1,7 @@
+{
+  "base": "nem-stage1-sft-merged",
+  "adapter": "nem-aot-sft/checkpoint-140",
+  "merged_to": "nem-stage2-merged",
+  "max_logit_diff": 0.765625,
+  "elapsed_seconds": 111.846820232
+}

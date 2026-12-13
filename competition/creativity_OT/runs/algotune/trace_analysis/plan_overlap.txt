@@ -1,0 +1,5 @@
+base vs nem-v2-dapo: step-1 plan word overlap, same task 0.25; different tasks (control) 0.10; steps 2-5 same task 0.19
+base vs v5-rw-emb-ot-merged: step-1 plan word overlap, same task 0.27; different tasks (control) 0.10; steps 2-5 same task 0.20
+nem-untouched: overlap of later plans with its own step-1 plan 0.20
+nem-v2-dapo: overlap of later plans with its own step-1 plan 0.20
+v5-rw-emb-ot-merged: overlap of later plans with its own step-1 plan 0.20

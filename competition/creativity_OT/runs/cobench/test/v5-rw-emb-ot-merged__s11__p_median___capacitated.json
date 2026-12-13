@@ -1,0 +1,32 @@
+{
+ "task": "p-median - capacitated",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "p-median - capacitated",
+  "split": "test",
+  "score": 0.0,
+  "instances": 10,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected an indented block after 'if' statement on line 458 (<string>, line 464)"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "p-median - capacitated",
+  "split": "test",
+  "score": 0.32858366963406477,
+  "instances": 10,
+  "instances_with_a_number": 4,
+  "instances_feasible": 4,
+  "errors": [
+   "Exception: The solution must contain exactly 10 medians; found 9."
+  ],
+  "seconds": 0.1,
+  "step": 5
+ }
+}

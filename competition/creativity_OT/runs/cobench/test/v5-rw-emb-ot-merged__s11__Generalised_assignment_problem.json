@@ -1,0 +1,32 @@
+{
+ "task": "Generalised assignment problem",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Generalised assignment problem",
+  "split": "test",
+  "score": 0.8328252295060095,
+  "instances": 48,
+  "instances_with_a_number": 46,
+  "instances_feasible": 46,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 11.7,
+  "step": 1
+ },
+ "best": {
+  "task": "Generalised assignment problem",
+  "split": "test",
+  "score": 0.8328252295060095,
+  "instances": 48,
+  "instances_with_a_number": 46,
+  "instances_feasible": 46,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 11.7,
+  "step": 1
+ }
+}

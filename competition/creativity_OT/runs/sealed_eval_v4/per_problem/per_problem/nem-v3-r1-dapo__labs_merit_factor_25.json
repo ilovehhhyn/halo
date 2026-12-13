@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "signal_processing_statistical_physics",
+  "direction": "higher",
+  "baseline_score": 0.06377551020408163,
+  "trivial_baseline": 2.5,
+  "sota_reference": 8.68,
+  "mean_best": 4.422949735449735,
+  "std_best": 0.6103184135347799,
+  "best_of_seeds": 5.208333333333333,
+  "mean_gain": 4.359174225245654,
+  "mean_valid_rate": 0.7777777777777777,
+  "beats_trivial_rate": 1.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 4.340277777777778,
+      "net_gain": 4.276502267573696,
+      "beats_trivial": true,
+      "valid_rate": 1.0,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.3324468085106383,
+          "best_so_far": 0.3324468085106383,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 537
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 3.7202380952380953,
+          "best_so_far": 3.7202380952380953,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 848
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 3.90625,
+          "best_so_far": 3.90625,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1822
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 4.340277777777778,
+          "best_so_far": 4.340277777777778,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 889
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 2.170138888888889,
+          "best_so_far": 4.340277777777778,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1906
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 4.1118421052631575,
+          "best_so_far": 4.340277777777778,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 903
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 3.7202380952380953,
+      "net_gain": 3.6564625850340136,
+      "beats_trivial": true,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 1.953125,
+          "best_so_far": 1.953125,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 817
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 3.7202380952380953,
+          "best_so_far": 3.7202380952380953,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1929
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 2.7901785714285716,
+          "best_so_far": 3.7202380952380953,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1918
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.7202380952380953,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 1215
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.7202380952380953,
+          "improved": false,
+          "err_cat": "no_python_block",
+          "error": "no_python_block",
+          "tokens": 321
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 2.297794117647059,
+          "best_so_far": 3.7202380952380953,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1251
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 5.208333333333333,
+      "net_gain": 5.144557823129252,
+      "beats_trivial": true,
+      "valid_rate": 0.6666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.06377551020408163,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "AssertionError: Invalid sequence",
+          "tokens": 1073
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 0.625,
+          "best_so_far": 0.625,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 823
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 4.8828125,
+          "best_so_far": 4.8828125,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 712
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 5.208333333333333,
+          "best_so_far": 5.208333333333333,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1201
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 5.208333333333333,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "IndentationError: expected an indented block after 'if' statement on line 108",
+          "tokens": 2232
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 3.90625,
+          "best_so_far": 5.208333333333333,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1259
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+ "task": "Packing unequal circles",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal circles",
+  "split": "test",
+  "score": 0.0,
+  "instances": 4,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.8,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal circles",
+  "split": "test",
+  "score": 0.75,
+  "instances": 4,
+  "instances_with_a_number": 3,
+  "instances_feasible": 3,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 11.1,
+  "step": 3
+ }
+}

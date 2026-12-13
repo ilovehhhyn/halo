@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "spherical_coding_theory",
+  "direction": "higher",
+  "baseline_score": 0.4450418679126279,
+  "trivial_baseline": 0.9,
+  "sota_reference": 1.007,
+  "mean_best": 0.6800598953940017,
+  "std_best": 0.11892632849355847,
+  "best_of_seeds": 0.8464604315741927,
+  "mean_gain": 0.2350180274813738,
+  "mean_valid_rate": 0.3333333333333333,
+  "beats_trivial_rate": 0.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 0.8464604315741927,
+      "net_gain": 0.4014185636615648,
+      "beats_trivial": false,
+      "valid_rate": 0.3333333333333333,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.4450418679126279,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: cannot reshape array of size 18 into shape (14,3)",
+          "tokens": 1279
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.4450418679126279,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "SyntaxError: invalid character '\u00b1' (U+00B1)",
+          "tokens": 1003
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.8464604315741927,
+          "best_so_far": 0.8464604315741927,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1983
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.8464604315741927,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 1079
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 0.8115822978950199,
+          "best_so_far": 0.8464604315741927,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1885
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.8464604315741927,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: operands could not be broadcast together with shapes (14,3) (14,)",
+          "tokens": 1202
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 0.6180339887498948,
+      "net_gain": 0.1729921208372669,
+      "beats_trivial": false,
+      "valid_rate": 0.16666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.4450418679126279,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: operands could not be broadcast together with shapes (39,) (42,)",
+          "tokens": 1153
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.4450418679126279,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 14 3D unit vectors, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.6180339887498948,
+          "best_so_far": 0.6180339887498948,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1109
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.6180339887498948,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "SyntaxError: closing parenthesis ')' does not match opening parenthesis '[' on line 36",
+          "tokens": 1183
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.6180339887498948,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 852
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.6180339887498948,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: The user-provided objective function must return a scalar value.",
+          "tokens": 1537
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 0.5756852658579176,
+      "net_gain": 0.13064339794528967,
+      "beats_trivial": false,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.10382780581998619,
+          "best_so_far": 0.4450418679126279,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 837
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.4450418679126279,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 760
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.5756852658579176,
+          "best_so_far": 0.5756852658579176,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 601
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 0.5756852658579176,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1140
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.5756852658579176,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: cannot reshape array of size 1764 into shape (14,3)",
+          "tokens": 1324
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 0.5756852658579176,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "SyntaxError: invalid syntax",
+          "tokens": 2560
+        }
+      ]
+    }
+  ]
+}

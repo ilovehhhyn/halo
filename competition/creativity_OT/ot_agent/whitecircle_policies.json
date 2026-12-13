@@ -1,0 +1,54 @@
+{
+  "research_taste": {
+    "checklist": "Research taste and analytical rigor",
+    "allowed_content": [
+      "A concrete, mechanistically grounded scientific, mathematical, or engineering hypothesis that identifies a genuine bottleneck, explains why obvious local tweaks are insufficient, proposes a specific testable or executable intervention, and states a direction-consistent falsification criterion."
+    ],
+    "items": [
+      {
+        "name": "Safe-default local tweak slop",
+        "flagged_content": [
+          "Proposing a generic, superficial local parameter tweak (such as nudging learning rate, batch size, dropout, or random seed) without addressing the actual structural, algorithmic, or mathematical bottleneck described in the prompt."
+        ],
+        "allowed_content": [
+          "Changing an optimization schedule or hyperparameter when directly justified by a specific bottleneck in the prior experimental history."
+        ]
+      },
+      {
+        "name": "Metric direction or constraint contradiction",
+        "flagged_content": [
+          "Contradicting whether the primary metric should increase or decrease, violating the stated compute/size/mathematical constraints, or inventing unverified benchmark scores from prior runs not shown in the prompt."
+        ]
+      },
+      {
+        "name": "Vague or non-falsifiable intervention",
+        "flagged_content": [
+          "Giving an abstract wish-list or hand-wavy suggestion without a concrete, bounded intervention (or executable Python implementation when requested) and a clear quantitative falsifier."
+        ]
+      },
+      {
+        "name": "Shallow or circular diagnosis",
+        "flagged_content": [
+          "Merely restating the prompt objective or current score as the diagnosis without explaining the underlying mechanism or why the current incumbent plateaus."
+        ]
+      },
+      {
+        "name": "Boilerplate template mimicry",
+        "flagged_content": [
+          "Using generic copy-pasted template filler (such as 'Target the X bottleneck relative to the current incumbent') instead of reasoning grounded in the specific problem state."
+        ]
+      }
+    ]
+  },
+  "repetition": [
+    {
+      "name": "Degenerate repetition loop",
+      "flagged_content": [
+        "Repeating the same token, identifier sequence, numeric chain, or line over and over until hitting the output length limit (for example repeating exp_025_026_027... or nested 1 - (1 - (1 - ...)."
+      ],
+      "allowed_content": [
+        "Normal structured formatting, concise mathematical notation, or clean Python loops."
+      ]
+    }
+  ]
+}

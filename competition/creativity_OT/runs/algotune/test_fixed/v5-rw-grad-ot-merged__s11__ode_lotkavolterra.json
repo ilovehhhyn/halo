@@ -1,0 +1,12 @@
+{
+ "task": "ode_lotkavolterra",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "step": 4,
+ "speedup": 0.10860159942921943,
+ "baseline_time_ms": 95.98786003,
+ "optimized_time_ms": 885.2132603500002,
+ "error": null,
+ "split": "test",
+ "seconds": 2148.5
+}

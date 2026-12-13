@@ -1,0 +1,50 @@
+model_name_or_path: nvidia/NVIDIA-Nemotron-3.5-Lightning-30B-A3B-BF16
+dtype: bfloat16
+dataset:
+- /mnt/halo/creativity/ot_agent_nemotron/data/nem-stage1-sft
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules:
+- q_proj
+- k_proj
+- v_proj
+- o_proj
+- in_proj
+- out_proj
+bf16: true
+pad_token: <unk>
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+lr_scheduler_type: cosine
+optim: adamw_torch
+weight_decay: 0.01
+max_grad_norm: 1.0
+eval_strategy: 'no'
+save_strategy: epoch
+save_only_model: true
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 0
+dataset_num_proc: 1
+seed: 11
+data_seed: 11
+output_dir: /mnt/halo/creativity/ot_agent_nemotron/checkpoints/nem-stage1-sft
+moe_balancing: bias_update
+max_length: 2560
+conversation_field: messages
+assistant_message_template: '<|im_start|>assistant
+
+  '
+train_on_completions_only: true
+packing: false
+padding_free: false
+num_train_epochs: 1
+learning_rate: 2.5e-05
+warmup_steps: 5

@@ -1,0 +1,32 @@
+{
+ "task": "Common due date scheduling",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Common due date scheduling",
+  "split": "test",
+  "score": 0.13341761890365134,
+  "instances": 48,
+  "instances_with_a_number": 7,
+  "instances_feasible": 7,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 2.9,
+  "step": 1
+ },
+ "best": {
+  "task": "Common due date scheduling",
+  "split": "test",
+  "score": 0.27223957510820523,
+  "instances": 48,
+  "instances_with_a_number": 14,
+  "instances_feasible": 14,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 22.3,
+  "step": 2
+ }
+}

@@ -1,0 +1,32 @@
+{
+ "task": "Packing unequal rectangles and squares",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal rectangles and squares",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: cannot access local variable 'i' where it is not associated with a value"
+  ],
+  "seconds": 0.4,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal rectangles and squares",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: name 'can_place' is not defined"
+  ],
+  "seconds": 0.6,
+  "step": 6
+ }
+}

@@ -1,0 +1,8 @@
+{
+ "task": "lyapunov_stability",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "step": 1,
+ "speedup": null,
+ "error": "no_solver_class"
+}

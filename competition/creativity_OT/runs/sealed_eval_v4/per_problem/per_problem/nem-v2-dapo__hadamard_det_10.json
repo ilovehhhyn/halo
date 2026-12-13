@@ -1,0 +1,223 @@
+{
+  "suite": "unseen_zero_overlap",
+  "domain": "matrix_theory",
+  "direction": "higher",
+  "baseline_score": 3.612465963953142,
+  "trivial_baseline": 5.0,
+  "sota_reference": 6.1687,
+  "mean_best": 4.867638343527036,
+  "std_best": 0.0,
+  "best_of_seeds": 4.867638343527036,
+  "mean_gain": 1.2551723795738936,
+  "mean_valid_rate": 0.7222222222222223,
+  "beats_trivial_rate": 0.0,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 4.867638343527036,
+      "net_gain": 1.2551723795738936,
+      "beats_trivial": false,
+      "valid_rate": 0.8333333333333334,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 3.612465963953142,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1105
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 4.5154631883732685,
+          "best_so_far": 4.5154631883732685,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1101
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 4.5154631883732685,
+          "best_so_far": 4.5154631883732685,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 996
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.5154631883732685,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: setting an array element with a sequence. The requested array has an inhomogeneous shape after 1 dimensions. The detected shape was (16,) + inhomogeneous part.",
+          "tokens": 2015
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 4.5154631883732685,
+          "best_so_far": 4.5154631883732685,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 949
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 4.867638343527036,
+          "best_so_far": 4.867638343527036,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1214
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 4.867638343527036,
+      "net_gain": 1.2551723795738936,
+      "beats_trivial": false,
+      "valid_rate": 0.5,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 3.612465963953142,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Expected 10x10 matrix, got NoneType",
+          "tokens": 2560
+        },
+        {
+          "step": 2,
+          "valid": true,
+          "score": 4.5154631883732685,
+          "best_so_far": 4.5154631883732685,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 680
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 0.0,
+          "best_so_far": 4.5154631883732685,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1851
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.5154631883732685,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "ValueError: n must be a positive integer, and n must be a power of 2",
+          "tokens": 632
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 4.867638343527036,
+          "best_so_far": 4.867638343527036,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 792
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.867638343527036,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Row 0 contains entry outside {-1, +1}",
+          "tokens": 950
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 4.867638343527036,
+      "net_gain": 1.2551723795738936,
+      "beats_trivial": false,
+      "valid_rate": 0.8333333333333334,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 4.31135115757134,
+          "best_so_far": 4.31135115757134,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1316
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 4.31135115757134,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: unsupported operand type(s) for &: 'tuple' and 'int'",
+          "tokens": 1305
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 4.867638343527036,
+          "best_so_far": 4.867638343527036,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 2402
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 4.867638343527036,
+          "best_so_far": 4.867638343527036,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1700
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 4.806186759782153,
+          "best_so_far": 4.867638343527036,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1702
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 4.214446445718394,
+          "best_so_far": 4.867638343527036,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1876
+        }
+      ]
+    }
+  ]
+}

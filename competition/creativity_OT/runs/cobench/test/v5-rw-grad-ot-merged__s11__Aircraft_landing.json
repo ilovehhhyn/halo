@@ -1,0 +1,39 @@
+{
+ "task": "Aircraft landing",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Aircraft landing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 29,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: cannot access local variable 'i' where it is not associated with a value"
+  ],
+  "seconds": 0.4,
+  "step": 1
+ },
+ "best": {
+  "task": "Aircraft landing",
+  "split": "test",
+  "score": 0.038464197399558614,
+  "instances": 29,
+  "instances_with_a_number": 2,
+  "instances_feasible": 2,
+  "errors": [
+   "Exception: Plane 10: Landing time 959.0 is outside the allowed window [1218.0, 3018.0].",
+   "Exception: Plane 11: Landing time 1273.0 is outside the allowed window [1314.0, 3114.0].",
+   "Exception: Plane 12: Landing time 1349.0 is outside the allowed window [1490.0, 3290.0].",
+   "Exception: Plane 14: Landing time 953.0 is outside the allowed window [1741.0, 3541.0].",
+   "Exception: Plane 1: Landing time 38.0 is outside the allowed window [129.0, 559.0].",
+   "Exception: Plane 1: Landing time 62.0 is outside the allowed window [129.0, 559.0].",
+   "Exception: Plane 1: Landing time 75.0 is outside the allowed window [129.0, 559.0].",
+   "Exception: Plane 1: Landing time 90.0 is outside the allowed window [129.0, 559.0]."
+  ],
+  "seconds": 0.3,
+  "step": 4
+ }
+}

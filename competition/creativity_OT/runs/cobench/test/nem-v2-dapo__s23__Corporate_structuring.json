@@ -1,0 +1,30 @@
+{
+ "task": "Corporate structuring",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Corporate structuring",
+  "split": "test",
+  "score": 0.0,
+  "instances": 5,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Corporate structuring",
+  "split": "test",
+  "score": 0.9456888286787271,
+  "instances": 5,
+  "instances_with_a_number": 5,
+  "instances_feasible": 5,
+  "errors": [],
+  "seconds": 0.2,
+  "step": 6
+ }
+}

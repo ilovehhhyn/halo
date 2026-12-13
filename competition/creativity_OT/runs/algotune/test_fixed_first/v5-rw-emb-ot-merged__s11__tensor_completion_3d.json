@@ -1,0 +1,12 @@
+{
+ "task": "tensor_completion_3d",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "step": 1,
+ "speedup": null,
+ "baseline_time_ms": null,
+ "optimized_time_ms": null,
+ "error": "Speedup N/A due to invalid results: 83/100 valid (83.0%)",
+ "split": "test",
+ "seconds": 2630.8
+}

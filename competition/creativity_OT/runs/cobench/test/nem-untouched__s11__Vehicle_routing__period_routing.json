@@ -1,0 +1,36 @@
+{
+ "task": "Vehicle routing: period routing",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Vehicle routing: period routing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 5,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Tour on day 1 exceeds capacity: used 1364.0, capacity is 140.0.",
+   "Exception: Tour on day 1 exceeds capacity: used 257.0, capacity is 160.0.",
+   "Exception: Tour on day 1 exceeds capacity: used 271.0, capacity is 140.0.",
+   "Exception: Tour on day 1 exceeds capacity: used 289.0, capacity is 200.0.",
+   "Exception: Tour on day 1 exceeds capacity: used 356.0, capacity is 200.0."
+  ],
+  "seconds": 3.5,
+  "step": 1
+ },
+ "best": {
+  "task": "Vehicle routing: period routing",
+  "split": "test",
+  "score": 0.0,
+  "instances": 5,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: list indices must be integers or slices, not str"
+  ],
+  "seconds": 0.1,
+  "step": 6
+ }
+}

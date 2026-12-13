@@ -1,0 +1,41 @@
+{
+ "task": "Assortment problem",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Assortment problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 8,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Overlap detected in stock instance 1.",
+   "Exception: Piece type 1 in stock instance 1 is placed outside the stock boundaries.",
+   "Exception: Piece type 2 in stock instance 1 is placed outside the stock boundaries."
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Assortment problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 8,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Overlap detected in stock instance 1.",
+   "Exception: Piece count violation for piece type 1: count = 2, required min = 20, max = 29.",
+   "Exception: Piece count violation for piece type 1: count = 2, required min = 20, max = 37.",
+   "Exception: Piece count violation for piece type 1: count = 2, required min = 20, max = 38.",
+   "Exception: Piece count violation for piece type 1: count = 2, required min = 20, max = 39.",
+   "Exception: Piece type 1 in stock instance 1 is placed outside the stock boundaries.",
+   "Exception: Piece type 3 in stock instance 1 is placed outside the stock boundaries.",
+   "Exception: Piece type 5 in stock instance 1 is placed outside the stock boundaries."
+  ],
+  "seconds": 0.1,
+  "step": 6
+ }
+}

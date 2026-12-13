@@ -1,0 +1,32 @@
+{
+ "task": "Flow shop scheduling",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Flow shop scheduling",
+  "split": "test",
+  "score": 0.7679265399945243,
+  "instances": 48,
+  "instances_with_a_number": 40,
+  "instances_feasible": 40,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 11.5,
+  "step": 1
+ },
+ "best": {
+  "task": "Flow shop scheduling",
+  "split": "test",
+  "score": 0.7679265399945243,
+  "instances": 48,
+  "instances_with_a_number": 40,
+  "instances_feasible": 40,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 11.5,
+  "step": 4
+ }
+}

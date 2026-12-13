@@ -1,0 +1,30 @@
+{
+ "task": "p-median - uncapacitated",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "p-median - uncapacitated",
+  "split": "test",
+  "score": 0.0,
+  "instances": 20,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected ':' (<string>, line 39)"
+  ],
+  "seconds": 8.2,
+  "step": 1
+ },
+ "best": {
+  "task": "p-median - uncapacitated",
+  "split": "test",
+  "score": 0.9944029953823417,
+  "instances": 20,
+  "instances_with_a_number": 20,
+  "instances_feasible": 20,
+  "errors": [],
+  "seconds": 16.7,
+  "step": 4
+ }
+}

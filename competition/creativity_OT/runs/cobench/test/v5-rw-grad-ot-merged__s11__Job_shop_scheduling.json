@@ -1,0 +1,39 @@
+{
+ "task": "Job shop scheduling",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Job shop scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 40,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: '<=' not supported between instances of 'list' and 'int'"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Job shop scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 40,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Machine 10: Operation from job 12, op 1 (finishing at 650) overlaps with job 3, op 6 (starting at 634).",
+   "Exception: Machine 10: Operation from job 25, op 5 (finishing at 388) overlaps with job 4, op 1 (starting at 321).",
+   "Exception: Machine 10: Operation from job 38, op 0 (finishing at 538) overlaps with job 3, op 7 (starting at 497).",
+   "Exception: Machine 10: Operation from job 5, op 4 (finishing at 607) overlaps with job 69, op 9 (starting at 588).",
+   "Exception: Machine 11: Operation from job 10, op 5 (finishing at 1116) overlaps with job 1, op 1 (starting at 1051).",
+   "Exception: Machine 11: Operation from job 15, op 5 (finishing at 391) overlaps with job 16, op 8 (starting at 358).",
+   "Exception: Machine 11: Operation from job 23, op 10 (finishing at 1138) overlaps with job 39, op 6 (starting at 1133).",
+   "Exception: Machine 12: Operation from job 1, op 1 (finishing at 654) overlaps with job 38, op 0 (starting at 604)."
+  ],
+  "seconds": 3.2,
+  "step": 6
+ }
+}

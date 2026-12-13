@@ -1,0 +1,39 @@
+{
+ "task": "Packing unequal rectangles and squares",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal rectangles and squares",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: cannot access local variable 'time' where it is not associated with a value"
+  ],
+  "seconds": 0.3,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal rectangles and squares",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Item 0: Corner (0.7915102717850933, -0.7113660588715854) lies outside the container.",
+   "Exception: Item 11: Corner (1.4877880115544173, -1.4647397772949666) lies outside the container.",
+   "Exception: Item 1: Corner (-0.7062104271573321, -3.784975488334522) lies outside the container.",
+   "Exception: Item 1: Corner (-1.9667516629123007, 4.160449690665271) lies outside the container.",
+   "Exception: Item 2: Corner (-1.1860951368742456, 1.30658328893151) lies outside the container.",
+   "Exception: Item 2: Corner (1.4563033779168277, -1.085552235708652) lies outside the container.",
+   "Exception: Item 3: Corner (1.5334604914456444, -1.5325495553595208) lies outside the container.",
+   "Exception: Item 4: Corner (0.3782477587639854, -0.6067761637742473) lies outside the container."
+  ],
+  "seconds": 0.6,
+  "step": 6
+ }
+}

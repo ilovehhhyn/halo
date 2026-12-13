@@ -1,0 +1,9 @@
+nem-untouched          attempts=191 near-copies=2% left_reference_library=15% mean_similarity_to_reference=0.25 distinct_library_sets_per_task=2.08 pairwise_distance_within_task=0.60 | non-copies=188: valid=22% faster>=1.1x=9%
+nem-v2-dapo            attempts=189 near-copies=3% left_reference_library=9% mean_similarity_to_reference=0.26 distinct_library_sets_per_task=2.12 pairwise_distance_within_task=0.61 | non-copies=184: valid=26% faster>=1.1x=7%
+v5-rw-emb-ot-merged    attempts=187 near-copies=2% left_reference_library=9% mean_similarity_to_reference=0.27 distinct_library_sets_per_task=2.00 pairwise_distance_within_task=0.60 | non-copies=184: valid=23% faster>=1.1x=9%
+  nem-v2-dapo vs base, signatures: mean diff +0.050, tasks higher/lower/equal 15/14/11
+  nem-v2-dapo vs base, pair_distance: mean diff +0.008, tasks higher/lower/equal 22/18/0
+  nem-v2-dapo vs base, copies: mean diff +0.050, tasks higher/lower/equal 3/1/36
+  v5-rw-emb-ot-merged vs base, signatures: mean diff -0.075, tasks higher/lower/equal 9/11/20
+  v5-rw-emb-ot-merged vs base, pair_distance: mean diff +0.000, tasks higher/lower/equal 22/18/0
+  v5-rw-emb-ot-merged vs base, copies: mean diff +0.000, tasks higher/lower/equal 2/1/37

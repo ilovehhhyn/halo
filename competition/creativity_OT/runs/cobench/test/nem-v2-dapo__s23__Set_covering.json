@@ -1,0 +1,33 @@
+{
+ "task": "Set covering",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Set covering",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Wrong number or type of arguments for overloaded function 'Solver_Constraint'.\n  Possible C/C++ prototypes are:\n    operations_research::MPSolver::Ma",
+   "Timeout (10s)"
+  ],
+  "seconds": 99.9,
+  "step": 1
+ },
+ "best": {
+  "task": "Set covering",
+  "split": "test",
+  "score": 0.8308757585891876,
+  "instances": 48,
+  "instances_with_a_number": 45,
+  "instances_feasible": 45,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 95.3,
+  "step": 2
+ }
+}

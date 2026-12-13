@@ -1,0 +1,12 @@
+{
+ "task": "polynomial_real",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "step": 1,
+ "speedup": 0.9896814244391626,
+ "baseline_time_ms": 144.23493673000002,
+ "optimized_time_ms": 145.74354831000005,
+ "error": null,
+ "split": "test",
+ "seconds": 616.3
+}

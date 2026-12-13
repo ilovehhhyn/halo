@@ -1,0 +1,28 @@
+{
+ "task": "Packing unequal circles area",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal circles area",
+  "split": "test",
+  "score": 0.7413217104419498,
+  "instances": 4,
+  "instances_with_a_number": 4,
+  "instances_feasible": 4,
+  "errors": [],
+  "seconds": 0.3,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal circles area",
+  "split": "test",
+  "score": 0.7693351211238965,
+  "instances": 4,
+  "instances_with_a_number": 4,
+  "instances_feasible": 4,
+  "errors": [],
+  "seconds": 0.3,
+  "step": 5
+ }
+}

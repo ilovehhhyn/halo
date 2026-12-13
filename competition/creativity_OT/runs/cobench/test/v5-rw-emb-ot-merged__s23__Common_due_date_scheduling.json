@@ -1,0 +1,30 @@
+{
+ "task": "Common due date scheduling",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Common due date scheduling",
+  "split": "test",
+  "score": 0.4888489884642497,
+  "instances": 48,
+  "instances_with_a_number": 28,
+  "instances_feasible": 28,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 12.9,
+  "step": 1
+ },
+ "best": {
+  "task": "Common due date scheduling",
+  "split": "test",
+  "score": 0.5384717294937524,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 1.1,
+  "step": 4
+ }
+}

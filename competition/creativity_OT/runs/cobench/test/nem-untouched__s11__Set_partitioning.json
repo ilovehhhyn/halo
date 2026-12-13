@@ -1,0 +1,33 @@
+{
+ "task": "Set partitioning",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Set partitioning",
+  "split": "test",
+  "score": 0.8666666666666667,
+  "instances": 30,
+  "instances_with_a_number": 26,
+  "instances_feasible": 26,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 35.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Set partitioning",
+  "split": "test",
+  "score": 0.8991338255841825,
+  "instances": 30,
+  "instances_with_a_number": 27,
+  "instances_feasible": 27,
+  "errors": [
+   "Exception: Row 1 is covered 0 times; each row must be covered exactly once.",
+   "Timeout (10s)"
+  ],
+  "seconds": 32.9,
+  "step": 4
+ }
+}

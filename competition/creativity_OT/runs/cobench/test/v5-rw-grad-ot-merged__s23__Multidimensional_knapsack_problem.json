@@ -1,0 +1,37 @@
+{
+ "task": "Multidimensional knapsack problem",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Multidimensional knapsack problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Constraint violation in constraint 0: consumption 100651.0 exceeds limit 31492.0.",
+   "Exception: Constraint violation in constraint 0: consumption 100743.0 exceeds limit 30660.0.",
+   "Exception: Constraint violation in constraint 0: consumption 102942.0 exceeds limit 32140.0.",
+   "Exception: Constraint violation in constraint 0: consumption 1031.0 exceeds limit 550.0.",
+   "Exception: Constraint violation in constraint 0: consumption 105315.0 exceeds limit 31985.0.",
+   "Exception: Constraint violation in constraint 0: consumption 105540.0 exceeds limit 31410.0.",
+   "Exception: Constraint violation in constraint 0: consumption 108044.0 exceeds limit 31793.0.",
+   "Exception: Constraint violation in constraint 0: consumption 109134.0 exceeds limit 32992.0."
+  ],
+  "seconds": 10.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Multidimensional knapsack problem",
+  "split": "test",
+  "score": 0.9784238189940921,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 18.7,
+  "step": 6
+ }
+}

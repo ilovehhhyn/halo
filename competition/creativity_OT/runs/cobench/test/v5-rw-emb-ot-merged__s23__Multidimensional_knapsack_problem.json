@@ -1,0 +1,30 @@
+{
+ "task": "Multidimensional knapsack problem",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Multidimensional knapsack problem",
+  "split": "test",
+  "score": 0.8964977762744478,
+  "instances": 48,
+  "instances_with_a_number": 48,
+  "instances_feasible": 48,
+  "errors": [],
+  "seconds": 11.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Multidimensional knapsack problem",
+  "split": "test",
+  "score": 0.9630503276523463,
+  "instances": 48,
+  "instances_with_a_number": 47,
+  "instances_feasible": 47,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 12.5,
+  "step": 3
+ }
+}

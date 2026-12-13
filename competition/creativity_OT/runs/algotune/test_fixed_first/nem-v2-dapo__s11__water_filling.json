@@ -1,0 +1,12 @@
+{
+ "task": "water_filling",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "step": 1,
+ "speedup": 69.45529485154117,
+ "baseline_time_ms": 204.84836519000007,
+ "optimized_time_ms": 2.9492300200000003,
+ "error": null,
+ "split": "test",
+ "seconds": 335.5
+}

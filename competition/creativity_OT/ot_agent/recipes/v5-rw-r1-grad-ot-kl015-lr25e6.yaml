@@ -1,0 +1,52 @@
+model_name_or_path: /mnt/halo/creativity/ot_agent_nemotron_v4/checkpoints/v4-micro-rft-merged
+dtype: bfloat16
+dataset:
+- /mnt/halo/creativity/ot_agent_nemotron_v5/data/v5-rw-r1-grad-ot-kl015-lr25e6
+use_peft: true
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.0
+lora_target_modules:
+- q_proj
+- k_proj
+- v_proj
+- o_proj
+- in_proj
+- out_proj
+bf16: true
+pad_token: <unk>
+per_device_train_batch_size: 1
+per_device_eval_batch_size: 1
+gradient_accumulation_steps: 8
+gradient_checkpointing: true
+gradient_checkpointing_kwargs:
+  use_reentrant: true
+lr_scheduler_type: cosine
+optim: adamw_torch
+weight_decay: 0.01
+max_grad_norm: 0.8
+eval_strategy: 'no'
+save_strategy: epoch
+save_only_model: true
+logging_steps: 1
+logging_first_step: true
+report_to: none
+dataloader_num_workers: 0
+dataset_num_proc: 1
+seed: 11
+data_seed: 11
+output_dir: /mnt/halo/creativity/ot_agent_nemotron_v5/checkpoints/v5-rw-r1-grad-ot-kl015-lr25e6
+moe_balancing: none
+advantage_method: quantile_norm
+loss_type: dapo
+policy_gradient_formulation: prob_weighted
+kl_beta: 0.015
+best_completion_emphasis: 2.0
+drop_degenerate_groups: true
+use_chunked_grpo_logprobs: true
+min_log_prob: -2.0
+max_prompt_length: 1280
+max_completion_length: 2560
+num_train_epochs: 3
+learning_rate: 2.5e-05
+warmup_steps: 2

@@ -1,0 +1,35 @@
+{
+ "task": "Constrained non-guillotine cutting",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Constrained non-guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'min'"
+  ],
+  "seconds": 2.4,
+  "step": 1
+ },
+ "best": {
+  "task": "Constrained non-guillotine cutting",
+  "split": "test",
+  "score": 0.23829585816693802,
+  "instances": 48,
+  "instances_with_a_number": 44,
+  "instances_feasible": 44,
+  "errors": [
+   "Exception: Piece type 1 count 0 does not meet constraints [min: 1, max: 1].",
+   "Exception: Piece type 1 count 0 does not meet constraints [min: 1, max: 2].",
+   "Exception: Piece type 1 count 0 does not meet constraints [min: 1, max: 3].",
+   "Exception: Piece type 2 count 0 does not meet constraints [min: 1, max: 1]."
+  ],
+  "seconds": 2.4,
+  "step": 4
+ }
+}

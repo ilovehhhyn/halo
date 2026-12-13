@@ -1,0 +1,12 @@
+{
+ "task": "lyapunov_stability",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "step": 2,
+ "speedup": 0.986104296947265,
+ "baseline_time_ms": 40.352267730000015,
+ "optimized_time_ms": 40.91667533,
+ "error": null,
+ "split": "test",
+ "seconds": 761.3
+}

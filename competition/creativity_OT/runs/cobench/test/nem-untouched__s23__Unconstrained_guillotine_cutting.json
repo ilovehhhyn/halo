@@ -1,0 +1,30 @@
+{
+ "task": "Unconstrained guillotine cutting",
+ "arm": "nem-untouched",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Unconstrained guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 13,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 0"
+  ],
+  "seconds": 0.5,
+  "step": 1
+ },
+ "best": {
+  "task": "Unconstrained guillotine cutting",
+  "split": "test",
+  "score": 0.9796617377325393,
+  "instances": 13,
+  "instances_with_a_number": 13,
+  "instances_feasible": 13,
+  "errors": [],
+  "seconds": 9.5,
+  "step": 5
+ }
+}

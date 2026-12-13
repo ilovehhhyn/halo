@@ -1,0 +1,39 @@
+{
+ "task": "Unconstrained guillotine cutting",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Unconstrained guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 13,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'value'"
+  ],
+  "seconds": 0.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Unconstrained guillotine cutting",
+  "split": "test",
+  "score": 0.0,
+  "instances": 13,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Placement of piece id 10 is out of stock boundaries.",
+   "Exception: Placement of piece id 18 is out of stock boundaries.",
+   "Exception: Placement of piece id 2 is out of stock boundaries.",
+   "Exception: Placement of piece id 27 is out of stock boundaries.",
+   "Exception: Placement of piece id 38 is out of stock boundaries.",
+   "Exception: Placement of piece id 49 is out of stock boundaries.",
+   "Exception: Placement of piece id 5 is out of stock boundaries.",
+   "Exception: Placement of piece id 7 is out of stock boundaries."
+  ],
+  "seconds": 3.6,
+  "step": 6
+ }
+}

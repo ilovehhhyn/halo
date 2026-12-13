@@ -1,0 +1,33 @@
+{
+ "task": "Packing unequal rectangles and squares",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal rectangles and squares",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: can't multiply sequence by non-int of type 'tuple'",
+   "Timeout (10s)"
+  ],
+  "seconds": 11.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal rectangles and squares",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 11.1,
+  "step": 6
+ }
+}

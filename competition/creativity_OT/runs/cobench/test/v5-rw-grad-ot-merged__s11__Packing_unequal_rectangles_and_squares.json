@@ -1,0 +1,39 @@
+{
+ "task": "Packing unequal rectangles and squares",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Packing unequal rectangles and squares",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: '(' was never closed (<string>, line 351)"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Packing unequal rectangles and squares",
+  "split": "test",
+  "score": 0.0,
+  "instances": 9,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Item 0: Corner (-3.0247486129654355, -1.9068290714197245) lies outside the container.",
+   "Exception: Item 0: Corner (-6.325491823288733, -2.4130694427432666) lies outside the container.",
+   "Exception: Item 13: Corner (2.183811453607748, -2.9219328889431493) lies outside the container.",
+   "Exception: Item 15: Corner (-4.790561342833548, -1.603058282669006) lies outside the container.",
+   "Exception: Item 1: Corner (-6.322775289894872, 1.238332373153777) lies outside the container.",
+   "Exception: Item 1: Corner (2.4129947017820057, -0.89) lies outside the container.",
+   "Exception: Item 1: Corner (3.753324680295713, -3.4188350650721784) lies outside the container.",
+   "Exception: Item 3: Corner (5.671204302023394, -1.0) lies outside the container."
+  ],
+  "seconds": 2.6,
+  "step": 6
+ }
+}

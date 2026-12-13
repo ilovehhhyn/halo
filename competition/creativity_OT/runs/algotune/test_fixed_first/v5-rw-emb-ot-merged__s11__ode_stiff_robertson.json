@@ -1,0 +1,12 @@
+{
+ "task": "ode_stiff_robertson",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 11,
+ "step": 1,
+ "speedup": null,
+ "baseline_time_ms": null,
+ "optimized_time_ms": null,
+ "error": "Failed to import optimized solver: No module named 'torchdiffeq'",
+ "split": "test",
+ "seconds": 3.5
+}

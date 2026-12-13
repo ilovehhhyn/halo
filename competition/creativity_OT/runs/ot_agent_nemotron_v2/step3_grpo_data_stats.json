@@ -1,0 +1,124 @@
+{
+  "stats": {
+    "math_groups": 5,
+    "research_groups": 12,
+    "valid_math": 27,
+    "improved_math": 12,
+    "total_math": 40,
+    "wc_active_count": 66,
+    "ot_axis": {
+      "fitted": true,
+      "n_chunks": 249,
+      "w1_distance": 0.0633,
+      "mean_len_minus": 338.8,
+      "mean_len_plus": 383.5,
+      "corr_char_len_axis": 0.1823,
+      "top_5_chunks": [
+        {
+          "chunk_id": "m2_r7#c2",
+          "move_type": "ansatz_shift",
+          "char_len": 376,
+          "pivotal_score": 0.1618,
+          "cf_specificity": 0.1,
+          "axis_score": 0.6061,
+          "text_preview": "We replace the quadratic-phase construction with a **non-negative Golay complementary pair** mapped onto the interval via a Chirp-Z transform. By generating two length-50 Golay sequences with perfect complementary autoco"
+        },
+        {
+          "chunk_id": "m2_r7#c4",
+          "move_type": "algorithmic_choice",
+          "char_len": 471,
+          "pivotal_score": 0.1618,
+          "cf_specificity": 0.1,
+          "axis_score": 0.532,
+          "text_preview": "Algorithmic implementation: from scipy.fft import fft, ifft; Generate a non-negative Golay complementary pair of length L=50; Using the Fibonacci matrix recursive construction ensuring nonnegative entries; Recursive Gola"
+        },
+        {
+          "chunk_id": "m2_r2#c1",
+          "move_type": "constraint_reformulation",
+          "char_len": 480,
+          "pivotal_score": 0.1618,
+          "cf_specificity": 0.1,
+          "axis_score": 0.5276,
+          "text_preview": "Simple windowing or amplitude scaling cannot eliminate the structured sidelobes arising from the quadratic phase\u2019s perfect periodic autocorrelation properties. Perturbing individual $a_i$ to chase one lag sum inevitably "
+        },
+        {
+          "chunk_id": "m2_r2#c2",
+          "move_type": "ansatz_shift",
+          "char_len": 435,
+          "pivotal_score": 0.1618,
+          "cf_specificity": 0.1,
+          "axis_score": 0.4586,
+          "text_preview": "The breakthrough is to replace the quadratic phase with a *bent function* (inverse polynomial) phase $\\phi_k = \\pi \\cdot \\mathrm{Tr}(k^2 / p)$ over a prime modulus, then lift to composite length $N=100$ via the Chinese R"
+        },
+        {
+          "chunk_id": "m4_r0#c3",
+          "move_type": "ansatz_shift",
+          "char_len": 284,
+          "pivotal_score": 0.1571,
+          "cf_specificity": 0.1,
+          "axis_score": 0.4042,
+          "text_preview": "The initial population is generated via a deterministic low-discrepancy Sobol sequence scaled to a unit square, providing a diverse, space-filling seed that avoids the symmetry biases of random initialization and ensures"
+        }
+      ]
+    }
+  },
+  "math_diagnostics": [
+    {
+      "pid": "circle_packing_26",
+      "round": 1,
+      "incumbent": 1.705,
+      "best_found": 1.705,
+      "n_valid": 2,
+      "errors": [
+        "ValueError: cannot reshape array of size 26 into shape (26,3)",
+        "ValueError: all the input array dimensions except for the concatenation axis must match exactly, but along dimension 0, the array at index 0 has size 52 and the array at index 1 has size 26",
+        "AssertionError: Expected 26 circles, got NoneType",
+        "AssertionError: Expected 26 circles, got 34"
+      ]
+    },
+    {
+      "pid": "autocorrelation_first",
+      "round": 1,
+      "incumbent": 4.0,
+      "best_found": 3.0000000000000004,
+      "n_valid": 6,
+      "errors": [
+        "timeout_after_15.0s",
+        "timeout_after_15.0s"
+      ]
+    },
+    {
+      "pid": "autocorrelation_first",
+      "round": 2,
+      "incumbent": 3.0000000000000004,
+      "best_found": 1.9523236359163678,
+      "n_valid": 6,
+      "errors": [
+        "AssertionError: Expected length 100, got NoneType",
+        "NameError: name 'minimize' is not defined"
+      ]
+    },
+    {
+      "pid": "minmax_distance_16",
+      "round": 1,
+      "incumbent": 50.0,
+      "best_found": 20.119182875563435,
+      "n_valid": 7,
+      "errors": [
+        "AttributeError: module 'numpy' has no attribute 'optimize'"
+      ]
+    },
+    {
+      "pid": "minmax_distance_16",
+      "round": 2,
+      "incumbent": 20.119182875563435,
+      "best_found": 13.455382423262856,
+      "n_valid": 6,
+      "errors": [
+        "IndexError: list index out of range",
+        "ImportError: cannot import name 'voronoi_clip_2d' from 'scipy.spatial' (/usr/local/lib/python3.12/site-packages/scipy/spatial/__init__.py). Did you mean: 'voronoi_plot_2d'?"
+      ]
+    }
+  ],
+  "n_groups": 17
+}

@@ -1,0 +1,114 @@
+{
+  "research": {
+    "v2-final-untouched": {
+      "W1_base_to_model": 3.700743415417188e-17,
+      "W1_base_to_expert": 0.1631497454132754,
+      "W1_model_to_expert": 0.1631497454132754,
+      "transport_gain": 0.0,
+      "base_diversity": 0.08975797468035344,
+      "model_diversity": 0.08975797468035344,
+      "expert_diversity": 0.02977174743165567
+    },
+    "v2-final-stage1-sft": {
+      "W1_base_to_model": 0.08108735097126311,
+      "W1_base_to_expert": 0.1631497454132754,
+      "W1_model_to_expert": 0.11241175070413167,
+      "transport_gain": 0.050737994709143724,
+      "base_diversity": 0.08975797468035344,
+      "model_diversity": 0.06786588206064932,
+      "expert_diversity": 0.02977174743165567
+    },
+    "v2-final-v2-aot-shuffled": {
+      "W1_base_to_model": 0.0761855598794002,
+      "W1_base_to_expert": 0.1631497454132754,
+      "W1_model_to_expert": 0.12334684083382962,
+      "transport_gain": 0.03980290457944578,
+      "base_diversity": 0.08975797468035344,
+      "model_diversity": 0.08212913404880677,
+      "expert_diversity": 0.02977174743165567
+    },
+    "v2-final-stage2-v2-aot-lam2-b010": {
+      "W1_base_to_model": 0.08115346955090792,
+      "W1_base_to_expert": 0.1631497454132754,
+      "W1_model_to_expert": 0.1266865964820294,
+      "transport_gain": 0.036463148931246,
+      "base_diversity": 0.08975797468035344,
+      "model_diversity": 0.08067472830840057,
+      "expert_diversity": 0.02977174743165567
+    },
+    "v2-final-stage3-dapo-kl015": {
+      "W1_base_to_model": 0.06965832334545455,
+      "W1_base_to_expert": 0.1631497454132754,
+      "W1_model_to_expert": 0.12767131458659403,
+      "transport_gain": 0.03547843082668137,
+      "base_diversity": 0.08975797468035344,
+      "model_diversity": 0.06618561922658021,
+      "expert_diversity": 0.02977174743165567
+    },
+    "v2-final-stage3-reinforce-kl010": {
+      "W1_base_to_model": 0.07724306116380114,
+      "W1_base_to_expert": 0.1631497454132754,
+      "W1_model_to_expert": 0.1380170230558043,
+      "transport_gain": 0.025132722357471105,
+      "base_diversity": 0.08975797468035344,
+      "model_diversity": 0.08384460491811926,
+      "expert_diversity": 0.02977174743165567
+    }
+  },
+  "transfer": {
+    "v2-final-untouched": {
+      "W1_base_to_model": 5.551115123125783e-17,
+      "W1_base_to_expert": 5.551115123125783e-17,
+      "W1_model_to_expert": 5.551115123125783e-17,
+      "transport_gain": 0.0,
+      "base_diversity": 0.3049638112038172,
+      "model_diversity": 0.3049638112038172,
+      "expert_diversity": 0.3049638112038172
+    },
+    "v2-final-stage1-sft": {
+      "W1_base_to_model": 0.038030735064050386,
+      "W1_base_to_expert": 5.551115123125783e-17,
+      "W1_model_to_expert": 0.038030735064050386,
+      "transport_gain": -0.03803073506405033,
+      "base_diversity": 0.3049638112038172,
+      "model_diversity": 0.31471805722665674,
+      "expert_diversity": 0.3049638112038172
+    },
+    "v2-final-v2-aot-shuffled": {
+      "W1_base_to_model": 0.033797688766188466,
+      "W1_base_to_expert": 5.551115123125783e-17,
+      "W1_model_to_expert": 0.033797688766188466,
+      "transport_gain": -0.03379768876618841,
+      "base_diversity": 0.3049638112038172,
+      "model_diversity": 0.3002042432618252,
+      "expert_diversity": 0.3049638112038172
+    },
+    "v2-final-stage2-v2-aot-lam2-b010": {
+      "W1_base_to_model": 0.04094639841023653,
+      "W1_base_to_expert": 5.551115123125783e-17,
+      "W1_model_to_expert": 0.04094639841023653,
+      "transport_gain": -0.04094639841023647,
+      "base_diversity": 0.3049638112038172,
+      "model_diversity": 0.2969808823576184,
+      "expert_diversity": 0.3049638112038172
+    },
+    "v2-final-stage3-dapo-kl015": {
+      "W1_base_to_model": 0.042548149466531286,
+      "W1_base_to_expert": 5.551115123125783e-17,
+      "W1_model_to_expert": 0.042548149466531286,
+      "transport_gain": -0.04254814946653123,
+      "base_diversity": 0.3049638112038172,
+      "model_diversity": 0.29400377765652086,
+      "expert_diversity": 0.3049638112038172
+    },
+    "v2-final-stage3-reinforce-kl010": {
+      "W1_base_to_model": 0.03865512362797908,
+      "W1_base_to_expert": 5.551115123125783e-17,
+      "W1_model_to_expert": 0.03865512362797908,
+      "transport_gain": -0.03865512362797902,
+      "base_diversity": 0.3049638112038172,
+      "model_diversity": 0.31179716108777616,
+      "expert_diversity": 0.3049638112038172
+    }
+  }
+}

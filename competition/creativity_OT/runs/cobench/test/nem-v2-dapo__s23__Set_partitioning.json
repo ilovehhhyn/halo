@@ -1,0 +1,38 @@
+{
+ "task": "Set partitioning",
+ "arm": "nem-v2-dapo",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Set partitioning",
+  "split": "test",
+  "score": 0.0,
+  "instances": 30,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'frozenset' object is not subscriptable",
+   "Timeout (10s)"
+  ],
+  "seconds": 53.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Set partitioning",
+  "split": "test",
+  "score": 0.49368936717883716,
+  "instances": 30,
+  "instances_with_a_number": 16,
+  "instances_feasible": 16,
+  "errors": [
+   "Exception: Row 1 is covered 3 times; each row must be covered exactly once.",
+   "Exception: Row 11 is covered 2 times; each row must be covered exactly once.",
+   "Exception: Row 3 is covered 2 times; each row must be covered exactly once.",
+   "Exception: Row 3 is covered 4 times; each row must be covered exactly once.",
+   "Exception: Row 4 is covered 2 times; each row must be covered exactly once.",
+   "Timeout (10s)"
+  ],
+  "seconds": 54.3,
+  "step": 5
+ }
+}

@@ -1,0 +1,223 @@
+{
+  "suite": "legacy_sealed",
+  "domain": "set_theory_additive_combinatorics",
+  "direction": "higher",
+  "baseline_score": 8.0,
+  "trivial_baseline": 14.0,
+  "sota_reference": 16.0,
+  "mean_best": 14.666666666666666,
+  "std_best": 0.4714045207910317,
+  "best_of_seeds": 15.0,
+  "mean_gain": 6.666666666666667,
+  "mean_valid_rate": 0.27777777777777773,
+  "beats_trivial_rate": 0.6666666666666666,
+  "seed_runs": [
+    {
+      "seed": 11,
+      "final_best": 15.0,
+      "net_gain": 7.0,
+      "beats_trivial": true,
+      "valid_rate": 0.3333333333333333,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 8.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Duplicate pairwise sum 2 from (1, 1)",
+          "tokens": 1098
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 8.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Duplicate pairwise sum 16 from (1, 15)",
+          "tokens": 1206
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 8.0,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "AssertionError: Final set is not a valid Sidon set",
+          "tokens": 1755
+        },
+        {
+          "step": 4,
+          "valid": true,
+          "score": 15.0,
+          "best_so_far": 15.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 2560
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 15.0,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "IndentationError: expected an indented block after 'for' statement on line 216",
+          "tokens": 2560
+        },
+        {
+          "step": 6,
+          "valid": true,
+          "score": 10.0,
+          "best_so_far": 15.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 2222
+        }
+      ]
+    },
+    {
+      "seed": 23,
+      "final_best": 14.0,
+      "net_gain": 6.0,
+      "beats_trivial": false,
+      "valid_rate": 0.16666666666666666,
+      "iters": [
+        {
+          "step": 1,
+          "valid": true,
+          "score": 14.0,
+          "best_so_far": 14.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 668
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 14.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Duplicate pairwise sum 25 from (9, 16)",
+          "tokens": 1244
+        },
+        {
+          "step": 3,
+          "valid": false,
+          "score": null,
+          "best_so_far": 14.0,
+          "improved": false,
+          "err_cat": "syntax",
+          "error": "SyntaxError: '[' was never closed",
+          "tokens": 2560
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 14.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Must return a list/tuple of ints",
+          "tokens": 2560
+        },
+        {
+          "step": 5,
+          "valid": false,
+          "score": null,
+          "best_so_far": 14.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Must return a list/tuple of ints",
+          "tokens": 2560
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 14.0,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: milp() got an unexpected keyword argument 'x0'",
+          "tokens": 1104
+        }
+      ]
+    },
+    {
+      "seed": 37,
+      "final_best": 15.0,
+      "net_gain": 7.0,
+      "beats_trivial": true,
+      "valid_rate": 0.3333333333333333,
+      "iters": [
+        {
+          "step": 1,
+          "valid": false,
+          "score": null,
+          "best_so_far": 8.0,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "AssertionError: Sum collision detected",
+          "tokens": 706
+        },
+        {
+          "step": 2,
+          "valid": false,
+          "score": null,
+          "best_so_far": 8.0,
+          "improved": false,
+          "err_cat": "constraint_violation",
+          "error": "AssertionError: Must return a list/tuple of ints",
+          "tokens": 2560
+        },
+        {
+          "step": 3,
+          "valid": true,
+          "score": 15.0,
+          "best_so_far": 15.0,
+          "improved": true,
+          "err_cat": null,
+          "error": null,
+          "tokens": 1356
+        },
+        {
+          "step": 4,
+          "valid": false,
+          "score": null,
+          "best_so_far": 15.0,
+          "improved": false,
+          "err_cat": "runtime",
+          "error": "TypeError: unsupported operand type(s) for |: 'list' and 'set'",
+          "tokens": 1432
+        },
+        {
+          "step": 5,
+          "valid": true,
+          "score": 14.0,
+          "best_so_far": 15.0,
+          "improved": false,
+          "err_cat": null,
+          "error": null,
+          "tokens": 781
+        },
+        {
+          "step": 6,
+          "valid": false,
+          "score": null,
+          "best_so_far": 15.0,
+          "improved": false,
+          "err_cat": "timeout",
+          "error": "timeout_after_15.0s",
+          "tokens": 2560
+        }
+      ]
+    }
+  ]
+}

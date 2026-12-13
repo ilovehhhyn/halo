@@ -1,0 +1,32 @@
+{
+ "task": "Set covering",
+ "arm": "nem-v2-dapo",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Set covering",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: invalid syntax (<string>, line 388)"
+  ],
+  "seconds": 91.0,
+  "step": 1
+ },
+ "best": {
+  "task": "Set covering",
+  "split": "test",
+  "score": 0.5833333333333334,
+  "instances": 48,
+  "instances_with_a_number": 28,
+  "instances_feasible": 28,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 103.1,
+  "step": 4
+ }
+}

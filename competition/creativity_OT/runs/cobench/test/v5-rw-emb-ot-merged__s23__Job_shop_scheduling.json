@@ -1,0 +1,30 @@
+{
+ "task": "Job shop scheduling",
+ "arm": "v5-rw-emb-ot-merged",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Job shop scheduling",
+  "split": "test",
+  "score": 0.0,
+  "instances": 40,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: '[' was never closed (<string>, line 314)"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Job shop scheduling",
+  "split": "test",
+  "score": 0.1364114826590714,
+  "instances": 40,
+  "instances_with_a_number": 40,
+  "instances_feasible": 40,
+  "errors": [],
+  "seconds": 6.4,
+  "step": 4
+ }
+}

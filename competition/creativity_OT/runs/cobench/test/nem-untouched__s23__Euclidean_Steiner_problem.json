@@ -1,0 +1,32 @@
+{
+ "task": "Euclidean Steiner problem",
+ "arm": "nem-untouched",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Euclidean Steiner problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: '(' was never closed (<string>, line 181)"
+  ],
+  "seconds": 0.3,
+  "step": 1
+ },
+ "best": {
+  "task": "Euclidean Steiner problem",
+  "split": "test",
+  "score": 0.40348293973488203,
+  "instances": 48,
+  "instances_with_a_number": 37,
+  "instances_feasible": 36,
+  "errors": [
+   "Timeout (10s)"
+  ],
+  "seconds": 14.4,
+  "step": 4
+ }
+}

@@ -1,0 +1,34 @@
+{
+ "task": "Set partitioning",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Set partitioning",
+  "split": "test",
+  "score": 0.0,
+  "instances": 30,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: maximum recursion depth exceeded",
+   "Timeout (10s)"
+  ],
+  "seconds": 36.5,
+  "step": 1
+ },
+ "best": {
+  "task": "Set partitioning",
+  "split": "test",
+  "score": 0.0,
+  "instances": 30,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Row 1 is covered 0 times; each row must be covered exactly once.",
+   "Timeout (10s)"
+  ],
+  "seconds": 34.9,
+  "step": 6
+ }
+}

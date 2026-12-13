@@ -1,0 +1,30 @@
+{
+ "task": "Corporate structuring",
+ "arm": "nem-untouched",
+ "seed": 23,
+ "max_instances": 48,
+ "first": {
+  "task": "Corporate structuring",
+  "split": "test",
+  "score": 0.0,
+  "instances": 5,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: expected an indented block after 'if' statement on line 286 (<string>, line 287)"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Corporate structuring",
+  "split": "test",
+  "score": 0.7964343165234091,
+  "instances": 5,
+  "instances_with_a_number": 5,
+  "instances_feasible": 5,
+  "errors": [],
+  "seconds": 1.4,
+  "step": 6
+ }
+}

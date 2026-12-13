@@ -1,0 +1,39 @@
+{
+ "task": "Container loading with weight restrictions",
+ "arm": "nem-untouched",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Container loading with weight restrictions",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: name 'x' is not defined"
+  ],
+  "seconds": 0.2,
+  "step": 1
+ },
+ "best": {
+  "task": "Container loading with weight restrictions",
+  "split": "test",
+  "score": 0.0,
+  "instances": 48,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Improper overlap between box id 0 and box id 2",
+   "Exception: Improper overlap between box id 0 and box id 6",
+   "Exception: Improper overlap between box id 1 and box id 2",
+   "Exception: Improper overlap between box id 1 and box id 3",
+   "Exception: Improper overlap between box id 1 and box id 9",
+   "Exception: Improper overlap between box id 2 and box id 5",
+   "Exception: Improper overlap between box id 3 and box id 4",
+   "Exception: Improper overlap between box id 4 and box id 7"
+  ],
+  "seconds": 19.3,
+  "step": 6
+ }
+}

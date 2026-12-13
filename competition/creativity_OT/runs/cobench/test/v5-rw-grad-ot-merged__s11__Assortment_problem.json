@@ -1,0 +1,37 @@
+{
+ "task": "Assortment problem",
+ "arm": "v5-rw-grad-ot-merged",
+ "seed": 11,
+ "max_instances": 48,
+ "first": {
+  "task": "Assortment problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 8,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: 'NoneType' object has no attribute 'items'"
+  ],
+  "seconds": 0.1,
+  "step": 1
+ },
+ "best": {
+  "task": "Assortment problem",
+  "split": "test",
+  "score": 0.0,
+  "instances": 8,
+  "instances_with_a_number": 0,
+  "instances_feasible": 0,
+  "errors": [
+   "Exception: Piece count violation for piece type 1: count = 0, required min = 20, max = 23.",
+   "Exception: Piece count violation for piece type 1: count = 0, required min = 20, max = 24.",
+   "Exception: Piece count violation for piece type 1: count = 0, required min = 20, max = 29.",
+   "Exception: Piece count violation for piece type 1: count = 0, required min = 20, max = 37.",
+   "Exception: Piece count violation for piece type 1: count = 0, required min = 20, max = 38.",
+   "Exception: Piece count violation for piece type 1: count = 0, required min = 20, max = 39."
+  ],
+  "seconds": 0.0,
+  "step": 6
+ }
+}
